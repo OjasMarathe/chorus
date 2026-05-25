@@ -4,7 +4,7 @@
 
 **Chorus** mines emergent specifications from *caller consensus*. Rather than asking the author what a function does, it asks the ecosystem — every place the function is called encodes a tiny, silent assertion about what it's supposed to do. Stack a few dozen of those assertions and you have the *de facto* specification.
 
-**Submission for [The Secure Program Synthesis Hackathon](https://www.apartresearch.com/event/secure-program-synthesis), Track 1 (Specification Elicitation), 2026.**
+**Submission for [The Secure Program Synthesis Hackathon](https://apartresearch.com/sprints/secure-program-synthesis-hackathon-2026-05-22-to-2026-05-24), Track 1 (Specification Elicitation), 2026.**
 
 ---
 

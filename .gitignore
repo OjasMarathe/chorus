@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# Run artifacts
+evals/runs/
+reports/raw/
+*.log
+.llm_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

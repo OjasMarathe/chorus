@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chorus"
+version = "0.1.0"
+description = "Mining emergent specifications from caller consensus."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "libcst>=1.1",
+    "hypothesis>=6.100",
+    "openai>=1.40",
+    "google-genai>=0.3",
+    "groq>=0.11",
+    "pydantic>=2.6",
+    "typer>=0.12",
+    "rich>=13.7",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "matplotlib-venn>=0.11",
+]
+
+[project.scripts]
+chorus = "chorus.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,692 @@
+[
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/httpie__cli/tests/conftest.py",
+    "line_number": 54,
+    "enclosing_function": "_httpbin_with_chunked_support_available",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "httpie/cli",
+    "rel_path": "tests/conftest.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/httpie__cli/tests/conftest.py",
+    "line_number": 70,
+    "enclosing_function": "_remote_httpbin_available",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "httpie/cli",
+    "rel_path": "tests/conftest.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/paramiko__paramiko/paramiko/config.py",
+    "line_number": 308,
+    "enclosing_function": "canonicalize",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "socket.gaierror"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "paramiko/paramiko",
+    "rel_path": "paramiko/config.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mongodb__mongo-python-driver/test/helpers_shared.py",
+    "line_number": 133,
+    "enclosing_function": "is_server_resolvable",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      true
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mongodb/mongo-python-driver",
+    "rel_path": "test/helpers_shared.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py/redis/cluster.py",
+    "line_number": 2361,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "redis/redis-py",
+    "rel_path": "redis/cluster.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py/redis/cluster.py",
+    "line_number": 2570,
+    "enclosing_function": "get_node",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "redis/redis-py",
+    "rel_path": "redis/cluster.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py/tests/test_sentinel.py",
+    "line_number": 21,
+    "enclosing_function": "master_ip",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "redis/redis-py",
+    "rel_path": "tests/test_sentinel.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py/tests/test_asyncio/test_sentinel.py",
+    "line_number": 21,
+    "enclosing_function": "master_ip",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "redis/redis-py",
+    "rel_path": "tests/test_asyncio/test_sentinel.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py/redis/asyncio/cluster.py",
+    "line_number": 1875,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "redis/redis-py",
+    "rel_path": "redis/asyncio/cluster.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py/redis/asyncio/cluster.py",
+    "line_number": 2288,
+    "enclosing_function": "get_node",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "redis/redis-py",
+    "rel_path": "redis/asyncio/cluster.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/net.py",
+    "line_number": 281,
+    "enclosing_function": "resolve_hostname",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/net.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/net.py",
+    "line_number": 478,
+    "enclosing_function": "get_docker_host_from_container",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      true
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/net.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/net.py",
+    "line_number": 480,
+    "enclosing_function": "get_docker_host_from_container",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      true
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/net.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/diagnose.py",
+    "line_number": 98,
+    "enclosing_function": "resolve_endpoints",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/diagnose.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/aws/aws_stack.py",
+    "line_number": 63,
+    "enclosing_function": "get_s3_hostname",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/aws/aws_stack.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/test_crawl.py",
+    "line_number": 776,
+    "enclosing_function": "test_response_ip_address",
+    "pre_call_guards": [
+      "crawler = get_crawler(SingleRequestSpider)",
+      "url = mockserver.url(url)",
+      "expected_netloc, _ = urlparse(url).netloc.split(':')",
+      "assert isinstance(crawler.spider, SingleRequestSpider)",
+      "ip_address = crawler.spider.meta['responses'][0].ip_address",
+      "assert isinstance(ip_address, IPv4Address)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scrapy/scrapy",
+    "rel_path": "tests/test_crawl.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/test_downloader_handlers_http_base.py",
+    "line_number": 1183,
+    "enclosing_function": "test_response_ip_address",
+    "pre_call_guards": [
+      "crawler = get_crawler(SingleRequestSpider, self.settings_dict)",
+      "url = mockserver.url('/echo?body=test', is_secure=self.is_secure)",
+      "expected_netloc, _ = urlparse(url).netloc.split(':')",
+      "assert isinstance(crawler.spider, SingleRequestSpider)",
+      "ip_address = crawler.spider.meta['responses'][0].ip_address",
+      "assert isinstance(ip_address, IPv4Address)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scrapy/scrapy",
+    "rel_path": "tests/test_downloader_handlers_http_base.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ytdl-org__youtube-dl/youtube_dl/socks.py",
+    "line_number": 150,
+    "enclosing_function": "_resolve_address",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ytdl-org/youtube-dl",
+    "rel_path": "youtube_dl/socks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/examples/contrib/xss_scanner.py",
+    "line_number": 123,
+    "enclosing_function": "find_unclaimed_URLs",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "socket.gaierror"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mitmproxy/mitmproxy",
+    "rel_path": "examples/contrib/xss_scanner.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/thirdparty/socks/socks.py",
+    "line_number": 672,
+    "enclosing_function": "_negotiate_SOCKS4",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "thirdparty/socks/socks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/thirdparty/socks/socks.py",
+    "line_number": 721,
+    "enclosing_function": "_negotiate_HTTP",
+    "pre_call_guards": [
+      "proxy_type, addr, port, rdns, username, password = self.proxy"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "thirdparty/socks/socks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/thirdparty/socks/socks.py",
+    "line_number": 800,
+    "enclosing_function": "connect",
+    "pre_call_guards": [
+      "if not self._proxyconn"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "thirdparty/socks/socks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/lib/core/common.py",
+    "line_number": 2101,
+    "enclosing_function": "getRemoteIP",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "socket.gaierror"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "lib/core/common.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python-telegram-bot__python-telegram-bot/tests/test_bot.py",
+    "line_number": 3914,
+    "enclosing_function": "test_set_webhook_get_webhook_info_and_delete_webhook",
+    "pre_call_guards": [
+      "url = 'https://python-telegram-bot.org/test/webhook'"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      true
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python-telegram-bot/python-telegram-bot",
+    "rel_path": "tests/test_bot.py"
+  }
+]

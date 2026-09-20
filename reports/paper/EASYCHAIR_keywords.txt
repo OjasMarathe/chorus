@@ -1,0 +1,8 @@
+type annotations
+API misuse
+empirical software engineering
+mining software repositories
+software maintenance
+defensive programming
+Simpson's paradox
+Python

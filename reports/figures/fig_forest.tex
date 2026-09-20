@@ -1,0 +1,42 @@
+% Forest plot of the annotation effect under progressively stricter controls.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{pgfplots}\usepackage{amsmath}
+\pgfplotsset{compat=1.18}
+\definecolor{pooledc}{HTML}{B08A3E}\definecolor{stratc}{HTML}{2E6DA4}
+\definecolor{weakc}{HTML}{9AA3AD}\definecolor{gridgrey}{HTML}{DCE0E6}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily]
+\begin{semilogxaxis}[
+  width=5.5cm, height=5.0cm,
+  xmin=0.62, xmax=16, xtick={1,2,5,10}, xticklabels={1,2,5,10},
+  ytick={1,2,3,4,5},
+  yticklabels={{directory\\$n{=}263$},{excl.\ the two\\$n{=}761$},
+               {project $\times$ callee\\$n{=}544$},{project\\$n{=}966$},
+               {pooled\\$n{=}2561$}},
+  yticklabel style={align=right, font=\footnotesize},
+  ymin=0.45, ymax=5.6,
+  xlabel={odds ratio (log scale)}, xlabel style={font=\footnotesize},
+  tick label style={font=\footnotesize},
+  xmajorgrids, grid style={gridgrey, very thin},
+  axis x line*=bottom, axis y line*=left,
+  y axis line style={draw=none}, ytick style={draw=none}, clip=false,
+]
+\draw[dashed,black!45] (axis cs:1,0.5) -- (axis cs:1,5.45);
+\draw[pooledc,very thick] (axis cs:4.55,5) -- (axis cs:6.90,5);
+\addplot[only marks,mark=square*,mark size=2.6pt,color=pooledc] coordinates {(5.60,5)};
+\draw[stratc,very thick] (axis cs:1.99,4) -- (axis cs:5.02,4);
+\addplot[only marks,mark=*,mark size=2.6pt,color=stratc] coordinates {(3.17,4)};
+\draw[stratc,very thick] (axis cs:1.90,3) -- (axis cs:5.57,3);
+\addplot[only marks,mark=*,mark size=2.6pt,color=stratc] coordinates {(3.25,3)};
+\draw[stratc,very thick] (axis cs:2.19,2) -- (axis cs:5.87,2);
+\addplot[only marks,mark=*,mark size=2.6pt,color=stratc] coordinates {(3.59,2)};
+\draw[weakc,very thick] (axis cs:0.80,1) -- (axis cs:5.61,1);
+\addplot[only marks,mark=*,mark size=2.6pt,color=weakc] coordinates {(2.12,1)};
+\node[anchor=west,font=\footnotesize,text=pooledc!80!black] at (axis cs:7.5,5) {5.60};
+\node[anchor=west,font=\footnotesize,text=stratc!80!black] at (axis cs:5.4,4) {3.17};
+\node[anchor=west,font=\footnotesize,text=stratc!80!black] at (axis cs:6.0,3) {3.25};
+\node[anchor=west,font=\footnotesize,text=stratc!80!black] at (axis cs:6.3,2) {3.59};
+\node[anchor=west,font=\footnotesize,text=weakc!70!black]  at (axis cs:6.1,1) {2.12};
+\end{semilogxaxis}
+\end{tikzpicture}
+\end{document}

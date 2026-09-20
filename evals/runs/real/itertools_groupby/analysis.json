@@ -1,0 +1,1060 @@
+{
+  "target": "itertools.groupby",
+  "n_sites": 32,
+  "n_repos": 8,
+  "spec_intent": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 39.3,
+        "support": 1.0,
+        "ci_low": 0.8900444990178593,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 27.800000000000004,
+        "support": 0.707379134860051,
+        "ci_low": 0.5319985788245398,
+        "ci_high": 0.8371547375620025,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2520
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+            2836
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+            3123
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 21.6,
+        "support": 0.549618320610687,
+        "ci_low": 0.37909303374764053,
+        "ci_high": 0.7092319928724524,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1297
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2520
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2557
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 8.9,
+        "support": 0.22646310432569977,
+        "ci_low": 0.1145316944780228,
+        "ci_high": 0.3985482869753112,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/lines.py",
+            253
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2520
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2557
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_non_none",
+        "description": "argument 1 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 27.800000000000004,
+        "n_supporting": 5.0,
+        "support": 0.17985611510791363,
+        "ci_low": 0.0723543469134488,
+        "ci_high": 0.3814092504377615,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            1009
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            1333
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 6.4,
+        "support": 0.1628498727735369,
+        "ci_low": 0.07199754921640336,
+        "ci_high": 0.3278452186214269,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            1009
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1297
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 3.9000000000000004,
+        "support": 0.09923664122137406,
+        "ci_low": 0.03481034903341555,
+        "ci_high": 0.2517952051889109,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1297
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_entry_points.py",
+            88
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/lines.py",
+            253
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 1.3,
+        "support": 0.033078880407124686,
+        "ci_low": 0.005980011020237472,
+        "ci_high": 0.16285884104196507,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/httpie__cli/httpie/plugins/manager.py",
+            102
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_iterable",
+        "description": "argument 1 is iterable",
+        "voice": "intent",
+        "n_observable": 27.800000000000004,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.14688921384065456,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_sorted_before_call",
+        "description": "argument 1 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 27.800000000000004,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.14688921384065456,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_callable",
+        "description": "argument 1 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 27.800000000000004,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.14688921384065456,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.1099555009821406,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.1099555009821406,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.1099555009821406,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.1099555009821406,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "intent",
+        "n_observable": 39.3,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.1099555009821406,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_defacto": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 56.033905773639184,
+        "support": 1.0,
+        "ci_low": 0.8916834138640193,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 40.078557849574366,
+        "support": 0.7152554742744541,
+        "ci_low": 0.5415937022491304,
+        "ci_high": 0.8422857700587973,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2520
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+            2836
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+            3123
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 32.36796735262164,
+        "support": 0.5776496730993355,
+        "ci_low": 0.40646056274096676,
+        "ci_high": 0.7320172884483143,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1297
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2520
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2557
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_non_none",
+        "description": "argument 1 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 40.078557849574366,
+        "n_supporting": 8.711986469000355,
+        "support": 0.21737275332357986,
+        "ci_low": 0.09615566067776021,
+        "ci_high": 0.42033533470061774,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            1009
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            1333
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 11.899595478117918,
+        "support": 0.21236419831572784,
+        "ci_low": 0.10535942879107882,
+        "ci_high": 0.38168042401822944,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/lines.py",
+            253
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2520
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+            2557
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 10.011986469000353,
+        "support": 0.17867729066479662,
+        "ci_low": 0.08268812489366162,
+        "ci_high": 0.3442756142822381,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+            1009
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1297
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 5.263753983215435,
+        "support": 0.09393873067637802,
+        "ci_low": 0.032310330774053334,
+        "ci_high": 0.24353347148905813,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1297
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_entry_points.py",
+            88
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/lines.py",
+            253
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 1.8011678592137006,
+        "support": 0.03214424970641703,
+        "ci_low": 0.0057627024841136465,
+        "ci_high": 0.15987887228049785,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/httpie__cli/httpie/plugins/manager.py",
+            102
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_iterable",
+        "description": "argument 1 is iterable",
+        "voice": "defacto",
+        "n_observable": 40.078557849574366,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1446171409383055,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_sorted_before_call",
+        "description": "argument 1 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 40.078557849574366,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1446171409383055,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_callable",
+        "description": "argument 1 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 40.078557849574366,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1446171409383055,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.10831658613598061,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.10831658613598061,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.10831658613598061,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.10831658613598061,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "defacto",
+        "n_observable": 56.033905773639184,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.10831658613598061,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+            61
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+            1270
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_docs": [
+    {
+      "constraint_id": "arg0_iterable",
+      "description": "docstring describes input as iterable",
+      "voice": "docs",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<docstring>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    },
+    {
+      "constraint_id": "arg1_callable",
+      "description": "docstring mentions key callable",
+      "voice": "docs",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<docstring>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "spec_runtime": [
+    {
+      "constraint_id": "return_iterable",
+      "description": "groupby returns an iterator",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    },
+    {
+      "constraint_id": "arg0_sorted_before_call",
+      "description": "groupby does NOT enforce sorted input (no raise)",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 0.0,
+      "support": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "supporting_sites": [],
+      "contradicting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ]
+    }
+  ],
+  "drift_findings": []
+}

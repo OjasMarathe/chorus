@@ -1,0 +1,2165 @@
+{
+  "target_name": "groupby",
+  "target_module": "itertools",
+  "target_signature": "groupby(iterable, key=None)",
+  "n_call_sites": 30,
+  "call_sites": [
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+        "line_number": 6,
+        "enclosing_function": "buckets_by_category",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+        "line_number": 10,
+        "enclosing_function": "category_sizes",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+        "line_number": 9,
+        "enclosing_function": "group_csv_by_first_column",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+        "line_number": 13,
+        "enclosing_function": "top_categories",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/quick_count.py",
+        "line_number": 7,
+        "enclosing_function": "quick_counts",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/log_inspector.py",
+        "line_number": 7,
+        "enclosing_function": "errors_by_module",
+        "pre_call_guards": [
+          "errors = [l for l in log_lines if 'ERROR' in l]"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/log_inspector.py",
+        "line_number": 11,
+        "enclosing_function": "adjacent_repeats",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/scripts_user/log_inspector.py",
+        "line_number": 15,
+        "enclosing_function": "pairs_by_category",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+        "line_number": 9,
+        "enclosing_function": "test_groupby_returns_iterator",
+        "pre_call_guards": [
+          "data = sorted([('ERROR', 'boom'), ('INFO', 'hi')])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [
+          "list"
+        ],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+        "line_number": 14,
+        "enclosing_function": "test_groupby_empty",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [
+          "list"
+        ],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          "list"
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+        "line_number": 20,
+        "enclosing_function": "test_groupby_with_explicit_key",
+        "pre_call_guards": [
+          "items = sorted([1, 1, 2, 3, 3, 3])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_aggregation.py",
+        "line_number": 7,
+        "enclosing_function": "test_sum_by_category",
+        "pre_call_guards": [
+          "rows = sorted([('food', 5), ('toys', 3), ('food', 2)], key=lambda r: r[0])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_aggregation.py",
+        "line_number": 13,
+        "enclosing_function": "test_run_lengths",
+        "pre_call_guards": [
+          "seq = sorted([1, 1, 1, 2, 3, 3])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_aggregation.py",
+        "line_number": 19,
+        "enclosing_function": "test_groupby_preserves_sort_order_of_keys",
+        "pre_call_guards": [
+          "items = sorted(['apple', 'banana', 'blueberry', 'cherry'], key=lambda s: s[0])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_edge_cases.py",
+        "line_number": 7,
+        "enclosing_function": "test_single_element",
+        "pre_call_guards": [
+          "xs = sorted([42])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_edge_cases.py",
+        "line_number": 13,
+        "enclosing_function": "test_all_same",
+        "pre_call_guards": [
+          "xs = sorted([7, 7, 7, 7])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_batch.py",
+        "line_number": 8,
+        "enclosing_function": "test_batch_groups_correctly",
+        "pre_call_guards": [
+          "rows = sorted([{'date': '2024-01-01'}, {'date': '2024-01-02'}, {'date': '2024-01"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/tests/test_batch.py",
+        "line_number": 14,
+        "enclosing_function": "test_groupby_on_already_sorted_input",
+        "pre_call_guards": [
+          "xs = sorted([3, 1, 2, 2, 1, 3])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": true,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.4,
+      "w_defacto": 1.2000000000000002
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/aggregate_metrics.py",
+        "line_number": 12,
+        "enclosing_function": "metrics_per_host",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/aggregate_metrics.py",
+        "line_number": 18,
+        "enclosing_function": "count_distinct_users",
+        "pre_call_guards": [
+          "keys = [e['user'] for e in events]"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/dedupe.py",
+        "line_number": 9,
+        "enclosing_function": "deduplicate_adjacent",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/dedupe.py",
+        "line_number": 13,
+        "enclosing_function": "first_of_each",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/safe_grouper.py",
+        "line_number": 8,
+        "enclosing_function": "grouped_safely",
+        "pre_call_guards": [
+          "sorted_items = sorted(items, key=lambda p: p[0])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": true,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.3,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/analytics.py",
+        "line_number": 6,
+        "enclosing_function": "session_counts",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/analytics.py",
+        "line_number": 10,
+        "enclosing_function": "first_per_user",
+        "pre_call_guards": [],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": false,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+        "line_number": 10,
+        "enclosing_function": "stream_groups",
+        "pre_call_guards": [],
+        "in_try_block": true,
+        "caught_exceptions": [
+          "TypeError"
+        ],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": false,
+      "module_inbound_degree": 0,
+      "has_type_annotations": true,
+      "exception_handler_depth": 1,
+      "caller_mtime": null,
+      "w_intent": 1.0,
+      "w_defacto": 1.6
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/mylib/log_processing.py",
+        "line_number": 12,
+        "enclosing_function": "group_log_lines_by_level",
+        "pre_call_guards": [
+          "by_level = sorted(lines, key=lambda x: x[0])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": true,
+      "module_inbound_degree": 0,
+      "has_type_annotations": true,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.8,
+      "w_defacto": 1.1
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/mylib/log_processing.py",
+        "line_number": 20,
+        "enclosing_function": "consecutive_runs",
+        "pre_call_guards": [
+          "assert seq == sorted(seq)"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": true,
+      "module_inbound_degree": 0,
+      "has_type_annotations": true,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.8,
+      "w_defacto": 1.1
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/mylib/event_grouper.py",
+        "line_number": 12,
+        "enclosing_function": "group_by_session",
+        "pre_call_guards": [
+          "sorted_events = sorted(events, key=lambda e: e['session_id'])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": true,
+      "module_inbound_degree": 0,
+      "has_type_annotations": true,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.8,
+      "w_defacto": 1.1
+    },
+    {
+      "features": {
+        "file_path": "/Users/ojas/chorus/corpus/groupby_case/mylib/batch_records.py",
+        "line_number": 14,
+        "enclosing_function": "batch_by_date",
+        "pre_call_guards": [
+          "sorted_records = sorted(records, key=lambda r: r['date'])"
+        ],
+        "in_try_block": false,
+        "caught_exceptions": [],
+        "raises_in_except": false,
+        "return_used_as_iterable": true,
+        "return_subscripted": false,
+        "return_attribute_accessed": [],
+        "return_coerced_to": [],
+        "return_compared_to_none": false,
+        "return_awaited": false,
+        "return_unused": false,
+        "arg_count": 1,
+        "arg_types_inferred": [
+          null
+        ],
+        "arg_is_literal": [
+          false
+        ],
+        "inside_with_block": false,
+        "caller_mutates_return": false
+      },
+      "is_test_code": false,
+      "is_internal_caller": true,
+      "module_inbound_degree": 0,
+      "has_type_annotations": true,
+      "exception_handler_depth": 0,
+      "caller_mtime": null,
+      "w_intent": 1.8,
+      "w_defacto": 1.1
+    }
+  ],
+  "spec_intent": {
+    "voice": "intent",
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 37.499999999999986,
+        "support": 1.0,
+        "ci_low": 0.8814172717830379,
+        "ci_high": 0.9999999999999999,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ],
+        "contradicting_sites": []
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 37.499999999999986,
+        "support": 1.0,
+        "ci_low": 0.8814172717830379,
+        "ci_high": 0.9999999999999999,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 1.0,
+        "n_supporting": 1.0,
+        "support": 1.0,
+        "ci_low": 0.20654931437723745,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ],
+        "contradicting_sites": []
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 21.100000000000005,
+        "support": 0.562666666666667,
+        "ci_low": 0.38425239254388954,
+        "ci_high": 0.7262185721862519,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            9
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            20
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_aggregation.py",
+            7
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 1.0,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 1.0,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 1.0,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "intent",
+        "n_observable": 1.0,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "intent",
+        "n_observable": 1.0,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 1.4,
+        "support": 0.03733333333333334,
+        "ci_low": 0.0069221770288141055,
+        "ci_high": 0.17747304081461485,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            14
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 1.4,
+        "support": 0.03733333333333334,
+        "ci_low": 0.0069221770288141055,
+        "ci_high": 0.17747304081461485,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            14
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "intent",
+        "n_observable": 37.499999999999986,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 6.938893903907228e-18,
+        "ci_high": 0.11858272821696209,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_defacto": {
+    "voice": "defacto",
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 42.00000000000001,
+        "support": 1.0,
+        "ci_low": 0.8840971575819222,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ],
+        "contradicting_sites": []
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 42.00000000000001,
+        "support": 1.0,
+        "ci_low": 0.8840971575819222,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 1.6,
+        "n_supporting": 1.6,
+        "support": 1.0,
+        "ci_low": 0.20654931437723745,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ],
+        "contradicting_sites": []
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 16.8,
+        "support": 0.39999999999999997,
+        "ci_low": 0.24440470810216408,
+        "ci_high": 0.5787758603814516,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            9
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            20
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_aggregation.py",
+            7
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 1.6,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 1.6,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 1.6,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 1.6,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 1.6,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934506856227626,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/external/streaming.py",
+            10
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 1.2000000000000002,
+        "support": 0.02857142857142857,
+        "ci_low": 0.004455926603861293,
+        "ci_high": 0.16196675339032648,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            14
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 1.2000000000000002,
+        "support": 0.02857142857142857,
+        "ci_low": 0.004455926603861293,
+        "ci_high": 0.16196675339032648,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/tests/test_log_processing.py",
+            14
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "defacto",
+        "n_observable": 42.00000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.11590284241807795,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            6
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/report_buckets.py",
+            10
+          ],
+          [
+            "/Users/ojas/chorus/corpus/groupby_case/scripts_user/csv_report.py",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_docs": [
+    {
+      "constraint_id": "arg0_iterable",
+      "description": "docstring describes input as iterable",
+      "voice": "docs",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<docstring>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    },
+    {
+      "constraint_id": "arg1_callable",
+      "description": "docstring mentions key callable",
+      "voice": "docs",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<docstring>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "spec_runtime": [
+    {
+      "constraint_id": "arg0_iterable",
+      "description": "groupby accepts an iterable as arg 0",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    },
+    {
+      "constraint_id": "return_iterable",
+      "description": "groupby returns an iterable",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    },
+    {
+      "constraint_id": "arg0_sorted_before_call",
+      "description": "runtime ENFORCES sorted input (raises if not)",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 0.0,
+      "support": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "supporting_sites": [],
+      "contradicting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ]
+    },
+    {
+      "constraint_id": "arg1_callable",
+      "description": "groupby accepts an optional callable key",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    },
+    {
+      "constraint_id": "may_raise_TypeError",
+      "description": "groupby raises TypeError on None input",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "drift_findings": [
+    {
+      "kind": "caller_misuse",
+      "constraint_id": "arg0_iterable",
+      "description": "docstring describes input as iterable",
+      "voices_that_agree": [
+        "docs",
+        "runtime"
+      ],
+      "voices_that_disagree": [
+        "defacto"
+      ],
+      "evidence_snippets": [
+        "docs+runtime assert this constraint but production callers do not respect it"
+      ],
+      "severity": "warning"
+    },
+    {
+      "kind": "latent_bug",
+      "constraint_id": "arg0_sorted_before_call",
+      "description": "runtime ENFORCES sorted input (raises if not)",
+      "voices_that_agree": [
+        "intent"
+      ],
+      "voices_that_disagree": [
+        "defacto"
+      ],
+      "evidence_snippets": [
+        "intent voice support: 56% (95% CI [0.38, 0.73], n=37.5)",
+        "defacto voice support: 40% (95% CI [0.24, 0.58], n=42.0)",
+        "signal: support gap +16%"
+      ],
+      "severity": "warning"
+    },
+    {
+      "kind": "caller_misuse",
+      "constraint_id": "arg1_callable",
+      "description": "docstring mentions key callable",
+      "voices_that_agree": [
+        "docs",
+        "runtime"
+      ],
+      "voices_that_disagree": [
+        "defacto"
+      ],
+      "evidence_snippets": [
+        "docs+runtime assert this constraint but production callers do not respect it"
+      ],
+      "severity": "warning"
+    },
+    {
+      "kind": "stale_docs",
+      "constraint_id": "return_iterable",
+      "description": "the return value is consumed as an iterable",
+      "voices_that_agree": [
+        "intent",
+        "defacto",
+        "runtime"
+      ],
+      "voices_that_disagree": [
+        "docs"
+      ],
+      "evidence_snippets": [
+        "consensus among intent/defacto/runtime; docstring silent"
+      ],
+      "severity": "info"
+    }
+  ],
+  "nl_summary": "The `groupby` function from the `itertools` module appears to take an iterable as its first argument, as indicated by the docstring (arg0_iterable) and observed at runtime (arg0_iterable). This iterable is expected to be consumed by the function, and the function itself returns an iterable (return_iterable), which is then used by the caller. The function also accepts an optional callable key as its second argument (arg1_callable). The input iterable is expected to be sorted before being passed to the function, although this is not explicitly enforced by the function itself, and instead, it is the caller's responsibility. The function may raise a TypeError if given None as input (may_raise_TypeError). The return value of the function is consumed as an iterable by the caller (return_iterable). Notably, there is disagreement across voices regarding whether the input iterable must be sorted before the function call, with the runtime evidence suggesting that the function does not enforce this (arg0_sorted_before_call), while other evidence implies that sorting is necessary for correct functionality.",
+  "drafted_lean_spec": "/-- Chorus-inferred precondition for groupby. -/\ndef groupby_pre (iterable : Type) (key : Option (iterable \u2192 Type)) : Prop := \n  Nonempty iterable\n\n/-- Chorus-inferred postcondition for groupby. -/\ndef groupby_post (result : Type) (iterable : Type) (key : Option (iterable \u2192 Type)) : Prop := \n  \u2200 (x : result), Iterable x",
+  "drift_narrations": {
+    "caller_misuse:arg0_iterable:0": "The Chorus tool has found a potential issue with how you're using a function. It seems that the function's documentation says it expects an input that can be iterated over (like a list or array), but the way you're actually using it doesn't match this. To fix this, you should check your code to make sure you're passing the correct type of input to the function, and consider updating your code to match what the documentation says it expects. By doing so, you can avoid potential errors and make your code more reliable.",
+    "latent_bug:arg0_sorted_before_call:1": "Chorus has found a potential issue, known as a \"latent bug\", in your code. This means that the code expects the input to be sorted, and will raise an error if it's not, but this requirement isn't clearly stated in the code's specifications. To avoid problems, you should make sure to sort the input before passing it to the code, or update the specifications to reflect this requirement. By doing so, you can ensure that your code works as intended and avoid any potential errors.",
+    "caller_misuse:arg1_callable:2": "The Chorus tool has found a potential issue with how a function is being used, which is causing a mismatch between what the documentation says and how the function is actually being used. This is a warning, not an error, but it's still a good idea to review the function and its documentation to make sure everything is consistent. To fix this, you should check the function's documentation and make sure it accurately reflects how the function is being used, and consider updating the documentation or the function call to match. By addressing this issue, you can help ensure that your code is reliable and easy to understand.",
+    "stale_docs:return_iterable:3": "Chorus has found a discrepancy in your code's documentation. The issue is that the documentation says the function returns something that can be used in a specific way, but the actual code and how it's being used say otherwise. To fix this, you should update your documentation to match how the function is actually being used, specifically that its return value is being treated as a collection of items that can be looped through. By making this change, you'll ensure that your documentation is accurate and helpful for anyone using your code."
+  },
+  "corpus_root": "/Users/ojas/chorus/corpus/groupby_case",
+  "elapsed_s": 5.590986013412476
+}

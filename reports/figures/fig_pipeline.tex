@@ -1,0 +1,71 @@
+% The measurement pipeline actually used for RQ1-RQ3.
+% Replaces the stale "Chorus drift detector / LLM narrator" diagram.
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds}
+\definecolor{callerc}{HTML}{2E6DA4}
+\definecolor{calleec}{HTML}{1F7A4D}
+\definecolor{joinc}{HTML}{6E3F8F}
+\definecolor{outc}{HTML}{B03A2E}
+\definecolor{boxbg}{HTML}{F6F7F9}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000\relax
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  node distance=6mm,
+  box/.style={draw=#1, fill=boxbg, rounded corners=2pt, align=center,
+              inner sep=4pt, minimum height=8.5mm, text width=31mm, line width=0.7pt},
+  lbl/.style={font=\sffamily\scriptsize\itshape, text=black!55},
+  ar/.style={-{Stealth[length=4pt]}, line width=0.7pt, draw=black!55},
+]
+
+% ---- caller side ----
+\node[box=callerc] (repos) {160 repositories\\\scriptsize 56{,}572 Python files};
+\node[box=callerc, below=of repos] (harv)
+  {\textbf{AST harvester}\\\scriptsize import-aware matching,\\[-1pt]
+   \scriptsize bounded var tracking};
+\node[box=callerc, below=of harv] (sites)
+  {31{,}719 call sites\\\scriptsize guards, \texttt{try}, \texttt{with}, usage};
+\node[box=callerc, below=of sites] (meta)
+  {\textbf{Caller attributes}\\\scriptsize annotations, docstrings,\\[-1pt]
+   \scriptsize tests, CI checker};
+
+% ---- callee side ----
+\node[box=calleec, right=12mm of repos] (targets)
+  {26 callee functions\\\scriptsize 6 contract facets};
+\node[box=calleec, below=of targets] (oracle)
+  {\textbf{Probing oracle}\\\scriptsize differential, boundary,\\[-1pt]
+   \scriptsize multi-input malformed};
+\node[box=calleec, below=of oracle] (gt)
+  {71 proven constraints\\\scriptsize 7 marked undetermined};
+
+% ---- join ----
+\node[box=joinc, below=13mm of meta, xshift=21mm, text width=44mm] (join)
+  {\textbf{Did the caller discharge}\\\textbf{the obligation?}\\\scriptsize one boolean per call site};
+
+\node[box=joinc, below=of join, text width=44mm] (mh)
+  {\textbf{Stratified estimator}\\\scriptsize Mantel--Haenszel by project,\\[-1pt]
+   \scriptsize callee, CI enforcement, docs};
+
+\node[box=outc, below=of mh, xshift=-22mm, text width=31mm] (triage)
+  {\textbf{Manual triage}\\\scriptsize 180 sites, 3 rounds};
+\node[box=outc, below=of mh, xshift=22mm, text width=31mm] (mc)
+  {\textbf{Monte Carlo}\\\scriptsize latent-crash density};
+
+\draw[ar] (repos) -- (harv);
+\draw[ar] (harv) -- (sites);
+\draw[ar] (sites) -- (meta);
+\draw[ar] (targets) -- (oracle);
+\draw[ar] (oracle) -- (gt);
+\draw[ar] (meta.south) -- ++(0,-4mm) -| (join.north);
+\draw[ar] (gt.south) -- ++(0,-4mm) -| (join.north);
+\draw[ar] (join) -- (mh);
+\draw[ar] (mh.south) -- ++(0,-3mm) -| (triage.north);
+\draw[ar] (mh.south) -- ++(0,-3mm) -| (mc.north);
+
+\node[lbl, anchor=south] at ([yshift=1.5mm]repos.north) {what callers do};
+\node[lbl, anchor=south] at ([yshift=1.5mm]targets.north) {what callees require};
+\node[lbl, text width=30mm, align=left, anchor=west]
+  at ([xshift=3mm]mh.east) {};
+\end{tikzpicture}
+\end{document}

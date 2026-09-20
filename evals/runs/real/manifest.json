@@ -1,0 +1,962 @@
+[
+  {
+    "slug": "pallets/flask",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pallets__flask",
+    "sha": "36e4a824f340fdee7ed50937ba8e7f6bc7d17f81",
+    "py_files": 83
+  },
+  {
+    "slug": "pallets/click",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pallets__click",
+    "sha": "679a7a0eccbdded7a6e85680bdaaf08003765e01",
+    "py_files": 63
+  },
+  {
+    "slug": "pallets/jinja",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja",
+    "sha": "5ef70112a1ff19c05324ff889dd30405b1002044",
+    "py_files": 60
+  },
+  {
+    "slug": "pallets/werkzeug",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pallets__werkzeug",
+    "sha": "1b00618e787f40dfb21eba29caf8f8be7c8e1d93",
+    "py_files": 138
+  },
+  {
+    "slug": "pallets/itsdangerous",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pallets__itsdangerous",
+    "sha": "672971d66a2ef9f85151e53283113f33d642dabd",
+    "py_files": 15
+  },
+  {
+    "slug": "pallets/markupsafe",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pallets__markupsafe",
+    "sha": "b2e4d9c7687be25695fffbe93a37622302b24fb1",
+    "py_files": 12
+  },
+  {
+    "slug": "encode/starlette",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/encode__starlette",
+    "sha": "de970d7b3facb853eb7ad077decbf3d94f2aab6c",
+    "py_files": 67
+  },
+  {
+    "slug": "encode/httpx",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/encode__httpx",
+    "sha": "b5addb64f0161ff6bfe94c124ef76f6a1fba5254",
+    "py_files": 60
+  },
+  {
+    "slug": "encode/uvicorn",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/encode__uvicorn",
+    "sha": "9bd4404cca9506e9ba4f46b69ef72d011ceef2bd",
+    "py_files": 84
+  },
+  {
+    "slug": "encode/django-rest-framework",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/encode__django-rest-framework",
+    "sha": "b92edf53e21b2de16af5d13529591f1c0d415f93",
+    "py_files": 155
+  },
+  {
+    "slug": "tiangolo/fastapi",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi",
+    "sha": "702fea83bb3ef0b558104835d7936af49650fb2d",
+    "py_files": 1129
+  },
+  {
+    "slug": "tiangolo/typer",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tiangolo__typer",
+    "sha": "a80f6e5ecd74f32b983cca336a2f3cba98d9853a",
+    "py_files": 637
+  },
+  {
+    "slug": "tiangolo/sqlmodel",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tiangolo__sqlmodel",
+    "sha": "7fec3bcbdbca5b29b21ac4777e3fb341d8a7e4e1",
+    "py_files": 317
+  },
+  {
+    "slug": "bottlepy/bottle",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/bottlepy__bottle",
+    "sha": "cbd569c447b3fd53f194cef9a306146ce6a07a59",
+    "py_files": 30
+  },
+  {
+    "slug": "falconry/falcon",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/falconry__falcon",
+    "sha": "e578d21c2a1f61d6021b53484b8c4fb8cf185954",
+    "py_files": 268
+  },
+  {
+    "slug": "Pylons/pyramid",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Pylons__pyramid",
+    "sha": "948c6bac3b8ec5160e85e3bf9653c767c978ed94",
+    "py_files": 552
+  },
+  {
+    "slug": "cherrypy/cherrypy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/cherrypy__cherrypy",
+    "sha": "1f75bc9eed8e0e385f64f368bd69f58d96fb8c2b",
+    "py_files": 111
+  },
+  {
+    "slug": "tornadoweb/tornado",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tornadoweb__tornado",
+    "sha": "85b6917d05a84a6d26b7488b2b56d0b52c107a0f",
+    "py_files": 107
+  },
+  {
+    "slug": "aio-libs/aiohttp",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/aio-libs__aiohttp",
+    "sha": "3497f81087cc8dee900f22cc4c431ccba6aff419",
+    "py_files": 172
+  },
+  {
+    "slug": "sanic-org/sanic",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sanic-org__sanic",
+    "sha": "5ffc7b3710838eaf016d2f9612a86a08626915e5",
+    "py_files": 332
+  },
+  {
+    "slug": "benoitc/gunicorn",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/benoitc__gunicorn",
+    "sha": "afc7d2fd5dd9f1de455b1be6c10044030c0adf8e",
+    "py_files": 459
+  },
+  {
+    "slug": "wagtail/wagtail",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/wagtail__wagtail",
+    "sha": "0b791f86be16655a85e8b7cf34b584c4a4c88d38",
+    "py_files": 1324
+  },
+  {
+    "slug": "django-cms/django-cms",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/django-cms__django-cms",
+    "sha": "f4b71dd76f1469108e19b85c2eb7b7bdaffacc2c",
+    "py_files": 442
+  },
+  {
+    "slug": "psf/requests",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/psf__requests",
+    "sha": "4ed3d1b3204caa6806a36125a39589044a02e807",
+    "py_files": 37
+  },
+  {
+    "slug": "urllib3/urllib3",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/urllib3__urllib3",
+    "sha": "09217b75d51f3c74d089b587f1be813b6bdfc7d7",
+    "py_files": 81
+  },
+  {
+    "slug": "httpie/cli",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/httpie__cli",
+    "sha": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+    "py_files": 133
+  },
+  {
+    "slug": "kennethreitz/records",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/kennethreitz__records",
+    "sha": "ea4273695cee6da42edf1cb294d1f2a4505470fc",
+    "py_files": 9
+  },
+  {
+    "slug": "requests/toolbelt",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/requests__toolbelt",
+    "sha": "bcd5f7be229e14089052be7e3b527ebcea0ae7b8",
+    "py_files": 65
+  },
+  {
+    "slug": "paramiko/paramiko",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/paramiko__paramiko",
+    "sha": "142f593e40ad767c5e3556cbace66dc84589620c",
+    "py_files": 70
+  },
+  {
+    "slug": "fabric/fabric",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/fabric__fabric",
+    "sha": "ded51893f02c33d2bc7c157624c44a039a952037",
+    "py_files": 49
+  },
+  {
+    "slug": "scikit-learn/scikit-learn",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn",
+    "sha": "7a6ed871e03e95de276b0bc354ffb21e8399de59",
+    "py_files": 1036
+  },
+  {
+    "slug": "statsmodels/statsmodels",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/statsmodels__statsmodels",
+    "sha": "8d85a036294e79ed6faeb7a0609eafff869ef6f8",
+    "py_files": 1243
+  },
+  {
+    "slug": "networkx/networkx",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx",
+    "sha": "bd45cfe38f6e4eb3aac1aca073acad24285b87de",
+    "py_files": 693
+  },
+  {
+    "slug": "mwaskom/seaborn",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/mwaskom__seaborn",
+    "sha": "f04b6cd5484267a0885d1fed068e99dff3a1b226",
+    "py_files": 151
+  },
+  {
+    "slug": "dask/dask",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/dask__dask",
+    "sha": "9dc535daa30d7d36d63d4a003b54342fbc7032db",
+    "py_files": 365
+  },
+  {
+    "slug": "optuna/optuna",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/optuna__optuna",
+    "sha": "7d08bfa1824606d7caedb80abfd8558bc63826d7",
+    "py_files": 381
+  },
+  {
+    "slug": "mlflow/mlflow",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow",
+    "sha": "215b274dc702a10147c86e48dfff692f1350bf30",
+    "py_files": 2690
+  },
+  {
+    "slug": "wandb/wandb",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/wandb__wandb",
+    "sha": "32766d09f5926423ca01163422b1a1a30ffc621a",
+    "py_files": 951
+  },
+  {
+    "slug": "gradio-app/gradio",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/gradio-app__gradio",
+    "sha": "15ce43720d1611f44e4661c74d604eabe0d04daf",
+    "py_files": 783
+  },
+  {
+    "slug": "streamlit/streamlit",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/streamlit__streamlit",
+    "sha": "a807ca5f8274de0eb708729cb40266f6321b82cc",
+    "py_files": 1216
+  },
+  {
+    "slug": "bokeh/bokeh",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/bokeh__bokeh",
+    "sha": "294c9fced6ffcf6b2974d19c352b78bc57f0bedf",
+    "py_files": 1300
+  },
+  {
+    "slug": "altair-viz/altair",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/altair-viz__altair",
+    "sha": "b2ca919d5997abd8e3027ed2406e4e2dd342c789",
+    "py_files": 431
+  },
+  {
+    "slug": "pydata/xarray",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pydata__xarray",
+    "sha": "8de862c29544c2fb1957ce20985745952bc81de7",
+    "py_files": 241
+  },
+  {
+    "slug": "sympy/sympy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy",
+    "sha": "6e5b7af0f803eacf02487b428dd0cba1ace90fbb",
+    "py_files": 1608
+  },
+  {
+    "slug": "huggingface/datasets",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/huggingface__datasets",
+    "sha": "3e2c1a6c33b883fd9710f55f7b6fa4ab64d0ee07",
+    "py_files": 255
+  },
+  {
+    "slug": "huggingface/tokenizers",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/huggingface__tokenizers",
+    "sha": "4408491d59ac793927e52cd0efce3ee82456d062",
+    "py_files": 23
+  },
+  {
+    "slug": "keras-team/keras",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/keras-team__keras",
+    "sha": "0b29b7f410e7a3595f8e0ead88a1d8293f2f642a",
+    "py_files": 990
+  },
+  {
+    "slug": "pytorch/vision",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pytorch__vision",
+    "sha": "7b0e250acf82aac5a2389f54c6855da17bfeace9",
+    "py_files": 292
+  },
+  {
+    "slug": "scrapinghub/dateparser",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/scrapinghub__dateparser",
+    "sha": "5e77cac26af912ba0a2d8a7e23b0a304a8f0b5f7",
+    "py_files": 282
+  },
+  {
+    "slug": "psf/black",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/psf__black",
+    "sha": "8140f6e47ed15762ec0bf0d03ee03869fa655ce2",
+    "py_files": 336
+  },
+  {
+    "slug": "PyCQA/flake8",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/PyCQA__flake8",
+    "sha": "bb943328eff3518ee193adbddffdfe15e239c3f7",
+    "py_files": 77
+  },
+  {
+    "slug": "PyCQA/isort",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/PyCQA__isort",
+    "sha": "0740d0caf6f21843782fcb726bedeca0c19dc12b",
+    "py_files": 110
+  },
+  {
+    "slug": "PyCQA/pylint",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pylint",
+    "sha": "ba5c0c79bc9c5f752404de96e4cde7e3aa684c82",
+    "py_files": 2469
+  },
+  {
+    "slug": "PyCQA/bandit",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit",
+    "sha": "3b5e651fd657a0251d44c9ea86f18c429246cf2c",
+    "py_files": 196
+  },
+  {
+    "slug": "PyCQA/pycodestyle",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pycodestyle",
+    "sha": "d6c38543a95c3adec7958fc659f4081972a3f1d1",
+    "py_files": 59
+  },
+  {
+    "slug": "PyCQA/pydocstyle",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle",
+    "sha": "8d0cdfc93e86e096bb5753f07dc5c7c373e63837",
+    "py_files": 38
+  },
+  {
+    "slug": "python/mypy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python__mypy",
+    "sha": "8d30064580c4273542f56ab2e9ed6a17caeea8ac",
+    "py_files": 446
+  },
+  {
+    "slug": "google/yapf",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/google__yapf",
+    "sha": "12005095296072751e3e4c1f33a047d41b0ce18d",
+    "py_files": 73
+  },
+  {
+    "slug": "asottile/pyupgrade",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/asottile__pyupgrade",
+    "sha": "fbad673bb8f149f3c6022a7dd9c616d39ad8a5e2",
+    "py_files": 119
+  },
+  {
+    "slug": "pre-commit/pre-commit",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pre-commit__pre-commit",
+    "sha": "a9bba55a3f74068b53f4bd4d831d7e05e34eae6c",
+    "py_files": 134
+  },
+  {
+    "slug": "nedbat/coveragepy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/nedbat__coveragepy",
+    "sha": "f108ca8976091480f445616dd0868633f8325eeb",
+    "py_files": 169
+  },
+  {
+    "slug": "pytest-dev/pytest",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest",
+    "sha": "0e0f7813327ca0ef65feb457cf9a5885e9ba7cb9",
+    "py_files": 270
+  },
+  {
+    "slug": "pytest-dev/pytest-cov",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest-cov",
+    "sha": "574f0c59cf89efae3681394161baec3fe08f51ff",
+    "py_files": 15
+  },
+  {
+    "slug": "pytest-dev/pytest-mock",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest-mock",
+    "sha": "445fd4d3daa8ed4c6d5428a77880da2e03d2f721",
+    "py_files": 6
+  },
+  {
+    "slug": "tox-dev/tox",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tox-dev__tox",
+    "sha": "99f44217141bba52b00882efec7ab2682f6271a9",
+    "py_files": 262
+  },
+  {
+    "slug": "pypa/virtualenv",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv",
+    "sha": "4c946c2555260b87d94b2f8ede45215e2f75e70b",
+    "py_files": 163
+  },
+  {
+    "slug": "pypa/pip",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pypa__pip",
+    "sha": "6b0011b49a068c62f65389bf4cea7af5d28cb002",
+    "py_files": 642
+  },
+  {
+    "slug": "pypa/setuptools",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools",
+    "sha": "725b3e7fd20ca2e46d223812c32ad7c54b76fc52",
+    "py_files": 327
+  },
+  {
+    "slug": "pypa/build",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pypa__build",
+    "sha": "9c61a763eebbfb718034c9b4bb784a81cae4e495",
+    "py_files": 36
+  },
+  {
+    "slug": "pypa/wheel",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pypa__wheel",
+    "sha": "b25c3c2ef5c789116b0545889aea68f5f65185a7",
+    "py_files": 27
+  },
+  {
+    "slug": "pypa/pipenv",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv",
+    "sha": "3f1b272abd51d7d7ab7f5935bb6b25da86e93e8b",
+    "py_files": 707
+  },
+  {
+    "slug": "python-poetry/poetry",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-poetry__poetry",
+    "sha": "f46702336862f30050d5c641d5ed6f7568ded793",
+    "py_files": 441
+  },
+  {
+    "slug": "pdm-project/pdm",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pdm-project__pdm",
+    "sha": "096f587903133af3b92842158496cd37731037ac",
+    "py_files": 243
+  },
+  {
+    "slug": "jazzband/pip-tools",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jazzband__pip-tools",
+    "sha": "5b0f22581bd723fbeca390505a8a82edafbdebda",
+    "py_files": 72
+  },
+  {
+    "slug": "sphinx-doc/sphinx",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sphinx-doc__sphinx",
+    "sha": "b04a2101295ac3fb725b16111eda0284b6da4cca",
+    "py_files": 774
+  },
+  {
+    "slug": "mkdocs/mkdocs",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/mkdocs__mkdocs",
+    "sha": "2862536793b3c67d9d83c33e0dd6d50a791928f8",
+    "py_files": 65
+  },
+  {
+    "slug": "squidfunk/mkdocs-material",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/squidfunk__mkdocs-material",
+    "sha": "1c73dca3ff4909e4cddd0d3b6e272298e902dec7",
+    "py_files": 155
+  },
+  {
+    "slug": "sqlalchemy/sqlalchemy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy",
+    "sha": "d59159ca08cdf661f97d19d2966071a1b1d3df80",
+    "py_files": 669
+  },
+  {
+    "slug": "sqlalchemy/alembic",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__alembic",
+    "sha": "b42ebe1ff576e02b8bfc9ef1c3c3a5fd1ac41bf4",
+    "py_files": 120
+  },
+  {
+    "slug": "MagicStack/asyncpg",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/MagicStack__asyncpg",
+    "sha": "6695db76c36f903044bccf8d2d216540c74a7a24",
+    "py_files": 52
+  },
+  {
+    "slug": "psycopg/psycopg2",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/psycopg__psycopg2",
+    "sha": "f650e7afed0c94f596594e8328a0c7fa65a9d0e5",
+    "py_files": 51
+  },
+  {
+    "slug": "mongodb/mongo-python-driver",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/mongodb__mongo-python-driver",
+    "sha": "b566879affc69f9e85c16e393ea2cef4633a6ad2",
+    "py_files": 434
+  },
+  {
+    "slug": "redis/redis-py",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/redis__redis-py",
+    "sha": "e4168f0f7ca45dc2a425f52abf8f761015669f77",
+    "py_files": 324
+  },
+  {
+    "slug": "coleifer/peewee",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/coleifer__peewee",
+    "sha": "1594d56a90d4674e873324efef561a04aa805331",
+    "py_files": 98
+  },
+  {
+    "slug": "python-trio/trio",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-trio__trio",
+    "sha": "50b9825f7ef6630c2326001cc9323c714c05355d",
+    "py_files": 162
+  },
+  {
+    "slug": "agronholm/anyio",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/agronholm__anyio",
+    "sha": "9e2b5924e54ce5fa6aacc0640846c1a360a45178",
+    "py_files": 79
+  },
+  {
+    "slug": "celery/celery",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/celery__celery",
+    "sha": "d6131816f172750f7ba6204f903cd2fc243853ad",
+    "py_files": 416
+  },
+  {
+    "slug": "celery/kombu",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/celery__kombu",
+    "sha": "c52097d3194733f742ed3daf2450331aecbd43f0",
+    "py_files": 189
+  },
+  {
+    "slug": "rq/rq",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/rq__rq",
+    "sha": "0e9ffe2901a68b1847721fd0b9c45d872f2887d3",
+    "py_files": 89
+  },
+  {
+    "slug": "Bogdanp/dramatiq",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Bogdanp__dramatiq",
+    "sha": "e9e7c4312308a8c7c27896c64a6f437af07dce18",
+    "py_files": 121
+  },
+  {
+    "slug": "agronholm/apscheduler",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/agronholm__apscheduler",
+    "sha": "4de063392ff59f4df6ec0f4e3e2020539d79fdc9",
+    "py_files": 72
+  },
+  {
+    "slug": "dbader/schedule",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/dbader__schedule",
+    "sha": "82a43db1b938d8fdf60103bd41f329e06c8d3651",
+    "py_files": 4
+  },
+  {
+    "slug": "boto/boto3",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/boto__boto3",
+    "sha": "79f46cc4d5913c34004747906cf508e6d0bbea1f",
+    "py_files": 104
+  },
+  {
+    "slug": "boto/botocore",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/boto__botocore",
+    "sha": "672b235c1b7a45e25e688cf28344342544bdeca8",
+    "py_files": 290
+  },
+  {
+    "slug": "docker/docker-py",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/docker__docker-py",
+    "sha": "56343ddf8f0c44281e151c2dad016c16cdb8393d",
+    "py_files": 136
+  },
+  {
+    "slug": "kubernetes-client/python",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/kubernetes-client__python",
+    "sha": "0d98a99a96e4e8930f1cecf4b8ff82ec3d4cd58d",
+    "py_files": 2019
+  },
+  {
+    "slug": "localstack/localstack",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack",
+    "sha": "8b9a79f05846835cf4dff63ab7eefdde9df83783",
+    "py_files": 1943
+  },
+  {
+    "slug": "pyinfra-dev/pyinfra",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pyinfra-dev__pyinfra",
+    "sha": "b3795cfa0302a63a8558b9f470fb4c04c4747aa7",
+    "py_files": 249
+  },
+  {
+    "slug": "open-telemetry/opentelemetry-python",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/open-telemetry__opentelemetry-python",
+    "sha": "5321c606f216c8262da949e85d46a18621484ea9",
+    "py_files": 756
+  },
+  {
+    "slug": "scrapy/scrapy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy",
+    "sha": "9559cbee1e7344d9746b2e2164d10a9d6575f9d1",
+    "py_files": 443
+  },
+  {
+    "slug": "scrapy/parsel",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/scrapy__parsel",
+    "sha": "08625d09d388e485cd8205f1da5b5212f11a6795",
+    "py_files": 15
+  },
+  {
+    "slug": "codelucas/newspaper",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/codelucas__newspaper",
+    "sha": "f8e3cb63c87ff53080fab77f4bafef2ecf8179f7",
+    "py_files": 28
+  },
+  {
+    "slug": "ytdl-org/youtube-dl",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/ytdl-org__youtube-dl",
+    "sha": "956b8c585591b401a543e409accb163eeaaa1193",
+    "py_files": 902
+  },
+  {
+    "slug": "yt-dlp/yt-dlp",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp",
+    "sha": "c7fb478d21e9e59524befbe23f7801bb267fb880",
+    "py_files": 1128
+  },
+  {
+    "slug": "html5lib/html5lib-python",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/html5lib__html5lib-python",
+    "sha": "fd4f032bc090d44fb11a84b352dad7cbee0a4745",
+    "py_files": 60
+  },
+  {
+    "slug": "pyparsing/pyparsing",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing",
+    "sha": "efd56db4e59f36b1673ce0eb0823e3afaa9d1201",
+    "py_files": 155
+  },
+  {
+    "slug": "kurtmckee/feedparser",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/kurtmckee__feedparser",
+    "sha": "a22c5521cbb109871f1a2318948581901bd47e26",
+    "py_files": 54
+  },
+  {
+    "slug": "chardet/chardet",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/chardet__chardet",
+    "sha": "e9603fad69cdc5d34d03616682650acd4891eb5d",
+    "py_files": 110
+  },
+  {
+    "slug": "mitmproxy/mitmproxy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy",
+    "sha": "3500dacba0a18f130e9d4c262393162e1538204c",
+    "py_files": 582
+  },
+  {
+    "slug": "sqlmapproject/sqlmap",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap",
+    "sha": "5365c7e53d03c268b14cfc924398340d1365e863",
+    "py_files": 688
+  },
+  {
+    "slug": "pyca/cryptography",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pyca__cryptography",
+    "sha": "6dafa6b6f6f980ddd2f667836364c9db5b303942",
+    "py_files": 243
+  },
+  {
+    "slug": "jpadilla/pyjwt",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jpadilla__pyjwt",
+    "sha": "b9f6a9d79c4368f294c2e01e873ba339c034d497",
+    "py_files": 26
+  },
+  {
+    "slug": "Textualize/rich",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Textualize__rich",
+    "sha": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f",
+    "py_files": 213
+  },
+  {
+    "slug": "Textualize/textual",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Textualize__textual",
+    "sha": "06dbeef4bb70fb718236aa418ed658ef4667a126",
+    "py_files": 987
+  },
+  {
+    "slug": "tqdm/tqdm",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm",
+    "sha": "9aff6090b6fa98c88a2dbff8bd9e2a68d9a99c1b",
+    "py_files": 68
+  },
+  {
+    "slug": "google/python-fire",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/google__python-fire",
+    "sha": "716bbc23d7eca949fdb682172283c8d18f742cb6",
+    "py_files": 61
+  },
+  {
+    "slug": "urwid/urwid",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/urwid__urwid",
+    "sha": "25339ab1c2b9229f6f42a73105a9d678449c5197",
+    "py_files": 164
+  },
+  {
+    "slug": "prompt-toolkit/python-prompt-toolkit",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/prompt-toolkit__python-prompt-toolkit",
+    "sha": "583b3412c792a5cc9f01adde603679f3824a88f3",
+    "py_files": 298
+  },
+  {
+    "slug": "tartley/colorama",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tartley__colorama",
+    "sha": "841634ed2a0da5d5ac2d867db533da8131266cb2",
+    "py_files": 23
+  },
+  {
+    "slug": "pydantic/pydantic",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic",
+    "sha": "1c9656dc3095c777e593cc004e15434e85d85b29",
+    "py_files": 405
+  },
+  {
+    "slug": "marshmallow-code/marshmallow",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/marshmallow-code__marshmallow",
+    "sha": "7f0792bd7a06f72e393ec866ac1e89e1502ccfe1",
+    "py_files": 38
+  },
+  {
+    "slug": "python-attrs/attrs",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-attrs__attrs",
+    "sha": "005e2fbe1a93a958946ba04aad0d8cf6e6d17d6a",
+    "py_files": 54
+  },
+  {
+    "slug": "python-attrs/cattrs",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-attrs__cattrs",
+    "sha": "5bf7c972939248b8e48c9f750fbfd982e5c5b1f9",
+    "py_files": 122
+  },
+  {
+    "slug": "python-jsonschema/jsonschema",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-jsonschema__jsonschema",
+    "sha": "15f8613be518d9e5f563efa643213d1962d3c5b7",
+    "py_files": 39
+  },
+  {
+    "slug": "lidatong/dataclasses-json",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/lidatong__dataclasses-json",
+    "sha": "dc63902eeb5e1c5ce1ea4e078c50e0eb9bc1a541",
+    "py_files": 39
+  },
+  {
+    "slug": "more-itertools/more-itertools",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools",
+    "sha": "5d946b3590bfe92f1465c1b9b9830dd434745c84",
+    "py_files": 7
+  },
+  {
+    "slug": "mahmoud/boltons",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/mahmoud__boltons",
+    "sha": "961dcff3f42e73b245aef65e377fe82763b257bb",
+    "py_files": 65
+  },
+  {
+    "slug": "pytoolz/toolz",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/pytoolz__toolz",
+    "sha": "451af60dec590a6010e2babdbf391ea8f815122f",
+    "py_files": 51
+  },
+  {
+    "slug": "Suor/funcy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Suor__funcy",
+    "sha": "ab56cf1e091eba99ad339b27620583705103509a",
+    "py_files": 35
+  },
+  {
+    "slug": "jd/tenacity",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jd__tenacity",
+    "sha": "3e58094d3bc414975aad9eadf343a32bdb3b89b3",
+    "py_files": 20
+  },
+  {
+    "slug": "dateutil/dateutil",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/dateutil__dateutil",
+    "sha": "48bd1af97e71baf8e96fce5b663d589caac8f147",
+    "py_files": 38
+  },
+  {
+    "slug": "arrow-py/arrow",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/arrow-py__arrow",
+    "sha": "2224255c4acc594d734cef0bbc83360452a67983",
+    "py_files": 21
+  },
+  {
+    "slug": "sdispater/pendulum",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sdispater__pendulum",
+    "sha": "0d71391ab2b617b2e86d15c926e6cde9fddc5676",
+    "py_files": 222
+  },
+  {
+    "slug": "Delgan/loguru",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Delgan__loguru",
+    "sha": "48acf77ac2b3296acc67069511b99cc3ca3d0c41",
+    "py_files": 172
+  },
+  {
+    "slug": "python-pillow/Pillow",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-pillow__Pillow",
+    "sha": "b51a5dde160f142f18825016b64fd4792aae97e6",
+    "py_files": 299
+  },
+  {
+    "slug": "giampaolo/psutil",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/giampaolo__psutil",
+    "sha": "76805f580474b5f5766e44ae3dd5aaf2d97cea7f",
+    "py_files": 102
+  },
+  {
+    "slug": "jmespath/jmespath.py",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jmespath__jmespath.py",
+    "sha": "2812594e69d43098ef60f81f4efc404c071b0418",
+    "py_files": 19
+  },
+  {
+    "slug": "tkem/cachetools",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/tkem__cachetools",
+    "sha": "3c082c654c2804b9354e4b62dbd2994f1aac464d",
+    "py_files": 20
+  },
+  {
+    "slug": "Legrandin/pycryptodome",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Legrandin__pycryptodome",
+    "sha": "a1e52c70302a51077e9d6a20a6abc6a04da1b5e6",
+    "py_files": 228
+  },
+  {
+    "slug": "samuelcolvin/watchfiles",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/samuelcolvin__watchfiles",
+    "sha": "42257e82089c3ef880aba8a2f2fc1662a663d61e",
+    "py_files": 17
+  },
+  {
+    "slug": "HypothesisWorks/hypothesis",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/HypothesisWorks__hypothesis",
+    "sha": "cd434f23be1a3598085cf096e28e6738c63b29b3",
+    "py_files": 466
+  },
+  {
+    "slug": "getmoto/moto",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/getmoto__moto",
+    "sha": "d22033db2b0762e15cfbc4947ea53809dfd880e7",
+    "py_files": 2563
+  },
+  {
+    "slug": "spulec/freezegun",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/spulec__freezegun",
+    "sha": "92d61b3f5c31942a1039713574487bdcfcdbbfff",
+    "py_files": 24
+  },
+  {
+    "slug": "kevin1024/vcrpy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/kevin1024__vcrpy",
+    "sha": "c599974b31f3e510df9b98e61513fe6889a50db0",
+    "py_files": 74
+  },
+  {
+    "slug": "robotframework/robotframework",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/robotframework__robotframework",
+    "sha": "7dcf1f6c120014651d08879b5611dd256a244f5b",
+    "py_files": 769
+  },
+  {
+    "slug": "locustio/locust",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/locustio__locust",
+    "sha": "b9636d95bffc94c3a1bf8bfd500633e63297470f",
+    "py_files": 150
+  },
+  {
+    "slug": "astropy/astropy",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy",
+    "sha": "5d68e4fbce3b4dfe6f412b5b9b882166dee95761",
+    "py_files": 1006
+  },
+  {
+    "slug": "biopython/biopython",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython",
+    "sha": "5bbc6c12c505301f2d681f932c30fdb8fcbe9a6e",
+    "py_files": 547
+  },
+  {
+    "slug": "ipython/ipython",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython",
+    "sha": "93dde62b5b76275dbd1a1cfda328969fa59caa08",
+    "py_files": 329
+  },
+  {
+    "slug": "jupyter/notebook",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jupyter__notebook",
+    "sha": "c04514fe115d93431f8b0d046bc31b786e029e7b",
+    "py_files": 11
+  },
+  {
+    "slug": "jupyterlab/jupyterlab",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jupyterlab__jupyterlab",
+    "sha": "09bb93e76f03e9f8d74172f69f837df7e7f3f5e8",
+    "py_files": 81
+  },
+  {
+    "slug": "jupyter/nbconvert",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jupyter__nbconvert",
+    "sha": "1ff189e1b30f0820238e95427c035a9150a5e43f",
+    "py_files": 142
+  },
+  {
+    "slug": "spyder-ide/spyder",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder",
+    "sha": "2b61e1d3ed1cfc8cd74f89155d69f39f8f42b4ca",
+    "py_files": 1008
+  },
+  {
+    "slug": "jupyter/nbformat",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/jupyter__nbformat",
+    "sha": "4346f97c9d435f41ddfe76d28758b23796fdcf5a",
+    "py_files": 74
+  },
+  {
+    "slug": "searxng/searxng",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/searxng__searxng",
+    "sha": "fe5bdd1bf2c4d6223cb56cd5d3f07106a0a408fe",
+    "py_files": 401
+  },
+  {
+    "slug": "python-telegram-bot/python-telegram-bot",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/python-telegram-bot__python-telegram-bot",
+    "sha": "20dc55bad971c16329b5e54dbf8a6a94904ac783",
+    "py_files": 513
+  },
+  {
+    "slug": "Rapptz/discord.py",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/Rapptz__discord.py",
+    "sha": "65232c38702be5844cf2ce865a4777eb1928b5d0",
+    "py_files": 201
+  },
+  {
+    "slug": "sherlock-project/sherlock",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/sherlock-project__sherlock",
+    "sha": "376018708c0f6948d3f978a9ae2915024e794654",
+    "py_files": 17
+  },
+  {
+    "slug": "matrix-org/synapse",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/matrix-org__synapse",
+    "sha": "be65a8ec0195955c15fdb179c9158b187638e39a",
+    "py_files": 874
+  },
+  {
+    "slug": "kovidgoyal/kitty",
+    "dir": "/Users/ojas/chorus/corpus/github_cache/kovidgoyal__kitty",
+    "sha": "719c61a12bf192bdaaf8dc3e26acb4f853dfd7fa",
+    "py_files": 261
+  }
+]

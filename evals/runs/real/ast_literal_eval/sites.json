@@ -1,0 +1,3632 @@
+[
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/cli.py",
+    "line_number": 150,
+    "enclosing_function": "find_app_by_string",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "ValueError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/flask",
+    "rel_path": "src/flask/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/cli.py",
+    "line_number": 152,
+    "enclosing_function": "find_app_by_string",
+    "pre_call_guards": [
+      "args = [ast.literal_eval(arg) for arg in expr.args]"
+    ],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "ValueError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/flask",
+    "rel_path": "src/flask/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/lexer.py",
+    "line_number": 663,
+    "enclosing_function": "wrap",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "replace"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/jinja",
+    "rel_path": "src/jinja2/lexer.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/nativetypes.py",
+    "line_number": 40,
+    "enclosing_function": "native_concat",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(ValueError, SyntaxError, MemoryError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "parse"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/jinja",
+    "rel_path": "src/jinja2/nativetypes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/benoitc__gunicorn/gunicorn/util.py",
+    "line_number": 448,
+    "enclosing_function": "import_app",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "ValueError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "benoitc/gunicorn",
+    "rel_path": "gunicorn/util.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/benoitc__gunicorn/gunicorn/util.py",
+    "line_number": 449,
+    "enclosing_function": "import_app",
+    "pre_call_guards": [
+      "args = [ast.literal_eval(arg) for arg in expression.args]"
+    ],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "ValueError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "benoitc/gunicorn",
+    "rel_path": "gunicorn/util.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/readwrite/gml.py",
+    "line_number": 106,
+    "enclosing_function": "literal_destringizer",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "SyntaxError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/readwrite/gml.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/readwrite/multiline_adjlist.py",
+    "line_number": 324,
+    "enclosing_function": "parse_multiline_adjlist",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/readwrite/multiline_adjlist.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/readwrite/edgelist.py",
+    "line_number": 316,
+    "enclosing_function": "parse_edgelist",
+    "pre_call_guards": [
+      "if delimiter == ','"
+    ],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [
+      "dict"
+    ],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/readwrite/edgelist.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/bipartite/edgelist.py",
+    "line_number": 288,
+    "enclosing_function": "parse_edgelist",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "BaseException"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [
+      "dict"
+    ],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "join"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/bipartite/edgelist.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/readwrite/tests/test_gml.py",
+    "line_number": 454,
+    "enclosing_function": "test_data_types",
+    "pre_call_guards": [
+      "data = [True, False, 10 ** 20, -2e+33, \"'\", '\"&&amp;&&#34;\"', [{(b'\\xfd',): '\\x7"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      true
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/readwrite/tests/test_gml.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/dask__dask/dask/config.py",
+    "line_number": 282,
+    "enclosing_function": "interpret_value",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(SyntaxError, ValueError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "dask/dask",
+    "rel_path": "dask/config.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/dev/extract_deps.py",
+    "line_number": 13,
+    "enclosing_function": "parse_dependencies",
+    "pre_call_guards": [
+      "pattern = 'dependencies\\\\s*=\\\\s*(\\\\[[\\\\s\\\\S]*?\\\\])\\\\n'",
+      "match = re.search(pattern, content)",
+      "if match is None",
+      "deps_str = match.group(1)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "dev/extract_deps.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/langchain/langchain_tracer.py",
+    "line_number": 662,
+    "enclosing_function": "on_tool_start",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/langchain/langchain_tracer.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/utils/search_logged_model_utils.py",
+    "line_number": 111,
+    "enclosing_function": "parse_filter_string",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/utils/search_logged_model_utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/utils/search_utils.py",
+    "line_number": 1040,
+    "enclosing_function": "_parse_list_from_sql_token",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "SyntaxError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/utils/search_utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/transformers/__init__.py",
+    "line_number": 2403,
+    "enclosing_function": "_validate_text_classification_input",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(ValueError, SyntaxError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/transformers/__init__.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/transformers/__init__.py",
+    "line_number": 2894,
+    "enclosing_function": "_parse_json_encoded_dict_payload_to_dict",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "item"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/transformers/__init__.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/transformers/__init__.py",
+    "line_number": 2896,
+    "enclosing_function": "_parse_json_encoded_dict_payload_to_dict",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/transformers/__init__.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/entities/span.py",
+    "line_number": 918,
+    "enclosing_function": "_try_convert_structured_content",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/entities/span.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wandb__wandb/wandb/apis/normalize.py",
+    "line_number": 64,
+    "enclosing_function": "wrapper",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": true,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wandb/wandb",
+    "rel_path": "wandb/apis/normalize.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/gradio-app__gradio/gradio/helpers.py",
+    "line_number": 626,
+    "enclosing_function": "load_from_cache",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(ValueError, TypeError, SyntaxError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "gradio-app/gradio",
+    "rel_path": "gradio/helpers.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/streamlit__streamlit/lib/tests/scripts/update_emojis_test.py",
+    "line_number": 180,
+    "enclosing_function": "test_generated_emoji_set_round_trips_through_rewrite_regex",
+    "pre_call_guards": [
+      "emojis, _ = update_emojis._parse_emoji_test(_SAMPLE_EMOJI_TEST)",
+      "generated = update_emojis._generated_emoji_set_block(emojis)",
+      "stub = 'header\\n### EMOJIS START ###\\nALL_EMOJIS = {\"x\"}\\n### EMOJIS END ###\\nfo",
+      "rewritten = update_emojis._EMOJI_SET_REGEX.sub(lambda _: generated, stub)",
+      "match = update_emojis._EMOJI_SET_REGEX.search(rewritten)",
+      "assert match is not None",
+      "assignment = next((line for line in match.group(0).splitlines() if line.startswi"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "streamlit/streamlit",
+    "rel_path": "lib/tests/scripts/update_emojis_test.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__isort/isort/literal.py",
+    "line_number": 55,
+    "enclosing_function": "assignment",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/isort",
+    "rel_path": "isort/literal.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pylint/doc/data/messages/e/eval-used/good.py",
+    "line_number": 3,
+    "enclosing_function": null,
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "str"
+    ],
+    "arg_is_literal": [
+      true
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pylint",
+    "rel_path": "doc/data/messages/e/eval-used/good.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 258,
+    "enclosing_function": "check_docstring_empty",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 270,
+    "enclosing_function": "check_one_liners",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".split"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 346,
+    "enclosing_function": "check_blank_after_summary",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".strip"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 399,
+    "enclosing_function": "check_newline_after_last_paragraph",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".split"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 410,
+    "enclosing_function": "check_surrounding_whitespaces",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".split"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 438,
+    "enclosing_function": "check_multi_line_summary_start",
+    "pre_call_guards": [
+      "start_triple = ['\"\"\"', \"'''\", 'u\"\"\"', \"u'''\", 'r\"\"\"', \"r'''\", 'ur\"\"\"', \"ur'''\"]"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".split"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 460,
+    "enclosing_function": "check_triple_double_quotes",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 504,
+    "enclosing_function": "_check_ends_with",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".strip"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 543,
+    "enclosing_function": "check_imperative_mood",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".strip"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 569,
+    "enclosing_function": "check_no_signature",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".strip"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 581,
+    "enclosing_function": "check_capitalized",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".split"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pydocstyle/src/pydocstyle/checker.py",
+    "line_number": 613,
+    "enclosing_function": "check_starts_with_this",
+    "pre_call_guards": [
+      "if not docstring"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".strip"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pydocstyle",
+    "rel_path": "src/pydocstyle/checker.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python__mypy/mypy/evalexpr.py",
+    "line_number": 30,
+    "enclosing_function": "visit_bytes_expr",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "SyntaxError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python/mypy",
+    "rel_path": "mypy/evalexpr.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python__mypy/mypy/evalexpr.py",
+    "line_number": 32,
+    "enclosing_function": "visit_bytes_expr",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python/mypy",
+    "rel_path": "mypy/evalexpr.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python__mypy/mypy/modulefinder.py",
+    "line_number": 864,
+    "enclosing_function": "get_search_dirs",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "subprocess.CalledProcessError",
+      "OSError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "decode"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python/mypy",
+    "rel_path": "mypy/modulefinder.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python__mypy/mypyc/test/test_run.py",
+    "line_number": 465,
+    "enclosing_function": "get_separate",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "group"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python/mypy",
+    "rel_path": "mypyc/test/test_run.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/asottile__pyupgrade/pyupgrade/_main.py",
+    "line_number": 243,
+    "enclosing_function": "_fix_encode_to_binary",
+    "pre_call_guards": [
+      "victims = slice(i - 1, i + 4)",
+      "prefix, rest = parse_string_literal(tokens[i + 2].src)",
+      "if 'f' in prefix.lower()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "asottile/pyupgrade",
+    "rel_path": "pyupgrade/_main.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/asottile__pyupgrade/pyupgrade/_plugins/percent_format.py",
+    "line_number": 214,
+    "enclosing_function": "_fix_percent_format_dict",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "asottile/pyupgrade",
+    "rel_path": "pyupgrade/_plugins/percent_format.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/asottile__pyupgrade/pyupgrade/_plugins/open_mode.py",
+    "line_number": 43,
+    "enclosing_function": "_fix_open_mode",
+    "pre_call_guards": [
+      "j = find_op(tokens, i, '(')",
+      "func_args, end = parse_call_args(tokens, j)",
+      "mode = tokens_to_src(tokens[slice(*func_args[arg_idx])])",
+      "mode_stripped = mode.split('=')[-1]"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "asottile/pyupgrade",
+    "rel_path": "pyupgrade/_plugins/open_mode.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/nedbat__coveragepy/tests/test_debug.py",
+    "line_number": 242,
+    "enclosing_function": "test_debug_pybehave",
+    "pre_call_guards": [
+      "out_text = self.f1_debug_output(['pybehave'])",
+      "out_lines = out_text.splitlines()",
+      "assert 10 < len(out_lines) < 40",
+      "pyversion = re_line(' PYVERSION:', out_text)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": true,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "nedbat/coveragepy",
+    "rel_path": "tests/test_debug.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/nedbat__coveragepy/tests/test_cmdline.py",
+    "line_number": 458,
+    "enclosing_function": "test_debug_pybehave",
+    "pre_call_guards": [
+      "out = self.stdout()",
+      "assert ' CPYTHON:' in out",
+      "assert ' PYVERSION:' in out",
+      "assert ' deferred_annotations:' in out",
+      "assert 'typing.' not in out",
+      "assert ': <' not in out",
+      "pyversion = re_line(' PYVERSION:', out)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": true,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "nedbat/coveragepy",
+    "rel_path": "tests/test_cmdline.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/tasks/upgrade_wheels.py",
+    "line_number": 228,
+    "enclosing_function": "_support_table_from_existing_init",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".items"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "tasks/upgrade_wheels.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/src/virtualenv/create/creator.py",
+    "line_number": 280,
+    "enclosing_function": "_parse_debug_output",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "src/virtualenv/create/creator.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/tests/unit/activation/test_python_activator.py",
+    "line_number": 97,
+    "enclosing_function": "assert_output",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "tests/unit/activation/test_python_activator.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/tests/unit/create/test_creator.py",
+    "line_number": 642,
+    "enclosing_function": "test_getsitepackages_system_site",
+    "pre_call_guards": [
+      "session = cli_run([str(tmp_path)])",
+      "system_site_packages = get_expected_system_site_packages(session)",
+      "out = subprocess.check_output([str(session.creator.exe), '-c', 'import site; pri"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "tests/unit/create/test_creator.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/tests/unit/create/test_creator.py",
+    "line_number": 657,
+    "enclosing_function": "test_getsitepackages_system_site",
+    "pre_call_guards": [
+      "session = cli_run([str(tmp_path)])",
+      "system_site_packages = get_expected_system_site_packages(session)",
+      "out = subprocess.check_output([str(session.creator.exe), '-c', 'import site; pri",
+      "site_packages = ast.literal_eval(out)",
+      "session = cli_run([str(tmp_path), '--system-site-packages'])",
+      "system_site_packages = [str(Path(i).resolve()) for i in get_expected_system_site",
+      "out = subprocess.check_output([str(session.creator.exe), '-c', 'import site; pri"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "tests/unit/create/test_creator.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/tests/unit/create/test_creator.py",
+    "line_number": 683,
+    "enclosing_function": "test_get_site_packages",
+    "pre_call_guards": [
+      "case_sensitive = fs_is_case_sensitive()",
+      "session = cli_run([str(tmp_path)])",
+      "env_site_packages = [str(session.creator.purelib), str(session.creator.platlib)]",
+      "out = subprocess.check_output([str(session.creator.exe), '-c', 'import site; pri"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "tests/unit/create/test_creator.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/packaging/_parser.py",
+    "line_number": 372,
+    "enclosing_function": "process_python_str",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pip",
+    "rel_path": "src/pip/_vendor/packaging/_parser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/rich/markup.py",
+    "line_number": 190,
+    "enclosing_function": "render",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "SyntaxError",
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pip",
+    "rel_path": "src/pip/_vendor/rich/markup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/functional/test_configuration.py",
+    "line_number": 39,
+    "enclosing_function": "get_configuration_files",
+    "pre_call_guards": [
+      "code = 'from pip._internal.configuration import get_configuration_files; print(g",
+      "proc = subprocess.run([sys.executable, '-c', code], capture_output=True, encodin"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pip",
+    "rel_path": "tests/functional/test_configuration.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/config/expand.py",
+    "line_number": 72,
+    "enclosing_function": "__getattr__",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/config/expand.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/tests/test_egg_info.py",
+    "line_number": 277,
+    "enclosing_function": "parametrize",
+    "pre_call_guards": [
+      "val = name_kwargs[1].strip()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/tests/test_egg_info.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/tests/namespaces.py",
+    "line_number": 34,
+    "enclosing_function": "build_namespace_package",
+    "pre_call_guards": [
+      "src_dir = tmpdir / name",
+      "setup_py = src_dir / 'setup.py'",
+      "namespace, _, rest = name.rpartition('.')",
+      "namespaces = list(iter_namespace_pkgs(namespace))",
+      "setup_args = {'name': name, 'version': version, 'packages': namespaces}",
+      "if impl == 'pkg_resources'",
+      "args = json.dumps(setup_args, indent=4)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/tests/namespaces.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/packaging/_parser.py",
+    "line_number": 344,
+    "enclosing_function": "process_python_str",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/packaging/_parser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/tests/fixtures/legacy-backend-package/setup.py",
+    "line_number": 15,
+    "enclosing_function": null,
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "tests/fixtures/legacy-backend-package/setup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/tests/fixtures/fake-package/setup.py",
+    "line_number": 16,
+    "enclosing_function": null,
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "tests/fixtures/fake-package/setup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/tests/fixtures/cython-import-package/setup.py",
+    "line_number": 22,
+    "enclosing_function": null,
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "tests/fixtures/cython-import-package/setup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/vendor/packaging/_parser.py",
+    "line_number": 372,
+    "enclosing_function": "process_python_str",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/vendor/packaging/_parser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/vendor/pipdeptree/_discovery.py",
+    "line_number": 68,
+    "enclosing_function": "query_interpreter_for_paths",
+    "pre_call_guards": [
+      "result = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,"
+    ],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/vendor/pipdeptree/_discovery.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/patched/pip/_vendor/packaging/_parser.py",
+    "line_number": 372,
+    "enclosing_function": "process_python_str",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/patched/pip/_vendor/packaging/_parser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/patched/pip/_vendor/rich/markup.py",
+    "line_number": 190,
+    "enclosing_function": "render",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "SyntaxError",
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/patched/pip/_vendor/rich/markup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python-poetry__poetry/tests/fixtures/git/github.com/demo/no-version/setup.py",
+    "line_number": 13,
+    "enclosing_function": "read_version",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "python-poetry/poetry",
+    "rel_path": "tests/fixtures/git/github.com/demo/no-version/setup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mongodb__mongo-python-driver/test/test_uri_parser.py",
+    "line_number": 714,
+    "enclosing_function": "test_valid_uri_prints_parsed_dict",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": true,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mongodb/mongo-python-driver",
+    "rel_path": "test/test_uri_parser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__celery/t/unit/utils/test_saferepr.py",
+    "line_number": 181,
+    "enclosing_function": "test_single_quote",
+    "pre_call_guards": [
+      "val = {\"foo's\": \"bar's\"}"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "saferepr"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/celery",
+    "rel_path": "t/unit/utils/test_saferepr.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/rq__rq/rq/cli/helpers.py",
+    "line_number": 258,
+    "enclosing_function": "_parse_literal_eval_value",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "rq/rq",
+    "rel_path": "rq/cli/helpers.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/services/stepfunctions/asl/antlt4utils/antlr4utils.py",
+    "line_number": 30,
+    "enclosing_function": "from_string_literal",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/services/stepfunctions/asl/antlt4utils/antlr4utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing/tests/test_unit.py",
+    "line_number": 2739,
+    "enclosing_function": "testInfixNotationBasicArithEval",
+    "pre_call_guards": [
+      "expop = pp.Literal('^')",
+      "signop = pp.one_of('+ -')",
+      "multop = pp.one_of('* /')",
+      "plusop = pp.one_of('+ -')",
+      "factop = pp.Literal('!')",
+      "expr = pp.infix_notation(operand, [(factop, 1, pp.OpAssoc.LEFT), (expop, 2, pp.O",
+      "test = ['9 + 2 + 3', '9 + 2 * 3', '(9 + 2) * 3', '(9 + -2) * 3', '(9 + --2) * 3'",
+      "expected = \"[[9, '+', 2, '+', 3]]\\n                    [[9, '+', [2, '*', 3]]]\\n"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "strip"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pyparsing/pyparsing",
+    "rel_path": "tests/test_unit.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing/tests/test_unit.py",
+    "line_number": 7926,
+    "enclosing_function": "testCommonExpressions",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pyparsing/pyparsing",
+    "rel_path": "tests/test_unit.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing/examples/parse_python_value.py",
+    "line_number": 134,
+    "enclosing_function": "validate_parsed_value",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pyparsing/pyparsing",
+    "rel_path": "examples/parse_python_value.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing/examples/parse_python_value.py",
+    "line_number": 138,
+    "enclosing_function": "validate_parsed_list",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pyparsing/pyparsing",
+    "rel_path": "examples/parse_python_value.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/rich/markup.py",
+    "line_number": 190,
+    "enclosing_function": "render",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "SyntaxError",
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Textualize/rich",
+    "rel_path": "rich/markup.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Textualize__textual/src/textual/actions.py",
+    "line_number": 46,
+    "enclosing_function": "parse",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Textualize/textual",
+    "rel_path": "src/textual/actions.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm/tests/tests_version.py",
+    "line_number": 13,
+    "enclosing_function": "test_version",
+    "pre_call_guards": [
+      "assert 3 <= len(version_parts)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tqdm/tqdm",
+    "rel_path": "tests/tests_version.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm/tqdm/cli.py",
+    "line_number": 38,
+    "enclosing_function": "cast",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".encode"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tqdm/tqdm",
+    "rel_path": "tqdm/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm/tqdm/cli.py",
+    "line_number": 317,
+    "enclosing_function": "callback",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "decode"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tqdm/tqdm",
+    "rel_path": "tqdm/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm/tqdm/cli.py",
+    "line_number": 301,
+    "enclosing_function": "callback",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "decode"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tqdm/tqdm",
+    "rel_path": "tqdm/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm/tqdm/cli.py",
+    "line_number": 304,
+    "enclosing_function": "callback",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "decode"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tqdm/tqdm",
+    "rel_path": "tqdm/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tqdm__tqdm/tqdm/cli.py",
+    "line_number": 320,
+    "enclosing_function": "callback",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "decode"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tqdm/tqdm",
+    "rel_path": "tqdm/cli.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/google__python-fire/fire/parser.py",
+    "line_number": 116,
+    "enclosing_function": "_LiteralEval",
+    "pre_call_guards": [
+      "root = ast.parse(value, mode='eval')",
+      "if isinstance(root.body, ast.BinOp)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "google/python-fire",
+    "rel_path": "fire/parser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/urwid__urwid/docs/conf.py",
+    "line_number": 73,
+    "enclosing_function": null,
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "ValueError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "urwid/urwid",
+    "rel_path": "docs/conf.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/giampaolo__psutil/_bootstrap.py",
+    "line_number": 39,
+    "enclosing_function": "get_version",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "giampaolo/psutil",
+    "rel_path": "_bootstrap.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/HypothesisWorks__hypothesis/hypothesis/src/hypothesis/internal/filtering.py",
+    "line_number": 96,
+    "enclosing_function": "convert",
+    "pre_call_guards": [
+      "if isinstance(node, ast.Name)",
+      "if isinstance(node, ast.Call)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "HypothesisWorks/hypothesis",
+    "rel_path": "hypothesis/src/hypothesis/internal/filtering.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/HypothesisWorks__hypothesis/hypothesis/src/hypothesis/extra/_patching.py",
+    "line_number": 94,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [
+      "assert fn_examples",
+      "self.decorator_func = cst.parse_expression(decorator)",
+      "self.line_length = width"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "HypothesisWorks/hypothesis",
+    "rel_path": "hypothesis/src/hypothesis/extra/_patching.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/HypothesisWorks__hypothesis/hypothesis/src/hypothesis/extra/ghostwriter.py",
+    "line_number": 278,
+    "enclosing_function": "_strategy_for",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(ValueError, SyntaxError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "HypothesisWorks/hypothesis",
+    "rel_path": "hypothesis/src/hypothesis/extra/ghostwriter.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/getmoto__moto/moto/stepfunctions/parser/asl/antlt4utils/antlr4utils.py",
+    "line_number": 34,
+    "enclosing_function": "from_string_literal",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "getmoto/moto",
+    "rel_path": "moto/stepfunctions/parser/asl/antlt4utils/antlr4utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/robotframework__robotframework/src/robot/running/arguments/typeinfoparser.py",
+    "line_number": 175,
+    "enclosing_function": "_literal_param",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "ValueError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "robotframework/robotframework",
+    "rel_path": "src/robot/running/arguments/typeinfoparser.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/robotframework__robotframework/src/robot/running/arguments/typeconverters.py",
+    "line_number": 195,
+    "enclosing_function": "_literal_eval",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(ValueError, SyntaxError)",
+      "TypeError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "robotframework/robotframework",
+    "rel_path": "src/robot/running/arguments/typeconverters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/extern/configobj/configobj.py",
+    "line_number": 203,
+    "enclosing_function": "unrepr",
+    "pre_call_guards": [
+      "if not s"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/extern/configobj/configobj.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 134,
+    "enclosing_function": "__and__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 135,
+    "enclosing_function": "__and__",
+    "pre_call_guards": [
+      "selfint = literal_eval('0b' + self)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 140,
+    "enclosing_function": "__or__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 141,
+    "enclosing_function": "__or__",
+    "pre_call_guards": [
+      "selfint = literal_eval('0b' + self)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 146,
+    "enclosing_function": "__xor__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 147,
+    "enclosing_function": "__xor__",
+    "pre_call_guards": [
+      "selfint = literal_eval('0b' + self)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 152,
+    "enclosing_function": "__rand__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 153,
+    "enclosing_function": "__rand__",
+    "pre_call_guards": [
+      "selfint = literal_eval('0b' + self)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 158,
+    "enclosing_function": "__ror__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 159,
+    "enclosing_function": "__ror__",
+    "pre_call_guards": [
+      "selfint = literal_eval('0b' + self)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 164,
+    "enclosing_function": "__rxor__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Phylo/Consensus.py",
+    "line_number": 165,
+    "enclosing_function": "__rxor__",
+    "pre_call_guards": [
+      "selfint = literal_eval('0b' + self)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Phylo/Consensus.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/core/guarded_eval.py",
+    "line_number": 973,
+    "enclosing_function": "eval_node",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/core/guarded_eval.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/core/completer.py",
+    "line_number": 1604,
+    "enclosing_function": "match_dict_keys",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/core/completer.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/installers-conda/build_conda_pkgs.py",
+    "line_number": 54,
+    "enclosing_function": "get_spy_feedstock_branch",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": true,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "installers-conda/build_conda_pkgs.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/external-deps/spyder-kernels/spyder_kernels/console/tests/test_console_kernel.py",
+    "line_number": 536,
+    "enclosing_function": "test_cwd_in_sys_path",
+    "pre_call_guards": [
+      "reply = client.execute_interactive('import sys; sys_path = sys.path', user_expre",
+      "user_expressions = reply['content']['user_expressions']",
+      "str_value = user_expressions['output']['data']['text/plain']"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "external-deps/spyder-kernels/spyder_kernels/console/tests/test_console_kernel.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/external-deps/spyder-kernels/spyder_kernels/console/tests/test_console_kernel.py",
+    "line_number": 908,
+    "enclosing_function": "test_matplotlib_inline",
+    "pre_call_guards": [
+      "code = 'import matplotlib; backend = matplotlib.get_backend()'",
+      "reply = client.execute_interactive(code, user_expressions={'output': 'backend'},",
+      "user_expressions = reply['content']['user_expressions']",
+      "str_value = user_expressions['output']['data']['text/plain']"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "external-deps/spyder-kernels/spyder_kernels/console/tests/test_console_kernel.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/app/restart.py",
+    "line_number": 204,
+    "enclosing_function": "main",
+    "pre_call_guards": [
+      "restarter = Restarter()",
+      "APP_ICON = QIcon(get_image_path('spyder'))",
+      "spyder_args = env.pop('SPYDER_ARGS', None)",
+      "pid = env.pop('SPYDER_PID', None)",
+      "is_bootstrap = env.pop('SPYDER_IS_BOOTSTRAP', None)",
+      "reset = env.pop('SPYDER_RESET', 'False')",
+      "spyder_dir = osp.dirname(osp.dirname(osp.dirname(osp.abspath(__file__))))",
+      "if not any([spyder_args, pid, is_bootstrap, reset])"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/app/restart.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/app/restart.py",
+    "line_number": 205,
+    "enclosing_function": "main",
+    "pre_call_guards": [
+      "APP_ICON = QIcon(get_image_path('spyder'))",
+      "spyder_args = env.pop('SPYDER_ARGS', None)",
+      "pid = env.pop('SPYDER_PID', None)",
+      "is_bootstrap = env.pop('SPYDER_IS_BOOTSTRAP', None)",
+      "reset = env.pop('SPYDER_RESET', 'False')",
+      "spyder_dir = osp.dirname(osp.dirname(osp.dirname(osp.abspath(__file__))))",
+      "if not any([spyder_args, pid, is_bootstrap, reset])",
+      "is_bootstrap = ast.literal_eval(is_bootstrap)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/app/restart.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/app/restart.py",
+    "line_number": 206,
+    "enclosing_function": "main",
+    "pre_call_guards": [
+      "spyder_args = env.pop('SPYDER_ARGS', None)",
+      "pid = env.pop('SPYDER_PID', None)",
+      "is_bootstrap = env.pop('SPYDER_IS_BOOTSTRAP', None)",
+      "reset = env.pop('SPYDER_RESET', 'False')",
+      "spyder_dir = osp.dirname(osp.dirname(osp.dirname(osp.abspath(__file__))))",
+      "if not any([spyder_args, pid, is_bootstrap, reset])",
+      "is_bootstrap = ast.literal_eval(is_bootstrap)",
+      "pid = ast.literal_eval(pid)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".remove",
+      ".remove"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/app/restart.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/app/restart.py",
+    "line_number": 207,
+    "enclosing_function": "main",
+    "pre_call_guards": [
+      "pid = env.pop('SPYDER_PID', None)",
+      "is_bootstrap = env.pop('SPYDER_IS_BOOTSTRAP', None)",
+      "reset = env.pop('SPYDER_RESET', 'False')",
+      "spyder_dir = osp.dirname(osp.dirname(osp.dirname(osp.abspath(__file__))))",
+      "if not any([spyder_args, pid, is_bootstrap, reset])",
+      "is_bootstrap = ast.literal_eval(is_bootstrap)",
+      "pid = ast.literal_eval(pid)",
+      "args = ast.literal_eval(spyder_args)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/app/restart.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/config/user.py",
+    "line_number": 471,
+    "enclosing_function": "set_as_defaults",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(SyntaxError, ValueError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/config/user.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/config/user.py",
+    "line_number": 527,
+    "enclosing_function": "get",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/config/user.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/config/user.py",
+    "line_number": 537,
+    "enclosing_function": "get",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(SyntaxError, ValueError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/config/user.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/tests/test_dependencies_in_sync.py",
+    "line_number": 135,
+    "enclosing_function": "parse_setup_extra_requires",
+    "pre_call_guards": [
+      "deps = {}",
+      "lines = data.split('\\n')",
+      "start = None",
+      "end = None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".get"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/tests/test_dependencies_in_sync.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/utils/programs.py",
+    "line_number": 396,
+    "enclosing_function": "_clean_win_application_path",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/utils/programs.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/widgets/config.py",
+    "line_number": 446,
+    "enclosing_function": "save_to_conf",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/widgets/config.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/plugins/editor/utils/autosave.py",
+    "line_number": 172,
+    "enclosing_function": "get_files_to_recover",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(SyntaxError, ValueError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/plugins/editor/utils/autosave.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/plugins/editor/utils/tests/test_autosave.py",
+    "line_number": 221,
+    "enclosing_function": "test_save_autosave_mapping_with_nonempty_mapping",
+    "pre_call_guards": [
+      "addon = AutosaveForStack(None)",
+      "if latin",
+      "pidfile = tmpdir.join('pid42.txt')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "read"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/plugins/editor/utils/tests/test_autosave.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/plugins/variableexplorer/widgets/collectionsdelegate.py",
+    "line_number": 182,
+    "enclosing_function": "show_warning",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/plugins/variableexplorer/widgets/collectionsdelegate.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/kovidgoyal__kitty/kitty/conf/utils.py",
+    "line_number": 130,
+    "enclosing_function": "python_string",
+    "pre_call_guards": [
+      "text = text[:-1] + \"\\\\'\" if text.endswith(\"'\") else text"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "kovidgoyal/kitty",
+    "rel_path": "kitty/conf/utils.py"
+  }
+]

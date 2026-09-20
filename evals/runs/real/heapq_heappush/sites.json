@@ -1,0 +1,2566 @@
+[
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tornadoweb__tornado/tornado/queues.py",
+    "line_number": 389,
+    "enclosing_function": "_put",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tornadoweb/tornado",
+    "rel_path": "tornado/queues.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/aio-libs__aiohttp/aiohttp/cookiejar.py",
+    "line_number": 323,
+    "enclosing_function": "_expire_cookie",
+    "pre_call_guards": [
+      "cookie_key = (domain, path, name)",
+      "if self._expirations.get(cookie_key) == when"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "aio-libs/aiohttp",
+    "rel_path": "aiohttp/cookiejar.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn/sklearn/cluster/_agglomerative.py",
+    "line_number": 410,
+    "enclosing_function": "ward_tree",
+    "pre_call_guards": [
+      "moments_1[k] = moments_1[i] + moments_1[j]",
+      "moments_2[k] = moments_2[i] + moments_2[j]",
+      "coord_col = []",
+      "not_visited[k] = 0",
+      "coord_col = np.array(coord_col, dtype=np.intp, order='C')",
+      "coord_row = np.empty(coord_col.shape, dtype=np.intp, order='C')",
+      "n_additions = len(coord_row)",
+      "ini = np.empty(n_additions, dtype=np.float64, order='C')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scikit-learn/scikit-learn",
+    "rel_path": "sklearn/cluster/_agglomerative.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn/sklearn/cluster/_agglomerative.py",
+    "line_number": 687,
+    "enclosing_function": "linkage_tree",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "WeightedEdge"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scikit-learn/scikit-learn",
+    "rel_path": "sklearn/cluster/_agglomerative.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn/sklearn/cluster/_agglomerative.py",
+    "line_number": 769,
+    "enclosing_function": "_hc_cut",
+    "pre_call_guards": [
+      "these_children = children[-nodes[0] - n_leaves]"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scikit-learn/scikit-learn",
+    "rel_path": "sklearn/cluster/_agglomerative.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn/sklearn/ensemble/_hist_gradient_boosting/grower.py",
+    "line_number": 484,
+    "enclosing_function": "_compute_best_split_and_push",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scikit-learn/scikit-learn",
+    "rel_path": "sklearn/ensemble/_hist_gradient_boosting/grower.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/dominating.py",
+    "line_number": 223,
+    "enclosing_function": "connected_dominating_set",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/dominating.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/dominating.py",
+    "line_number": 231,
+    "enclosing_function": "connected_dominating_set",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/dominating.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/dag.py",
+    "line_number": 512,
+    "enclosing_function": "lexicographical_topological_sort",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "TypeError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "create_tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/dag.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/simple_paths.py",
+    "line_number": 916,
+    "enclosing_function": "_bidirectional_dijkstra",
+    "pre_call_guards": [
+      "if ignore_nodes",
+      "if ignore_edges",
+      "wt = _weight_function(G, weight)",
+      "dists = [{}, {}]",
+      "paths = [{source: [source]}, {target: [target]}]",
+      "fringe = [[], []]",
+      "seen = [{source: 0}, {target: 0}]",
+      "c = count()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/simple_paths.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/simple_paths.py",
+    "line_number": 917,
+    "enclosing_function": "_bidirectional_dijkstra",
+    "pre_call_guards": [
+      "if ignore_nodes",
+      "if ignore_edges",
+      "wt = _weight_function(G, weight)",
+      "dists = [{}, {}]",
+      "paths = [{source: [source]}, {target: [target]}]",
+      "fringe = [[], []]",
+      "seen = [{source: 0}, {target: 0}]",
+      "c = count()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/simple_paths.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/simple_paths.py",
+    "line_number": 955,
+    "enclosing_function": "_bidirectional_dijkstra",
+    "pre_call_guards": [
+      "seen[dir][w] = vwLength"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/simple_paths.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/simple_paths.py",
+    "line_number": 585,
+    "enclosing_function": "push",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/simple_paths.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/graphical.py",
+    "line_number": 478,
+    "enclosing_function": "is_digraphical",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/graphical.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/graphical.py",
+    "line_number": 480,
+    "enclosing_function": "is_digraphical",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/graphical.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/graphical.py",
+    "line_number": 482,
+    "enclosing_function": "is_digraphical",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/graphical.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/utils/heaps.py",
+    "line_number": 332,
+    "enclosing_function": "insert",
+    "pre_call_guards": [
+      "dict[key] = value"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/utils/heaps.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/utils/heaps.py",
+    "line_number": 337,
+    "enclosing_function": "insert",
+    "pre_call_guards": [
+      "dict[key] = value"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/utils/heaps.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/generators/degree_seq.py",
+    "line_number": 637,
+    "enclosing_function": "directed_havel_hakimi_graph",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/generators/degree_seq.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/generators/degree_seq.py",
+    "line_number": 639,
+    "enclosing_function": "directed_havel_hakimi_graph",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/generators/degree_seq.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/generators/degree_seq.py",
+    "line_number": 641,
+    "enclosing_function": "directed_havel_hakimi_graph",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/generators/degree_seq.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/tree/mst.py",
+    "line_number": 312,
+    "enclosing_function": "prim_mst_edges",
+    "pre_call_guards": [
+      "wt = d.get(weight, 1) * sign",
+      "if isnan(wt)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/tree/mst.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/tree/mst.py",
+    "line_number": 321,
+    "enclosing_function": "prim_mst_edges",
+    "pre_call_guards": [
+      "wt = d.get(weight, 1) * sign",
+      "if isnan(wt)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/tree/mst.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/tree/mst.py",
+    "line_number": 354,
+    "enclosing_function": "prim_mst_edges",
+    "pre_call_guards": [
+      "new_weight = d2.get(weight, 1) * sign",
+      "if isnan(new_weight)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/tree/mst.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/tree/mst.py",
+    "line_number": 365,
+    "enclosing_function": "prim_mst_edges",
+    "pre_call_guards": [
+      "if w in visited",
+      "new_weight = d2.get(weight, 1) * sign",
+      "if isnan(new_weight)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/tree/mst.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/approximation/treewidth.py",
+    "line_number": 115,
+    "enclosing_function": "best_node",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/approximation/treewidth.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/centrality/betweenness.py",
+    "line_number": 440,
+    "enclosing_function": "_single_source_dijkstra_path_basic",
+    "pre_call_guards": [
+      "S = []",
+      "P = {}",
+      "sigma = dict.fromkeys(G, 0.0)",
+      "D = {}",
+      "sigma[s] = 1.0",
+      "seen = {s: 0}",
+      "c = count()",
+      "Q = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/centrality/betweenness.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/centrality/betweenness.py",
+    "line_number": 452,
+    "enclosing_function": "_single_source_dijkstra_path_basic",
+    "pre_call_guards": [
+      "seen[w] = vw_dist"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/centrality/betweenness.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/shortest_paths/weighted.py",
+    "line_number": 853,
+    "enclosing_function": "_dijkstra_multisource",
+    "pre_call_guards": [
+      "seen[source] = 0"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/shortest_paths/weighted.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/shortest_paths/weighted.py",
+    "line_number": 879,
+    "enclosing_function": "_dijkstra_multisource",
+    "pre_call_guards": [
+      "seen[u] = vu_dist"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/shortest_paths/weighted.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/shortest_paths/weighted.py",
+    "line_number": 2412,
+    "enclosing_function": "bidirectional_dijkstra",
+    "pre_call_guards": [
+      "if target not in G",
+      "if source == target",
+      "weight = _weight_function(G, weight)",
+      "dists = [{}, {}]",
+      "preds = [{source: None}, {target: None}]",
+      "fringe = [[], []]",
+      "seen = [{source: 0}, {target: 0}]",
+      "c = count()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/shortest_paths/weighted.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/shortest_paths/weighted.py",
+    "line_number": 2413,
+    "enclosing_function": "bidirectional_dijkstra",
+    "pre_call_guards": [
+      "if target not in G",
+      "if source == target",
+      "weight = _weight_function(G, weight)",
+      "dists = [{}, {}]",
+      "preds = [{source: None}, {target: None}]",
+      "fringe = [[], []]",
+      "seen = [{source: 0}, {target: 0}]",
+      "c = count()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/shortest_paths/weighted.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/shortest_paths/weighted.py",
+    "line_number": 2451,
+    "enclosing_function": "bidirectional_dijkstra",
+    "pre_call_guards": [
+      "seen[direction][w] = vwLength"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/shortest_paths/weighted.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/algorithms/shortest_paths/astar.py",
+    "line_number": 169,
+    "enclosing_function": "astar_path",
+    "pre_call_guards": [
+      "cost = weight(curnode, neighbor, w)",
+      "if cost is None",
+      "ncost = dist + cost",
+      "if neighbor in enqueued",
+      "if cutoff and ncost + h > cutoff",
+      "enqueued[neighbor] = (ncost, h)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/algorithms/shortest_paths/astar.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/dask__dask/dask/array/rechunk.py",
+    "line_number": 487,
+    "enclosing_function": "merge_to_number",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "dask/dask",
+    "rel_path": "dask/array/rechunk.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/dask__dask/dask/array/rechunk.py",
+    "line_number": 490,
+    "enclosing_function": "merge_to_number",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "dask/dask",
+    "rel_path": "dask/array/rechunk.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/sympy/logic/algorithms/dpll2.py",
+    "line_number": 851,
+    "enclosing_function": "_vsids_init",
+    "pre_call_guards": [
+      "self.lit_scores[var] = float(-self.occurrence_count[var])",
+      "self.lit_scores[-var] = float(-self.occurrence_count[-var])"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "sympy/logic/algorithms/dpll2.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/sympy/logic/algorithms/dpll2.py",
+    "line_number": 852,
+    "enclosing_function": "_vsids_init",
+    "pre_call_guards": [
+      "self.lit_scores[var] = float(-self.occurrence_count[var])",
+      "self.lit_scores[-var] = float(-self.occurrence_count[-var])"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "sympy/logic/algorithms/dpll2.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/sympy/logic/algorithms/dpll2.py",
+    "line_number": 934,
+    "enclosing_function": "_vsids_lit_unset",
+    "pre_call_guards": [
+      "var = abs(lit)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "sympy/logic/algorithms/dpll2.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/sympy/logic/algorithms/dpll2.py",
+    "line_number": 935,
+    "enclosing_function": "_vsids_lit_unset",
+    "pre_call_guards": [
+      "var = abs(lit)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "sympy/logic/algorithms/dpll2.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python__mypy/mypy/build.py",
+    "line_number": 1429,
+    "enclosing_function": "submit_to_workers",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python/mypy",
+    "rel_path": "mypy/build.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/google__yapf/yapf/yapflib/reformatter.py",
+    "line_number": 474,
+    "enclosing_function": "_AnalyzeSolutionSpace",
+    "pre_call_guards": [
+      "count = 0",
+      "seen = set()",
+      "p_queue = []",
+      "node = _StateNode(initial_state, False, None)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "_QueueItem"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "google/yapf",
+    "rel_path": "yapf/yapflib/reformatter.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/google__yapf/yapf/yapflib/reformatter.py",
+    "line_number": 537,
+    "enclosing_function": "_AddNextStateToQueue",
+    "pre_call_guards": [
+      "must_split = previous_node.state.MustSplit()",
+      "if newline and (not previous_node.state.CanSplit(must_split))",
+      "if not newline and must_split",
+      "node = _StateNode(previous_node.state, newline, previous_node)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "_QueueItem"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "google/yapf",
+    "rel_path": "yapf/yapflib/reformatter.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 1398,
+    "enclosing_function": "_running_median_minheap_and_maxheap",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "heappushpop_max"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 1411,
+    "enclosing_function": "_running_median_minheap_only",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 1414,
+    "enclosing_function": "_running_median_minheap_only",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/coleifer__peewee/tests/pool.py",
+    "line_number": 69,
+    "enclosing_function": "push_conn",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "coleifer/peewee",
+    "rel_path": "tests/pool.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/coleifer__peewee/playhouse/sqlite_udf.py",
+    "line_number": 301,
+    "enclosing_function": "step",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "process"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "coleifer/peewee",
+    "rel_path": "playhouse/sqlite_udf.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/coleifer__peewee/playhouse/pool.py",
+    "line_number": 171,
+    "enclosing_function": "_close",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "coleifer/peewee",
+    "rel_path": "playhouse/pool.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python-trio__trio/src/trio/_core/_run.py",
+    "line_number": 268,
+    "enclosing_function": "add",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python-trio/trio",
+    "rel_path": "src/trio/_core/_run.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__celery/celery/utils/collections.py",
+    "line_number": 540,
+    "enclosing_function": "add",
+    "pre_call_guards": [
+      "now = now or time.monotonic()",
+      "if item in self._data",
+      "entry = (now, item)",
+      "self._data[item] = entry"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/celery",
+    "rel_path": "celery/utils/collections.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__celery/celery/worker/consumer/gossip.py",
+    "line_number": 100,
+    "enclosing_function": "on_elect",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/celery",
+    "rel_path": "celery/worker/consumer/gossip.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__kombu/t/unit/test_clocks.py",
+    "line_number": 42,
+    "enclosing_function": "test_sort",
+    "pre_call_guards": [
+      "c = LamportClock()",
+      "pid1 = 'a.example.com:312'",
+      "pid2 = 'b.example.com:311'",
+      "m1 = (c.forward(), pid1)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/kombu",
+    "rel_path": "t/unit/test_clocks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__kombu/t/unit/test_clocks.py",
+    "line_number": 44,
+    "enclosing_function": "test_sort",
+    "pre_call_guards": [
+      "c = LamportClock()",
+      "pid1 = 'a.example.com:312'",
+      "pid2 = 'b.example.com:311'",
+      "m1 = (c.forward(), pid1)",
+      "m2 = (c.forward(), pid2)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/kombu",
+    "rel_path": "t/unit/test_clocks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__kombu/t/unit/test_clocks.py",
+    "line_number": 46,
+    "enclosing_function": "test_sort",
+    "pre_call_guards": [
+      "c = LamportClock()",
+      "pid1 = 'a.example.com:312'",
+      "pid2 = 'b.example.com:311'",
+      "m1 = (c.forward(), pid1)",
+      "m2 = (c.forward(), pid2)",
+      "m3 = (c.forward(), pid1)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/kombu",
+    "rel_path": "t/unit/test_clocks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__kombu/t/unit/test_clocks.py",
+    "line_number": 48,
+    "enclosing_function": "test_sort",
+    "pre_call_guards": [
+      "c = LamportClock()",
+      "pid1 = 'a.example.com:312'",
+      "pid2 = 'b.example.com:311'",
+      "m1 = (c.forward(), pid1)",
+      "m2 = (c.forward(), pid2)",
+      "m3 = (c.forward(), pid1)",
+      "m4 = (30, pid1)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/kombu",
+    "rel_path": "t/unit/test_clocks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/celery__kombu/t/unit/test_clocks.py",
+    "line_number": 50,
+    "enclosing_function": "test_sort",
+    "pre_call_guards": [
+      "c = LamportClock()",
+      "pid1 = 'a.example.com:312'",
+      "pid2 = 'b.example.com:311'",
+      "m1 = (c.forward(), pid1)",
+      "m2 = (c.forward(), pid2)",
+      "m3 = (c.forward(), pid1)",
+      "m4 = (30, pid1)",
+      "m5 = (30, pid2)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "celery/kombu",
+    "rel_path": "t/unit/test_clocks.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/services/sqs/models.py",
+    "line_number": 994,
+    "enclosing_function": "push",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/services/sqs/models.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/yt_dlp/postprocessor/modify_chapters.py",
+    "line_number": 199,
+    "enclosing_function": "_remove_marked_arrange_sponsors",
+    "pre_call_guards": [
+      "c['start_time'] = cur_chapter['end_time']",
+      "c['_was_cut'] = True"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "yt_dlp/postprocessor/modify_chapters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/yt_dlp/postprocessor/modify_chapters.py",
+    "line_number": 223,
+    "enclosing_function": "_remove_marked_arrange_sponsors",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "yt_dlp/postprocessor/modify_chapters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/yt_dlp/postprocessor/modify_chapters.py",
+    "line_number": 238,
+    "enclosing_function": "_remove_marked_arrange_sponsors",
+    "pre_call_guards": [
+      "c['start_time'] = cur_chapter['end_time']",
+      "c['_was_cut'] = True"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "yt_dlp/postprocessor/modify_chapters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/yt_dlp/postprocessor/modify_chapters.py",
+    "line_number": 248,
+    "enclosing_function": "_remove_marked_arrange_sponsors",
+    "pre_call_guards": [
+      "after_c = dict(copy.deepcopy(cur_chapter), start_time=c['end_time'])"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "yt_dlp/postprocessor/modify_chapters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/yt_dlp/postprocessor/modify_chapters.py",
+    "line_number": 252,
+    "enclosing_function": "_remove_marked_arrange_sponsors",
+    "pre_call_guards": [
+      "after_cur = dict(copy.deepcopy(c), start_time=cur_chapter['end_time'])"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "yt_dlp/postprocessor/modify_chapters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/lib/techniques/blind/inference.py",
+    "line_number": 603,
+    "enclosing_function": "huffmanChar",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "lib/techniques/blind/inference.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/lib/techniques/blind/inference.py",
+    "line_number": 604,
+    "enclosing_function": "huffmanChar",
+    "pre_call_guards": [
+      "ESCAPE = -1",
+      "model = kb.huffmanModel.setdefault(huffmanKey, {})",
+      "threadData = getCurrentThreadData()",
+      "context = partialValue[-huffmanOrder:] if huffmanOrder > 0 else ''",
+      "weights = contextWeights(model, huffmanPrior, huffmanOrder, partialValue)",
+      "heap = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "lib/techniques/blind/inference.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlmapproject__sqlmap/lib/techniques/blind/inference.py",
+    "line_number": 610,
+    "enclosing_function": "huffmanChar",
+    "pre_call_guards": [
+      "w1, _, n1 = heapq.heappop(heap)",
+      "w2, _, n2 = heapq.heappop(heap)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlmapproject/sqlmap",
+    "rel_path": "lib/techniques/blind/inference.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/urwid__urwid/urwid/event_loop/zmq_loop.py",
+    "line_number": 129,
+    "enclosing_function": "alarm",
+    "pre_call_guards": [
+      "handle = (time.time() + seconds, next(self._alarm_break), callback)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "urwid/urwid",
+    "rel_path": "urwid/event_loop/zmq_loop.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/urwid__urwid/urwid/event_loop/select_loop.py",
+    "line_number": 97,
+    "enclosing_function": "alarm",
+    "pre_call_guards": [
+      "tm = time.time() + seconds",
+      "handle = (tm, next(self._tie_break), callback)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "urwid/urwid",
+    "rel_path": "urwid/event_loop/select_loop.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 1352,
+    "enclosing_function": "_running_median_minheap_and_maxheap",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "heappushpop_max"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 1365,
+    "enclosing_function": "_running_median_minheap_only",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 1368,
+    "enclosing_function": "_running_median_minheap_only",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": true,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mahmoud__boltons/boltons/cacheutils.py",
+    "line_number": 849,
+    "enclosing_function": "drop",
+    "pre_call_guards": [
+      "freed, ref = self.mapping[a]"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mahmoud/boltons",
+    "rel_path": "boltons/cacheutils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mahmoud__boltons/boltons/cacheutils.py",
+    "line_number": 853,
+    "enclosing_function": "_clean",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mahmoud/boltons",
+    "rel_path": "boltons/cacheutils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mahmoud__boltons/boltons/queueutils.py",
+    "line_number": 204,
+    "enclosing_function": "_push_entry",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mahmoud/boltons",
+    "rel_path": "boltons/queueutils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tkem__cachetools/src/cachetools/__init__.py",
+    "line_number": 651,
+    "enclosing_function": "__setitem__",
+    "pre_call_guards": [
+      "self.__items[key] = item = TLRUCache._Item(key, expires)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tkem/cachetools",
+    "rel_path": "src/cachetools/__init__.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/HypothesisWorks__hypothesis/hypothesis/src/hypothesis/internal/conjecture/utils.py",
+    "line_number": 168,
+    "enclosing_function": "compute_sampler_table",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "HypothesisWorks/hypothesis",
+    "rel_path": "hypothesis/src/hypothesis/internal/conjecture/utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/HypothesisWorks__hypothesis/hypothesis/src/hypothesis/internal/conjecture/utils.py",
+    "line_number": 172,
+    "enclosing_function": "compute_sampler_table",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "HypothesisWorks/hypothesis",
+    "rel_path": "hypothesis/src/hypothesis/internal/conjecture/utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/Align/analysis.py",
+    "line_number": 1259,
+    "enclosing_function": "_prim",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/Align/analysis.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/biopython__biopython/Bio/codonalign/codonalignment.py",
+    "line_number": 464,
+    "enclosing_function": "_prim",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "biopython/biopython",
+    "rel_path": "Bio/codonalign/codonalignment.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/matrix-org__synapse/synapse/util/iterutils.py",
+    "line_number": 137,
+    "enclosing_function": "sorted_topologically",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "matrix-org/synapse",
+    "rel_path": "synapse/util/iterutils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/matrix-org__synapse/synapse/state/v2.py",
+    "line_number": 842,
+    "enclosing_function": "lexicographical_topological_sort",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "tuple"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "matrix-org/synapse",
+    "rel_path": "synapse/state/v2.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/matrix-org__synapse/synapse/storage/util/id_generators.py",
+    "line_number": 850,
+    "enclosing_function": "_add_persisted_position",
+    "pre_call_guards": [
+      "assert self._lock.locked()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "matrix-org/synapse",
+    "rel_path": "synapse/storage/util/id_generators.py"
+  }
+]

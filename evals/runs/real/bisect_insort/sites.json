@@ -1,0 +1,209 @@
+[
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/asottile__pyupgrade/pyupgrade/_plugins/imports.py",
+    "line_number": 437,
+    "enclosing_function": "_replace_from_mixed",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "asottile/pyupgrade",
+    "rel_path": "pyupgrade/_plugins/imports.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/asottile__pyupgrade/pyupgrade/_plugins/imports.py",
+    "line_number": 447,
+    "enclosing_function": "_replace_from_mixed",
+    "pre_call_guards": [
+      "new_mod, _, new_sym = new_mod.rpartition('.')",
+      "new_alias = ast.alias(name=new_sym, asname=alias.asname)",
+      "if new_mod"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "asottile/pyupgrade",
+    "rel_path": "pyupgrade/_plugins/imports.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tox-dev__tox/src/tox/tox_env/python/pip/req/args.py",
+    "line_number": 102,
+    "enclosing_function": "__call__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "cast"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tox-dev/tox",
+    "rel_path": "src/tox/tox_env/python/pip/req/args.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 1426,
+    "enclosing_function": "_running_median_windowed",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 1380,
+    "enclosing_function": "_running_median_windowed",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mahmoud__boltons/boltons/queueutils.py",
+    "line_number": 220,
+    "enclosing_function": "_push_entry",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mahmoud/boltons",
+    "rel_path": "boltons/queueutils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/getmoto__moto/moto/s3/models.py",
+    "line_number": 528,
+    "enclosing_function": "set_part",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": true,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "getmoto/moto",
+    "rel_path": "moto/s3/models.py"
+  }
+]

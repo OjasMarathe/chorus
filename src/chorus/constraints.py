@@ -33,11 +33,31 @@ from .types import CallSiteFeatures
 
 @dataclass
 class ConstraintTemplate:
-    """A candidate spec constraint."""
+    """A candidate spec constraint.
+
+    `mode` says how caller evidence bears on the constraint, and it is not a tuning
+    knob -- it follows from what the constraint asserts:
+
+      "universal"    an obligation every caller must discharge, e.g. "the input must be
+                     sorted" or "the result must be scoped by `with`". A caller that
+                     does not do it is evidence AGAINST the constraint, so the right
+                     test is majority support.
+
+      "existential"  a possibility the function exhibits, e.g. "may return None" or
+                     "may raise ValueError". Nobody writes a None-check against a value
+                     that cannot be None, so a guard is strong positive evidence, while
+                     the ABSENCE of a guard is weak evidence -- that caller may simply
+                     be wrong, which is precisely the defect class this work reports.
+                     Requiring majority support here would make the tool conclude that
+                     `re.match` never returns None because most callers fail to check,
+                     inferring the contract from the bug. The right test is therefore
+                     whether support is significantly above zero.
+    """
     id: str
     description: str
     observable: Callable[[CallSiteFeatures], bool]
     supports: Callable[[CallSiteFeatures], bool]
+    mode: str = "universal"
 
 
 # ---------- predicate helpers --------------------------------------------------
@@ -161,6 +181,7 @@ def _make_return_may_be_none() -> ConstraintTemplate:
         description="callers check the return value for None",
         observable=lambda s: not s.return_unused,
         supports=lambda s: s.return_compared_to_none,
+        mode="existential",
     )
 
 
@@ -170,6 +191,7 @@ def _make_may_raise(exc_name: str) -> ConstraintTemplate:
         description=f"the function may raise {exc_name} (callers catch it)",
         observable=lambda s: s.in_try_block,
         supports=lambda s: any(exc_name in c for c in s.caught_exceptions),
+        mode="existential",
     )
 
 

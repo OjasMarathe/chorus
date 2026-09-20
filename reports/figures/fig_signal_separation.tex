@@ -1,0 +1,51 @@
+% Chorus — signal-separation figure (PGFPlots/TikZ). Compile: tectonic fig_signal_separation.tex
+% Data source: evals/runs/real/signal_separation.json  (re.match + re.search, n=186)
+\documentclass[border=8pt]{standalone}
+\usepackage{lmodern}
+\usepackage{pgfplots}
+\usepackage{xcolor}
+\definecolor{okabeblue}{HTML}{0072B2}
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+    width=11cm, height=6.4cm,
+    ybar=0pt, bar width=34pt,
+    ymin=0, ymax=1.02,
+    ytick={0,0.25,0.5,0.75,1.0},
+    yticklabels={0\%,25\%,50\%,75\%,100\%},
+    ylabel={None-guard rate},
+    ylabel style={font=\small},
+    axis x line*=bottom, axis y line*=left,
+    xtick={1,2,3.6,4.6},
+    xticklabels={typed, untyped, {test file}, {non-test file}},
+    x tick label style={font=\small},
+    y tick label style={font=\small},
+    enlarge x limits={abs=1.0},
+    ymajorgrids, grid style={black!12, line width=0.4pt},
+    clip=false,
+]
+% each row: x  value  +- CI half-width
+\addplot+[draw=black!78, line width=0.6pt, fill=okabeblue,
+          error bars/.cd, y dir=both, y explicit, error bar style={black!72, line width=0.7pt}]
+  coordinates {
+    (1,   0.86) +- (0,0.045)  % typed   CI [0.79,0.90]
+    (2,   0.54) +- (0,0.145)  % untyped CI [0.39,0.68]
+    (3.6, 0.66) +- (0,0.135)  % test    CI [0.51,0.78]
+    (4.6, 0.83) +- (0,0.065)  % nontest CI [0.76,0.88]
+  };
+% overall reference line at 79% (label anchored left, well inside the plot)
+\draw[black!45, dashed, line width=0.8pt] (axis cs:0.2,0.79) -- (axis cs:5.4,0.79);
+\node[anchor=south, font=\scriptsize, black!55, fill=white, inner sep=1pt] at (axis cs:2.8,0.80) {overall 79\%};
+% value labels above bars
+\node[font=\small\bfseries] at (axis cs:1,0.955)   {86\%};
+\node[font=\small\bfseries] at (axis cs:2,0.715)   {54\%};
+\node[font=\small\bfseries] at (axis cs:3.6,0.825) {66\%};
+\node[font=\small\bfseries] at (axis cs:4.6,0.925) {83\%};
+% group labels below the axis
+\node[font=\footnotesize\itshape, black!55] at (axis cs:1.5,-0.15)  {type annotations};
+\node[font=\footnotesize\itshape, black!55] at (axis cs:4.1,-0.15)  {test membership};
+\end{axis}
+\end{tikzpicture}
+\end{document}

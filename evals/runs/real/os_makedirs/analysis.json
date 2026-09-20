@@ -1,0 +1,1099 @@
+{
+  "target": "os.makedirs",
+  "n_sites": 67,
+  "n_repos": 12,
+  "spec_intent": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 93.50000000000006,
+        "support": 1.0,
+        "ci_low": 0.9439502301372514,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "arg1_non_none",
+        "description": "argument 1 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 8.2,
+        "n_supporting": 6.8999999999999995,
+        "support": 0.8414634146341463,
+        "ci_low": 0.44369573749530317,
+        "ci_high": 0.9724680646971744,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/cachecontrol/caches/file_cache.py",
+            86
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_iterable",
+        "description": "argument 1 is iterable",
+        "voice": "intent",
+        "n_observable": 8.2,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 2.7755575615628914e-17,
+        "ci_high": 0.3906172896467288,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_sorted_before_call",
+        "description": "argument 1 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 8.2,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 2.7755575615628914e-17,
+        "ci_high": 0.3906172896467288,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_callable",
+        "description": "argument 1 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 8.2,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 2.7755575615628914e-17,
+        "ci_high": 0.3906172896467288,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 4.1000000000000005,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.504195487638763,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 4.1000000000000005,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.504195487638763,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 4.1000000000000005,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.504195487638763,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 4.1000000000000005,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.504195487638763,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "intent",
+        "n_observable": 4.1000000000000005,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.504195487638763,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "intent",
+        "n_observable": 4.1000000000000005,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.504195487638763,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 8.2,
+        "support": 0.08770053475935823,
+        "ci_low": 0.039968214323348614,
+        "ci_high": 0.18165143547791252,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 6.9,
+        "support": 0.07379679144385022,
+        "ci_low": 0.03133997771969162,
+        "ci_high": 0.16403078867668341,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/noxfile.py",
+            394
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/tests/test_build_py.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/tests/test_build_py.py",
+            52
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 1.3,
+        "support": 0.013903743315508013,
+        "ci_low": 0.0022804674554664506,
+        "ci_high": 0.08001818581216837,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/noxfile.py",
+            394
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.056049769862748705,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.056049769862748705,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.056049769862748705,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.056049769862748705,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 93.50000000000006,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.056049769862748705,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_defacto": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 102.5883851251252,
+        "support": 1.0,
+        "ci_low": 0.9443412424088959,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "arg1_non_none",
+        "description": "argument 1 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 8.734625694370537,
+        "n_supporting": 6.993125137662092,
+        "support": 0.8006210434603006,
+        "ci_low": 0.40356690190043937,
+        "ci_high": 0.9597276967051143,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/cachecontrol/caches/file_cache.py",
+            86
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_iterable",
+        "description": "argument 1 is iterable",
+        "voice": "defacto",
+        "n_observable": 8.734625694370537,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3957598669343825,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_sorted_before_call",
+        "description": "argument 1 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 8.734625694370537,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3957598669343825,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_callable",
+        "description": "argument 1 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 8.734625694370537,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3957598669343825,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 7.034688676873539,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.4955566319482888,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 7.034688676873539,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.4955566319482888,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 7.034688676873539,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.4955566319482888,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 7.034688676873539,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.4955566319482888,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 7.034688676873539,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.4955566319482888,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 7.034688676873539,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.4955566319482888,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/src/_pytest/assertion/rewrite.py",
+            1163
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/distlib/util.py",
+            785
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/utils/misc.py",
+            115
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 8.734625694370537,
+        "support": 0.08514244262366615,
+        "ci_low": 0.03845748555460743,
+        "ci_high": 0.17800831213441864,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            43
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/tests/unit/core/test_util.py",
+            77
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 6.8999999999999995,
+        "support": 0.06725907607946255,
+        "ci_low": 0.02753349424630766,
+        "ci_high": 0.1551563022811046,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/noxfile.py",
+            394
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/tests/test_build_py.py",
+            32
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/tests/test_build_py.py",
+            52
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 1.7,
+        "support": 0.016571076715229904,
+        "ci_low": 0.0030921035562677876,
+        "ci_high": 0.08386415638146288,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/noxfile.py",
+            394
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 3.469446951953614e-18,
+        "ci_high": 0.055658757591104,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 3.469446951953614e-18,
+        "ci_high": 0.055658757591104,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 3.469446951953614e-18,
+        "ci_high": 0.055658757591104,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 3.469446951953614e-18,
+        "ci_high": 0.055658757591104,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 102.5883851251252,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 3.469446951953614e-18,
+        "ci_high": 0.055658757591104,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/examples/tutorial/flaskr/__init__.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/environment.py",
+            874
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/docs/conf.py",
+            33
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_docs": [
+    {
+      "constraint_id": "may_raise_OSError",
+      "description": "docstring lists OSError/FileExistsError",
+      "voice": "docs",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<docstring>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "spec_runtime": [
+    {
+      "constraint_id": "may_raise_OSError",
+      "description": "os.makedirs raises OSError if dir exists and exist_ok=False",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "drift_findings": [
+    {
+      "kind": "caller_misuse",
+      "constraint_id": "may_raise_OSError",
+      "description": "docstring lists OSError/FileExistsError",
+      "voices_that_agree": [
+        "docs",
+        "runtime"
+      ],
+      "voices_that_disagree": [
+        "defacto"
+      ],
+      "evidence_snippets": [
+        "docs+runtime assert this constraint but production callers do not respect it"
+      ],
+      "severity": "warning"
+    }
+  ]
+}

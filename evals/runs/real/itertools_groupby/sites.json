@@ -1,0 +1,2656 @@
+[
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/tests/test_runtime.py",
+    "line_number": 61,
+    "enclosing_function": "test_iterator_not_advanced_early",
+    "pre_call_guards": [
+      "t = Template('{% for _, g in gs %}{{ loop.index }} {{ g|list }}\\n{% endfor %}')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "list",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/jinja",
+    "rel_path": "tests/test_runtime.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/scripts/generate_identifier_pattern.py",
+    "line_number": 32,
+    "enclosing_function": "collapse_ranges",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "enumerate",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/jinja",
+    "rel_path": "scripts/generate_identifier_pattern.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+    "line_number": 1270,
+    "enclosing_function": "sync_do_groupby",
+    "pre_call_guards": [
+      "expr = make_attrgetter(environment, attribute, postprocess=ignore_case if not ca"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "sorted",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/jinja",
+    "rel_path": "src/jinja2/filters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pallets__jinja/src/jinja2/filters.py",
+    "line_number": 1297,
+    "enclosing_function": "do_groupby",
+    "pre_call_guards": [
+      "expr = make_attrgetter(environment, attribute, postprocess=ignore_case if not ca"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "sorted",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pallets/jinja",
+    "rel_path": "src/jinja2/filters.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/falconry__falcon/docs/ext/falcon_releases.py",
+    "line_number": 166,
+    "enclosing_function": "run",
+    "pre_call_guards": [
+      "changelog_path = pathlib.Path(self.arguments[0])",
+      "if not changelog_path.is_absolute()",
+      "releases = _FalconRelease.gather(changelog_path)",
+      "if releases[-1].date is None",
+      "stable_releases = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "reversed",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "falconry/falcon",
+    "rel_path": "docs/ext/falcon_releases.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Pylons__pyramid/src/pyramid/config/actions.py",
+    "line_number": 390,
+    "enclosing_function": "resolveConflicts",
+    "pre_call_guards": [
+      "if state is None",
+      "actions = state.remaining_actions",
+      "sactions = sorted(enumerate(actions, start=state.start), key=orderandpos)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Pylons/pyramid",
+    "rel_path": "src/pyramid/config/actions.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/aio-libs__aiohttp/tests/test_streams.py",
+    "line_number": 71,
+    "enclosing_function": "get_memory_usage",
+    "pre_call_guards": [
+      "refs = gc.get_referents(*objs)",
+      "objs = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "aio-libs/aiohttp",
+    "rel_path": "tests/test_streams.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wagtail__wagtail/wagtail/models/reference_index.py",
+    "line_number": 113,
+    "enclosing_function": "group_by_source_object_in_bulk",
+    "pre_call_guards": [
+      "qs = self.order_by('to_content_type', 'to_object_id', 'base_content_type', 'obje"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wagtail/wagtail",
+    "rel_path": "wagtail/models/reference_index.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wagtail__wagtail/wagtail/models/reference_index.py",
+    "line_number": 638,
+    "enclosing_function": "get_references_to_in_bulk",
+    "pre_call_guards": [
+      "if isinstance(objects, models.QuerySet)",
+      "if not objects"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "sorted"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wagtail/wagtail",
+    "rel_path": "wagtail/models/reference_index.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wagtail__wagtail/wagtail/users/forms.py",
+    "line_number": 327,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [
+      "if instance is None",
+      "if instance.pk is None",
+      "self.instance = instance",
+      "initial_data = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wagtail/wagtail",
+    "rel_path": "wagtail/users/forms.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wagtail__wagtail/wagtail/admin/forms/collections.py",
+    "line_number": 215,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [
+      "if prefix is None",
+      "if instance is None",
+      "if instance.pk is None",
+      "self.instance = instance",
+      "initial_data = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wagtail/wagtail",
+    "rel_path": "wagtail/admin/forms/collections.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wagtail__wagtail/wagtail/admin/tests/test_telepath.py",
+    "line_number": 290,
+    "enclosing_function": "animals_by_type",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wagtail/wagtail",
+    "rel_path": "wagtail/admin/tests/test_telepath.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/httpie__cli/httpie/plugins/manager.py",
+    "line_number": 102,
+    "enclosing_function": "get_formatters_grouped",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "get_formatters"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "httpie/cli",
+    "rel_path": "httpie/plugins/manager.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn/sklearn/utils/_testing.py",
+    "line_number": 681,
+    "enclosing_function": "_get_diff_msg",
+    "pre_call_guards": [
+      "if not ref_str and (not ref_group)",
+      "diff = list(context_diff(ref_str.split(), docstring.split(), fromfile=str(ref_gr"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scikit-learn/scikit-learn",
+    "rel_path": "sklearn/utils/_testing.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/generators/tests/test_atlas.py",
+    "line_number": 56,
+    "enclosing_function": "test_nondecreasing_edges",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/generators/tests/test_atlas.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/generators/tests/test_atlas.py",
+    "line_number": 68,
+    "enclosing_function": "test_nondecreasing_degree_sequence",
+    "pre_call_guards": [
+      "exceptions = [('G55', 'G56'), ('G1007', 'G1008'), ('G1012', 'G1013')]"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/generators/tests/test_atlas.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/networkx__networkx/networkx/generators/tests/test_atlas.py",
+    "line_number": 69,
+    "enclosing_function": "test_nondecreasing_degree_sequence",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "networkx/networkx",
+    "rel_path": "networkx/generators/tests/test_atlas.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/streamlit__streamlit/lib/streamlit/runtime/stats.py",
+    "line_number": 185,
+    "enclosing_function": "group_cache_stats",
+    "pre_call_guards": [
+      "sorted_stats = sorted(stats, key=key_function)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "streamlit/streamlit",
+    "rel_path": "lib/streamlit/runtime/stats.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/bokeh__bokeh/tools/milestone.py",
+    "line_number": 387,
+    "enclosing_function": "main",
+    "pre_call_guards": [
+      "if not token",
+      "items = get_milestone_items(milestone, token, allow_closed)",
+      "if not items",
+      "problems = check_milestone_items(items)",
+      "if len(problems) > 0",
+      "CHANGELOG = REPO_ROOT / 'docs' / 'CHANGELOG'",
+      "out = open(CHANGELOG, mode='w')",
+      "items = sorted(items, key=grouping)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "bokeh/bokeh",
+    "rel_path": "tools/milestone.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/bokeh__bokeh/src/bokeh/plotting/_tools.py",
+    "line_number": 201,
+    "enclosing_function": "_collect_repeated_tools",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "sorted"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "bokeh/bokeh",
+    "rel_path": "src/bokeh/plotting/_tools.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/altair-viz__altair/altair/utils/core.py",
+    "line_number": 975,
+    "enclosing_function": "_invert_group_channels",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "items",
+      "itemgetter"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "altair-viz/altair",
+    "rel_path": "altair/utils/core.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pydata__xarray/xarray/backends/plugins.py",
+    "line_number": 26,
+    "enclosing_function": "remove_duplicates",
+    "pre_call_guards": [
+      "entrypoints_sorted = sorted(entrypoints, key=lambda ep: ep.name)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pydata/xarray",
+    "rel_path": "xarray/backends/plugins.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/sympy/utilities/iterables.py",
+    "line_number": 234,
+    "enclosing_function": "group",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "sympy/utilities/iterables.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/sympy/utilities/iterables.py",
+    "line_number": 235,
+    "enclosing_function": "group",
+    "pre_call_guards": [
+      "if multiple"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "sympy/utilities/iterables.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/huggingface__datasets/src/datasets/table.py",
+    "line_number": 1423,
+    "enclosing_function": "_merge_blocks",
+    "pre_call_guards": [
+      "merged_blocks = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "huggingface/datasets",
+    "rel_path": "src/datasets/table.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/huggingface__datasets/src/datasets/utils/metadata.py",
+    "line_number": 119,
+    "enclosing_function": "_from_exported_parquet_files_and_dataset_infos",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "itemgetter"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "huggingface/datasets",
+    "rel_path": "src/datasets/utils/metadata.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/huggingface__datasets/src/datasets/utils/metadata.py",
+    "line_number": 123,
+    "enclosing_function": "_from_exported_parquet_files_and_dataset_infos",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      "itemgetter"
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "huggingface/datasets",
+    "rel_path": "src/datasets/utils/metadata.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/lines.py",
+    "line_number": 253,
+    "enclosing_function": "contains_implicit_multiline_string_with_comments",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "psf/black",
+    "rel_path": "src/black/lines.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pylint/doc/exts/pylint_messages.py",
+    "line_number": 561,
+    "enclosing_function": "_write_message_page",
+    "pre_call_guards": [
+      "category_dir = _get_category_directory(category)",
+      "if not category_dir.exists()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "sorted"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pylint",
+    "rel_path": "doc/exts/pylint_messages.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python__mypy/mypy/semanal_main.py",
+    "line_number": 227,
+    "enclosing_function": "order_by_subclassing",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python/mypy",
+    "rel_path": "mypy/semanal_main.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/nedbat__coveragepy/tests/modules/process_test/try_execfile.py",
+    "line_number": 90,
+    "enclosing_function": null,
+    "pre_call_guards": [
+      "cleaned_sys_path = [os.path.normcase(p) for p in without_same_files(sys.path)]",
+      "DATA = 'xyzzy'",
+      "FN_VAL = my_function('fooey')",
+      "loader = globals().get('__loader__')",
+      "spec = globals().get('__spec__')",
+      "CLUMPS = 'ABC,DEF,GHI,JKLMN,OPQR,ST,U,VWXYZ_,ab,cd,efg,hij,lmno,pqr,stuvwxyz'.sp"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "dir"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "nedbat/coveragepy",
+    "rel_path": "tests/modules/process_test/try_execfile.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tox-dev__tox/src/tox/config/loader/ini/factor.py",
+    "line_number": 122,
+    "enclosing_function": "expand_env_with_negation",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "split"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tox-dev/tox",
+    "rel_path": "src/tox/config/loader/ini/factor.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__virtualenv/src/virtualenv/seed/wheels/periodic_update.py",
+    "line_number": 61,
+    "enclosing_function": "periodic_update",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/virtualenv",
+    "rel_path": "src/virtualenv/seed/wheels/periodic_update.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_internal/exceptions.py",
+    "line_number": 465,
+    "enclosing_function": "__str__",
+    "pre_call_guards": [
+      "lines = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pip",
+    "rel_path": "src/pip/_internal/exceptions.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pip/src/pip/_vendor/pygments/regexopt.py",
+    "line_number": 89,
+    "enclosing_function": "regex_opt_inner",
+    "pre_call_guards": [
+      "if len(strings) == 1",
+      "if not first",
+      "if len(first) == 1",
+      "prefix = commonprefix(strings)",
+      "if prefix",
+      "strings_rev = [s[::-1] for s in strings]",
+      "suffix = commonprefix(strings_rev)",
+      "if suffix"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pip",
+    "rel_path": "src/pip/_vendor/pygments/regexopt.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_entry_points.py",
+    "line_number": 88,
+    "enclosing_function": "render",
+    "pre_call_guards": [
+      "by_group = operator.attrgetter('group')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "sorted",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_entry_points.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/more.py",
+    "line_number": 2219,
+    "enclosing_function": "groupby_transform",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/more.py",
+    "line_number": 2823,
+    "enclosing_function": "consecutive_groups",
+    "pre_call_guards": [
+      "if ordering is None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "enumerate"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/more.py",
+    "line_number": 4719,
+    "enclosing_function": "duplicates_justseen",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/more.py",
+    "line_number": 3097,
+    "enclosing_function": "encode",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 241,
+    "enclosing_function": "all_equal",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 561,
+    "enclosing_function": "unique_justseen",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__setuptools/setuptools/_vendor/more_itertools/recipes.py",
+    "line_number": 563,
+    "enclosing_function": "unique_justseen",
+    "pre_call_guards": [
+      "if key is None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/setuptools",
+    "rel_path": "setuptools/_vendor/more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/utils/markers.py",
+    "line_number": 175,
+    "enclosing_function": "_group_by_op",
+    "pre_call_guards": [
+      "specs = [_get_specs(x) for x in list(specs)]",
+      "flattened = [((op, len(version) > 2), version) for spec in specs for op, version",
+      "specs = sorted(flattened)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/utils/markers.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/patched/pip/_internal/exceptions.py",
+    "line_number": 597,
+    "enclosing_function": "__str__",
+    "pre_call_guards": [
+      "lines = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/patched/pip/_internal/exceptions.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pypa__pipenv/pipenv/patched/pip/_vendor/pygments/regexopt.py",
+    "line_number": 89,
+    "enclosing_function": "regex_opt_inner",
+    "pre_call_guards": [
+      "if len(strings) == 1",
+      "if not first",
+      "if len(first) == 1",
+      "prefix = commonprefix(strings)",
+      "if prefix",
+      "strings_rev = [s[::-1] for s in strings]",
+      "suffix = commonprefix(strings_rev)",
+      "if suffix"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pypa/pipenv",
+    "rel_path": "pipenv/patched/pip/_vendor/pygments/regexopt.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python-poetry__poetry/src/poetry/installation/executor.py",
+    "line_number": 173,
+    "enclosing_function": "execute",
+    "pre_call_guards": [
+      "if operations and (self._enabled or self._dry_run)",
+      "self._sections = {}",
+      "self._yanked_warnings = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python-poetry/poetry",
+    "rel_path": "src/poetry/installation/executor.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/jazzband__pip-tools/piptools/resolver.py",
+    "line_number": 328,
+    "enclosing_function": "_group_constraints",
+    "pre_call_guards": [
+      "constraints = list(constraints)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "sorted"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "jazzband/pip-tools",
+    "rel_path": "piptools/resolver.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sphinx-doc__sphinx/sphinx/writers/text.py",
+    "line_number": 344,
+    "enclosing_function": "_split",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sphinx-doc/sphinx",
+    "rel_path": "sphinx/writers/text.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sphinx-doc__sphinx/sphinx/environment/adapters/indexentries.py",
+    "line_number": 186,
+    "enclosing_function": "create_index",
+    "pre_call_guards": [
+      "index_domain = self.env.domains.index_domain",
+      "if group_entries",
+      "grouped = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sphinx-doc/sphinx",
+    "rel_path": "sphinx/environment/adapters/indexentries.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+    "line_number": 785,
+    "enclosing_function": "_emit_update_statements",
+    "pre_call_guards": [
+      "needs_version_id = mapper.version_id_col is not None and mapper.version_id_col i",
+      "execution_options = {'compiled_cache': base_mapper._compiled_cache}",
+      "if use_orm_update_stmt is not None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlalchemy/sqlalchemy",
+    "rel_path": "lib/sqlalchemy/orm/persistence.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+    "line_number": 1009,
+    "enclosing_function": "_emit_insert_statements",
+    "pre_call_guards": [
+      "if use_orm_insert_stmt is not None",
+      "if execution_options",
+      "return_result = None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlalchemy/sqlalchemy",
+    "rel_path": "lib/sqlalchemy/orm/persistence.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+    "line_number": 1333,
+    "enclosing_function": "_emit_post_update_statements",
+    "pre_call_guards": [
+      "execution_options = {'compiled_cache': base_mapper._compiled_cache}",
+      "needs_version_id = mapper.version_id_col is not None and mapper.version_id_col i",
+      "statement = base_mapper._memo(('post_update', table), update_stmt)",
+      "if mapper._version_id_has_server_side_value"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlalchemy/sqlalchemy",
+    "rel_path": "lib/sqlalchemy/orm/persistence.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/persistence.py",
+    "line_number": 1444,
+    "enclosing_function": "_emit_delete_statements",
+    "pre_call_guards": [
+      "need_version_id = mapper.version_id_col is not None and mapper.version_id_col in",
+      "statement = base_mapper._memo(('delete', table), delete_stmt)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlalchemy/sqlalchemy",
+    "rel_path": "lib/sqlalchemy/orm/persistence.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/lib/sqlalchemy/orm/session.py",
+    "line_number": 4749,
+    "enclosing_function": "bulk_save_objects",
+    "pre_call_guards": [
+      "obj_states = (attributes.instance_state(obj) for obj in objects)",
+      "if not preserve_order"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sqlalchemy/sqlalchemy",
+    "rel_path": "lib/sqlalchemy/orm/session.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/devscripts/make_changelog.py",
+    "line_number": 150,
+    "enclosing_function": "_format_group",
+    "pre_call_guards": [
+      "sorted_group = sorted(group, key=CommitInfo.key)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "devscripts/make_changelog.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/yt-dlp__yt-dlp/devscripts/make_changelog.py",
+    "line_number": 166,
+    "enclosing_function": "_format_group",
+    "pre_call_guards": [
+      "items = list(items)",
+      "details = items[0].details",
+      "if details == 'cleanup'",
+      "prefix = '-'",
+      "if details"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "yt-dlp/yt-dlp",
+    "rel_path": "devscripts/make_changelog.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing/pyparsing/util.py",
+    "line_number": 295,
+    "enclosing_function": "_collapse_string_to_ranges",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pyparsing/pyparsing",
+    "rel_path": "pyparsing/util.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pyparsing__pyparsing/pyparsing/util.py",
+    "line_number": 372,
+    "enclosing_function": "get_suffixes_from_common_prefixes",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pyparsing/pyparsing",
+    "rel_path": "pyparsing/util.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Textualize__textual/src/textual/widgets/_footer.py",
+    "line_number": 260,
+    "enclosing_function": "compose",
+    "pre_call_guards": [
+      "if not self._bindings_ready",
+      "active_bindings = self.screen.active_bindings",
+      "bindings = [(binding, enabled, tooltip) for _, binding, enabled, tooltip in acti",
+      "action_to_bindings = defaultdict(list)",
+      "self.styles.grid_size_columns = len(action_to_bindings)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "values",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Textualize/textual",
+    "rel_path": "src/textual/widgets/_footer.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Textualize__textual/src/textual/widgets/_key_panel.py",
+    "line_number": 61,
+    "enclosing_function": "render_bindings_table",
+    "pre_call_guards": [
+      "bindings = self.screen.active_bindings.values()",
+      "key_style = self.get_component_rich_style('bindings-table--key')",
+      "divider_transparent = self.get_component_styles('bindings-table--divider').color",
+      "table = Table(padding=(0, 0), show_header=False, box=box.SIMPLE if divider_trans",
+      "header_style = self.get_component_rich_style('bindings-table--header')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Textualize/textual",
+    "rel_path": "src/textual/widgets/_key_panel.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/urwid__urwid/examples/browse.py",
+    "line_number": 441,
+    "enclosing_function": "alphabetize",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "findall"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "urwid/urwid",
+    "rel_path": "examples/browse.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/urwid__urwid/docs/examples/real_browse.py",
+    "line_number": 441,
+    "enclosing_function": "alphabetize",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "findall"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "urwid/urwid",
+    "rel_path": "docs/examples/real_browse.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+    "line_number": 2520,
+    "enclosing_function": "test_default_funcs",
+    "pre_call_guards": [
+      "iterable = [(x // 5, x) for x in range(1000)]",
+      "actual = mi.groupby_transform(iterable)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "tests/test_more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+    "line_number": 2557,
+    "enclosing_function": "test_no_valuefunc",
+    "pre_call_guards": [
+      "iterable = range(1000)",
+      "actual = mi.groupby_transform(iterable, key, valuefunc=None)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "tests/test_more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/tests/test_more.py",
+    "line_number": 2561,
+    "enclosing_function": "test_no_valuefunc",
+    "pre_call_guards": [
+      "iterable = range(1000)",
+      "actual = mi.groupby_transform(iterable, key, valuefunc=None)",
+      "expected = groupby(iterable, key)",
+      "actual = mi.groupby_transform(iterable, key)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "tests/test_more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+    "line_number": 2230,
+    "enclosing_function": "groupby_transform",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+    "line_number": 2836,
+    "enclosing_function": "consecutive_groups",
+    "pre_call_guards": [
+      "if ordering is None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "enumerate"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+    "line_number": 4753,
+    "enclosing_function": "duplicates_justseen",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/more.py",
+    "line_number": 3123,
+    "enclosing_function": "encode",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/more.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 234,
+    "enclosing_function": "all_equal",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 516,
+    "enclosing_function": "unique_justseen",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/more-itertools__more-itertools/more_itertools/recipes.py",
+    "line_number": 518,
+    "enclosing_function": "unique_justseen",
+    "pre_call_guards": [
+      "if key is None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "more-itertools/more-itertools",
+    "rel_path": "more_itertools/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pytoolz__toolz/toolz/recipes.py",
+    "line_number": 46,
+    "enclosing_function": "partitionby",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pytoolz/toolz",
+    "rel_path": "toolz/recipes.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Suor__funcy/funcy/seqs.py",
+    "line_number": 417,
+    "enclosing_function": "partition_by",
+    "pre_call_guards": [
+      "f = make_func(f)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Suor/funcy",
+    "rel_path": "funcy/seqs.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python-pillow__Pillow/src/PIL/ImageFile.py",
+    "line_number": 374,
+    "enclosing_function": "load",
+    "pre_call_guards": [
+      "prefix = getattr(self, 'tile_prefix', b'')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python-pillow/Pillow",
+    "rel_path": "src/PIL/ImageFile.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/io/ascii/misc.py",
+    "line_number": 126,
+    "enclosing_function": "groupmore",
+    "pre_call_guards": [
+      "if not func",
+      "its = sortmore(*its, key=func)",
+      "nfunc = lambda x: func(x[0])"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "zip",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/io/ascii/misc.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/tests/test_completer.py",
+    "line_number": 76,
+    "enclosing_function": "ranges",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "enumerate",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "tests/test_completer.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/jupyterlab__jupyterlab/jupyterlab/extensions/pypi.py",
+    "line_number": 443,
+    "enclosing_function": "list_packages",
+    "pre_call_guards": [
+      "matches = await self.__get_all_extensions()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "filter",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "jupyterlab/jupyterlab",
+    "rel_path": "jupyterlab/extensions/pypi.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/plugins/shortcuts/widgets/summary.py",
+    "line_number": 78,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [
+      "interface_font = self.get_font(SpyderFontType.Interface)",
+      "font_context = QFont(interface_font)",
+      "font_names = interface_font",
+      "font_keystr = self.get_font(SpyderFontType.MonospaceInterface)",
+      "font_title = QFont(interface_font)",
+      "title_label = QLabel(_('Spyder keyboard shortcuts'))",
+      "main_layout = QVBoxLayout()",
+      "group = None"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      "sorted"
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/plugins/shortcuts/widgets/summary.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/searxng__searxng/searx/webutils.py",
+    "line_number": 328,
+    "enclosing_function": "group_engines_in_tab",
+    "pre_call_guards": [
+      "tabs = list(get_setting('categories_as_tabs').keys())"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      "sorted",
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "searxng/searxng",
+    "rel_path": "searx/webutils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Rapptz__discord.py/discord/ui/view.py",
+    "line_number": 178,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [
+      "key = lambda i: sys.maxsize if i.row is None else i.row",
+      "children = sorted(children, key=key)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Rapptz/discord.py",
+    "rel_path": "discord/ui/view.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Rapptz__discord.py/discord/ui/view.py",
+    "line_number": 771,
+    "enclosing_function": "to_components",
+    "pre_call_guards": [
+      "children = sorted(self._children, key=key)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Rapptz/discord.py",
+    "rel_path": "discord/ui/view.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Rapptz__discord.py/discord/ext/commands/help.py",
+    "line_number": 1284,
+    "enclosing_function": "send_bot_help",
+    "pre_call_guards": [
+      "ctx = self.context",
+      "bot = ctx.bot",
+      "if bot.description",
+      "no_category = f'\\u200b{self.no_category}:'",
+      "filtered = await self.filter_commands(bot.commands, sort=True, key=get_category)",
+      "max_size = self.get_max_size(filtered)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Rapptz/discord.py",
+    "rel_path": "discord/ext/commands/help.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Rapptz__discord.py/discord/ext/commands/help.py",
+    "line_number": 1551,
+    "enclosing_function": "send_bot_help",
+    "pre_call_guards": [
+      "ctx = self.context",
+      "bot = ctx.bot",
+      "if bot.description",
+      "note = self.get_opening_note()",
+      "if note",
+      "no_category = f'\\u200b{self.no_category}'",
+      "filtered = await self.filter_commands(bot.commands, sort=True, key=get_category)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Rapptz/discord.py",
+    "rel_path": "discord/ext/commands/help.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/matrix-org__synapse/synapse/app/complement_fork_starter.py",
+    "line_number": 162,
+    "enclosing_function": "main",
+    "pre_call_guards": [
+      "parser = argparse.ArgumentParser()",
+      "ns = parser.parse_args()"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "matrix-org/synapse",
+    "rel_path": "synapse/app/complement_fork_starter.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/kovidgoyal__kitty/kitty/fonts/core_text.py",
+    "line_number": 43,
+    "enclosing_function": "create_font_map",
+    "pre_call_guards": [
+      "uniq_per_path = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": true,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 2,
+    "arg_types_inferred": [
+      null,
+      null
+    ],
+    "arg_is_literal": [
+      false,
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "kovidgoyal/kitty",
+    "rel_path": "kitty/fonts/core_text.py"
+  }
+]

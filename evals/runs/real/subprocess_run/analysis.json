@@ -1,0 +1,1064 @@
+{
+  "target": "subprocess.run",
+  "n_sites": 127,
+  "n_repos": 16,
+  "spec_intent": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 168.7000000000002,
+        "support": 1.0,
+        "ci_low": 0.9701804797242142,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ],
+        "contradicting_sites": []
+      },
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 149.40000000000006,
+        "support": 0.8855957320687605,
+        "ci_low": 0.8179422841839161,
+        "ci_high": 0.9302526204522432,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/scripts/diff_shades_gha_helper.py",
+            172
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            22
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            53
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 145.80000000000004,
+        "support": 0.8642560758743324,
+        "ci_low": 0.7932581745146954,
+        "ci_high": 0.9135300943537437,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/scripts/diff_shades_gha_helper.py",
+            172
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            22
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            53
+          ]
+        ]
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "intent",
+        "n_observable": 10.600000000000001,
+        "n_supporting": 3.4000000000000004,
+        "support": 0.32075471698113206,
+        "ci_low": 0.11189300017542303,
+        "ci_high": 0.6389795816841219,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/mitmproxy/version.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/httpie__cli/httpie/output/ui/man_pages.py",
+            24
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/acceptance_test.py",
+            1572
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 6.0,
+        "support": 0.03556609365737993,
+        "ci_low": 0.014563547154492769,
+        "ci_high": 0.08426703273415953,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/tests/test_docs.py",
+            234
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__isort/tests/unit/test_isort.py",
+            4235
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/build-project/build-project.py",
+            44
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029819520275785903,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029819520275785903,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029819520275785903,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029819520275785903,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 168.7000000000002,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029819520275785903,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "intent",
+        "n_observable": 63.19999999999997,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0783241916125828,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            175
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "intent",
+        "n_observable": 63.19999999999997,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0783241916125828,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            175
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "intent",
+        "n_observable": 63.19999999999997,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0783241916125828,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            175
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 10.600000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3050656230818886,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 10.600000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3050656230818886,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 10.600000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3050656230818886,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 10.600000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3050656230818886,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "intent",
+        "n_observable": 10.600000000000001,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3050656230818886,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_defacto": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 208.97820480619137,
+        "support": 1.0,
+        "ci_low": 0.9703371563942782,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ],
+        "contradicting_sites": []
+      },
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 184.10628860430208,
+        "support": 0.8809832048037939,
+        "ci_low": 0.8127794698510225,
+        "ci_high": 0.9265848493155622,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/scripts/diff_shades_gha_helper.py",
+            172
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            22
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            53
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 178.944920907415,
+        "support": 0.8562850899851994,
+        "ci_low": 0.784381280198562,
+        "ci_high": 0.9070520419652738,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/scripts/diff_shades_gha_helper.py",
+            172
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            22
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/Textualize__rich/tools/make_width_tables.py",
+            53
+          ]
+        ]
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 14.447572871360697,
+        "n_supporting": 4.726891158657435,
+        "support": 0.32717545021195304,
+        "ci_low": 0.11568003744183453,
+        "ci_high": 0.6438273038654115,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/mitmproxy/version.py",
+            24
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/httpie__cli/httpie/output/ui/man_pages.py",
+            24
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/acceptance_test.py",
+            1572
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 6.0,
+        "support": 0.028711128060289658,
+        "ci_low": 0.010712220781383355,
+        "ci_high": 0.07466957154212533,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/tests/test_docs.py",
+            234
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__isort/tests/unit/test_isort.py",
+            4235
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/build-project/build-project.py",
+            44
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029662843605721814,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029662843605721814,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029662843605721814,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029662843605721814,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 208.97820480619137,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.029662843605721814,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            126
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "defacto",
+        "n_observable": 73.70500012510774,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07839787993481542,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            175
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "defacto",
+        "n_observable": 73.70500012510774,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07839787993481542,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            175
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "defacto",
+        "n_observable": 73.70500012510774,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07839787993481542,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/src/click/shell_completion.py",
+            326
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            159
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/action/main.py",
+            175
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 14.447572871360697,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3042288870773987,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 14.447572871360697,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3042288870773987,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 14.447572871360697,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3042288870773987,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 14.447572871360697,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3042288870773987,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 14.447572871360697,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.3042288870773987,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/sqlalchemy__sqlalchemy/test/perf/compiled_extensions/command.py",
+            49
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/tests/utils/cmdline.py",
+            26
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pytest-dev__pytest/testing/test_parseopt.py",
+            295
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_docs": [],
+  "spec_runtime": [
+    {
+      "constraint_id": "arg0_present",
+      "description": "subprocess.run requires a command argument",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "drift_findings": [
+    {
+      "kind": "stale_docs",
+      "constraint_id": "arg0_present",
+      "description": "the call passes at least 1 positional argument(s)",
+      "voices_that_agree": [
+        "intent",
+        "defacto",
+        "runtime"
+      ],
+      "voices_that_disagree": [
+        "docs"
+      ],
+      "evidence_snippets": [
+        "consensus among intent/defacto/runtime; docstring silent"
+      ],
+      "severity": "info"
+    }
+  ]
+}

@@ -43,6 +43,7 @@ def aggregate_voice(
     accept_floor: float = 0.6,
     ambiguous_band: tuple[float, float] = (0.35, 0.65),
     max_supporting_examples: int = 3,
+    existential_floor: float = 0.05,
 ) -> VoiceSpec:
     """Aggregate one voice's spec from the weighted call sites.
 
@@ -97,7 +98,11 @@ def aggregate_voice(
             contradicting_sites=contradicting_examples,
         )
 
-        if ci_low >= accept_floor:
+        # Universal obligations need majority support; existential possibilities need
+        # only evidence significantly above zero (see ConstraintTemplate.mode).
+        floor = existential_floor if getattr(c, "mode", "universal") == "existential" \
+            else accept_floor
+        if ci_low >= floor:
             accepted.append(ev)
         elif ci_low <= ambiguous_band[1] and ci_high >= ambiguous_band[0] and ci_high < accept_floor:
             ambiguous.append(ev)

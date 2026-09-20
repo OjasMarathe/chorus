@@ -1,0 +1,1188 @@
+{
+  "re.match": [
+    {
+      "target": "re.match",
+      "constraint_id": "return_may_be_none",
+      "holds": true,
+      "method": "failing-input probe",
+      "evidence": "f('\\\\d+', 'abc') -> None"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(None, 'abc') -> TypeError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised ValueError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "re.match",
+      "constraint_id": "arg1_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 1 arg(s) -> TypeError"
+    }
+  ],
+  "re.search": [
+    {
+      "target": "re.search",
+      "constraint_id": "return_may_be_none",
+      "holds": true,
+      "method": "failing-input probe",
+      "evidence": "f('\\\\d+', 'abc') -> None"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(None, 'abc') -> TypeError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised ValueError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "re.search",
+      "constraint_id": "arg1_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 1 arg(s) -> TypeError"
+    }
+  ],
+  "re.fullmatch": [
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "return_may_be_none",
+      "holds": true,
+      "method": "failing-input probe",
+      "evidence": "f('\\\\d+', '12a') -> None"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(None, 'abc') -> TypeError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised ValueError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=Match"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "re.fullmatch",
+      "constraint_id": "arg1_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 1 arg(s) -> TypeError"
+    }
+  ],
+  "shutil.which": [
+    {
+      "target": "shutil.which",
+      "constraint_id": "return_may_be_none",
+      "holds": true,
+      "method": "failing-input probe",
+      "evidence": "f('definitely_not_a_binary_xyz',) -> None"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "(None,) -> TypeError"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised ValueError"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised KeyError"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised OSError"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised AttributeError"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised IndexError"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "shutil.which",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "inspect.getmodule": [
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "return_may_be_none",
+      "holds": true,
+      "method": "failing-input probe",
+      "evidence": "f(42,) -> None"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (1 inputs)",
+      "evidence": "() -> TypeError"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (1 inputs)",
+      "evidence": "none of 1 inputs raised ValueError"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (1 inputs)",
+      "evidence": "none of 1 inputs raised KeyError"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (1 inputs)",
+      "evidence": "none of 1 inputs raised OSError"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (1 inputs)",
+      "evidence": "none of 1 inputs raised AttributeError"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (1 inputs)",
+      "evidence": "none of 1 inputs raised IndexError"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=module"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "return_subscriptable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=module"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=module"
+    },
+    {
+      "target": "inspect.getmodule",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "json.loads": [
+    {
+      "target": "json.loads",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(123,) -> TypeError"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "may_raise_ValueError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "('{not json',) -> JSONDecodeError"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=dict"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=dict"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=dict"
+    },
+    {
+      "target": "json.loads",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "json.load": [
+    {
+      "target": "json.load",
+      "constraint_id": "*",
+      "holds": null,
+      "method": "skipped",
+      "evidence": "unsafe to probe: needs file object"
+    }
+  ],
+  "ast.literal_eval": [
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "may_raise_TypeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised TypeError"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "may_raise_ValueError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(\"open('x')\",) -> ValueError"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "ast.literal_eval",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "subprocess.check_output": [
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(None,) -> TypeError"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised ValueError"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "may_raise_OSError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "(['definitely_not_a_cmd_xyz'],) -> FileNotFoundError"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=bytes"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=bytes"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=bytes"
+    },
+    {
+      "target": "subprocess.check_output",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "struct.unpack": [
+    {
+      "target": "struct.unpack",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "('i', 'notbytes') -> TypeError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised ValueError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=tuple"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=tuple"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=tuple"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "struct.unpack",
+      "constraint_id": "arg1_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 1 arg(s) -> TypeError"
+    }
+  ],
+  "socket.gethostbyname": [
+    {
+      "target": "socket.gethostbyname",
+      "constraint_id": "*",
+      "holds": null,
+      "method": "skipped",
+      "evidence": "unsafe to probe: network access"
+    }
+  ],
+  "random.sample": [
+    {
+      "target": "random.sample",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "([1, 2], 'x') -> TypeError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "may_raise_ValueError",
+      "holds": true,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "([1, 2], 5) -> ValueError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised KeyError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised OSError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised AttributeError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (3 inputs)",
+      "evidence": "none of 3 inputs raised IndexError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "random.sample",
+      "constraint_id": "arg1_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 1 arg(s) -> TypeError"
+    }
+  ],
+  "itertools.groupby": [
+    {
+      "target": "itertools.groupby",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "itertools.groupby",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "itertools.groupby",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "itertools.groupby",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "itertools.groupby",
+      "constraint_id": "arg0_sorted_before_call",
+      "holds": true,
+      "method": "order-permutation differential",
+      "evidence": "f(sorted)\u2260f(permuted) on permutation 0"
+    }
+  ],
+  "bisect.bisect_left": [
+    {
+      "target": "bisect.bisect_left",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=int"
+    },
+    {
+      "target": "bisect.bisect_left",
+      "constraint_id": "return_subscriptable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=int"
+    },
+    {
+      "target": "bisect.bisect_left",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=int"
+    },
+    {
+      "target": "bisect.bisect_left",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    },
+    {
+      "target": "bisect.bisect_left",
+      "constraint_id": "arg1_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 1 arg(s) -> TypeError"
+    },
+    {
+      "target": "bisect.bisect_left",
+      "constraint_id": "arg0_sorted_before_call",
+      "holds": null,
+      "method": "order-permutation differential",
+      "evidence": "baseline call raised TypeError"
+    }
+  ],
+  "bisect.insort": [
+    {
+      "target": "bisect.insort",
+      "constraint_id": "*",
+      "holds": null,
+      "method": "skipped",
+      "evidence": "unsafe to probe: mutates argument in place"
+    }
+  ],
+  "heapq.heappush": [
+    {
+      "target": "heapq.heappush",
+      "constraint_id": "*",
+      "holds": null,
+      "method": "skipped",
+      "evidence": "unsafe to probe: mutates argument in place"
+    }
+  ],
+  "heapq.heappop": [
+    {
+      "target": "heapq.heappop",
+      "constraint_id": "*",
+      "holds": null,
+      "method": "skipped",
+      "evidence": "unsafe to probe: mutates argument in place"
+    }
+  ],
+  "tempfile.NamedTemporaryFile": [
+    {
+      "target": "tempfile.NamedTemporaryFile",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=_TemporaryFileWrapper"
+    },
+    {
+      "target": "tempfile.NamedTemporaryFile",
+      "constraint_id": "return_subscriptable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=_TemporaryFileWrapper"
+    },
+    {
+      "target": "tempfile.NamedTemporaryFile",
+      "constraint_id": "used_in_with_block",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=_TemporaryFileWrapper"
+    }
+  ],
+  "tempfile.mkdtemp": [
+    {
+      "target": "tempfile.mkdtemp",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "tempfile.mkdtemp",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "tempfile.mkdtemp",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    }
+  ],
+  "socket.socket": [
+    {
+      "target": "socket.socket",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=socket"
+    },
+    {
+      "target": "socket.socket",
+      "constraint_id": "return_subscriptable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=socket"
+    },
+    {
+      "target": "socket.socket",
+      "constraint_id": "used_in_with_block",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=socket"
+    }
+  ],
+  "os.makedirs": [
+    {
+      "target": "os.makedirs",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=NoneType"
+    },
+    {
+      "target": "os.makedirs",
+      "constraint_id": "return_subscriptable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=NoneType"
+    },
+    {
+      "target": "os.makedirs",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=NoneType"
+    },
+    {
+      "target": "os.makedirs",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "shutil.rmtree": [
+    {
+      "target": "shutil.rmtree",
+      "constraint_id": "*",
+      "holds": null,
+      "method": "skipped",
+      "evidence": "unsafe to probe: destructive"
+    }
+  ],
+  "subprocess.run": [
+    {
+      "target": "subprocess.run",
+      "constraint_id": "return_iterable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=CompletedProcess"
+    },
+    {
+      "target": "subprocess.run",
+      "constraint_id": "return_subscriptable",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=CompletedProcess"
+    },
+    {
+      "target": "subprocess.run",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=CompletedProcess"
+    },
+    {
+      "target": "subprocess.run",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "json.dumps": [
+    {
+      "target": "json.dumps",
+      "constraint_id": "may_raise_TypeError",
+      "holds": true,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "(<object object at 0x1033049d0>,) -> TypeError"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "may_raise_ValueError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised ValueError"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "may_raise_KeyError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised KeyError"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "may_raise_OSError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised OSError"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "may_raise_AttributeError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised AttributeError"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "may_raise_IndexError",
+      "holds": false,
+      "method": "malformed-input probe (2 inputs)",
+      "evidence": "none of 2 inputs raised IndexError"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=str"
+    },
+    {
+      "target": "json.dumps",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "copy.deepcopy": [
+    {
+      "target": "copy.deepcopy",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "copy.deepcopy",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "copy.deepcopy",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "copy.deepcopy",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ],
+  "copy.copy": [
+    {
+      "target": "copy.copy",
+      "constraint_id": "return_iterable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "copy.copy",
+      "constraint_id": "return_subscriptable",
+      "holds": true,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "copy.copy",
+      "constraint_id": "used_in_with_block",
+      "holds": false,
+      "method": "valid-call shape",
+      "evidence": "type=list"
+    },
+    {
+      "target": "copy.copy",
+      "constraint_id": "arg0_present",
+      "holds": true,
+      "method": "arity boundary probe",
+      "evidence": "call with 0 arg(s) -> TypeError"
+    }
+  ]
+}

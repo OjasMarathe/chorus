@@ -1,0 +1,70 @@
+% Chorus pipeline architecture — TikZ. Compile: tectonic architecture.tex
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{amsmath}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta, positioning, fit, backgrounds, calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\small,
+    layer/.style={
+        rectangle, rounded corners=3pt, draw=black!72, line width=0.7pt,
+        fill=black!4, minimum width=5.2cm, minimum height=1.15cm,
+        align=center, inner sep=5pt},
+    llm/.style={layer, fill=orange!12, draw=orange!75},
+    voice/.style={
+        rectangle, rounded corners=2pt, draw, line width=0.6pt,
+        minimum width=2.3cm, minimum height=0.6cm, align=center,
+        font=\footnotesize, inner sep=2pt},
+    flow/.style={-{Stealth[length=2.4mm]}, line width=0.9pt, black!68},
+    vflow/.style={-{Stealth[length=1.7mm]}, line width=0.5pt, black!45},
+    tag/.style={font=\scriptsize\itshape, black!55},
+]
+
+% ---- main vertical spine ----
+\node[layer] (l1) {\textbf{L1}\quad Call-site harvester\\[1pt]
+                   {\scriptsize import-aware AST $+$ variable-usage tracking}};
+\node[layer, below=0.8cm of l1] (l15) {\textbf{L1.5}\quad Trust scoring\\[1pt]
+                   {\scriptsize per-site $w_{\mathrm{intent}},\; w_{\mathrm{defacto}}$}};
+\node[layer, below=0.8cm of l15] (l2) {\textbf{L2}\quad Weighted-Wilson aggregator\\[1pt]
+                   {\scriptsize per-constraint support with 95\% CI}};
+\node[layer, below=2.0cm of l2] (l3) {\textbf{L3}\quad Drift detector\\[1pt]
+                   {\scriptsize five finding categories}};
+\node[llm, below=0.8cm of l3] (l4) {\textbf{L4}\quad LLM narrator\\[1pt]
+                   {\scriptsize NL summary $+$ draft Lean spec}};
+\node[below=0.75cm of l4, font=\itshape, black!72, align=center] (out)
+    {Chorus Report:\; constraints with CIs\; $\cdot$\; classified drift findings\; $\cdot$\; draft spec};
+
+\draw[flow] (l1)  -- (l15);
+\draw[flow] (l15) -- (l2);
+\draw[flow] (l2)  -- (l3);
+\draw[flow] (l3)  -- (l4);
+\draw[flow] (l4)  -- (out);
+
+% ---- four voices, to the right, feeding L3 ----
+\node[voice, draw=blue!70,        fill=blue!7,   right=3.4cm of l2, yshift=0.2cm] (vi) {intent};
+\node[voice, draw=red!72,         fill=red!7,    below=0.14cm of vi] (vd) {defacto};
+\node[voice, draw=green!55!black, fill=green!8,  below=0.14cm of vd] (vc) {docs};
+\node[voice, draw=violet!70,      fill=violet!8, below=0.14cm of vc] (vr) {runtime};
+\begin{scope}[on background layer]
+  \node[draw=black!35, dashed, rounded corners=3pt, inner sep=6pt,
+        fit=(vi)(vd)(vc)(vr)] (vbox) {};
+\end{scope}
+\node[tag, above=1pt of vbox] {four voices};
+
+% three clean arrows instead of six crossing curves
+\draw[vflow, line width=0.7pt] (l2.east) -- (vbox.west |- l2)
+      node[tag, midway, above] {intent, defacto};
+\node[tag, align=center, right=0.5cm of vbox] (ext) {docstring\\ $+$ runtime};
+\draw[vflow, line width=0.7pt] (ext.west) -- (ext.west -| vbox.east);
+\draw[flow] (vbox.south) |- (l3.east) node[tag, midway, above] {triangulate};
+
+% ---- left-side phase tags ----
+\node[tag, left=0.4cm of l1,  align=right, text width=2.4cm] {deterministic};
+\node[tag, left=0.4cm of l2,  align=right, text width=2.4cm] {probabilistic};
+\node[tag, left=0.4cm of l3,  align=right, text width=2.4cm] {deterministic};
+\node[font=\scriptsize\itshape, orange!78!black, left=0.4cm of l4, align=right, text width=2.4cm]
+    {LLM narrates only};
+
+\end{tikzpicture}
+\end{document}

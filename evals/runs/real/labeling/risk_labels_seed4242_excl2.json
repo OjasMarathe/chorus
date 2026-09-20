@@ -1,0 +1,251 @@
+{
+  "protocol": "As risk_labels.json, on a sample drawn with youtube-dl and yt-dlp EXCLUDED, to estimate the reachable rate outside the single framework idiom that dominates the pooled corpus.",
+  "labeler": "author",
+  "seed": 4242,
+  "excluded_repos": [
+    "ytdl-org/youtube-dl",
+    "yt-dlp/yt-dlp"
+  ],
+  "labels": {
+    "1": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "2": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "3": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "4": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "5": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "6": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "9": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "10": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "12": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "13": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "16": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "18": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "19": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "21": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "22": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "24": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "25": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "27": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "28": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "29": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "30": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "31": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "32": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "33": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "34": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "35": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "36": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "38": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "39": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "40": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "41": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "42": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "43": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "44": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "50": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "51": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "53": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "55": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "58": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "59": [
+      "reachable",
+      "a realistic input makes the pattern fail to match; the dereference then raises"
+    ],
+    "7": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "8": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "11": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "14": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "15": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "23": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "26": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "37": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "48": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "52": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "54": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "56": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "57": [
+      "safe",
+      "the pattern provably matches given the surrounding control flow or an always-matching pattern"
+    ],
+    "0": [
+      "guarded_alt",
+      "self.assertIsNotNone(m) guards the dereference (unittest assertion)"
+    ],
+    "17": [
+      "guarded_alt",
+      "bool(match) and int(match.group(1)) -- short-circuit guard via bool()"
+    ],
+    "20": [
+      "guarded_alt",
+      "the dereference sits inside an enclosing try block"
+    ],
+    "45": [
+      "guarded_alt",
+      "self.assertTrue(m, msg=...) guards the dereference (unittest assertion)"
+    ],
+    "46": [
+      "guarded_alt",
+      "the dereference sits inside try/except (KeyError, AttributeError)"
+    ],
+    "47": [
+      "guarded_alt",
+      "the .group(1) is inside an enclosing try block"
+    ],
+    "49": [
+      "guarded_alt",
+      "self.assertIsNotNone(match, ...) guards the dereference (unittest assertion)"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+%=======================================================================
+% Threats to Validity  (drop-in section for main.tex)
+%=======================================================================
+\section{Threats to Validity}
+\label{sec:threats}
+
+\subsection{Construct Validity}
+
+\textbf{Does the detector measure what we claim?} Our headline quantity depends on an
+AST analysis correctly deciding whether a caller guards a value. We did not assume this.
+We drew three random samples of flagged sites and inspected each one against its
+surrounding source (Section~\ref{sec:triage}). The first round found that
+\code{assert m} was not modelled; the third found three more idioms
+(\code{bool(m) and m.group()}, \code{unittest} assertions, and an enclosing
+\code{try}). Each was fixed, and the reported rate fell monotonically from
+28.7\% to 24.2\% as it was. On the final sample the detector missed no guard
+($60/60$). The measured rate is therefore bounded by detector completeness, and we
+report the progression rather than only the endpoint so that the bound is visible.
+
+\textbf{Is the ground truth actually ground truth?} We deliberately avoided hand-written
+specifications, which would encode our own beliefs about the contracts we then claim to
+recover. The oracle instead decides each constraint by executing the function
+(Section~\ref{sec:oracle}). One residual weakness is that a probe can only witness
+behaviour it triggers; an early version used a single malformed input and concluded that
+\code{json.loads} cannot raise \code{TypeError}, which is false. We now probe several
+inputs per target and take the union, and we mark seven constraints
+\emph{undetermined} where probing would require network access or destructive operations,
+rather than guessing them.
+
+\textbf{Asserts under optimisation.} Python removes \code{assert} statements under
+\code{-O}. We nonetheless count assert-guarded sites as guarded, which understates the
+crash rate in optimised deployments. This is deliberate: every ambiguous decision in this
+study is resolved against our own claim.
+
+\subsection{Internal Validity}
+
+\textbf{Author labelling.} The 180 triage labels were assigned by an author, who was not
+blind to the hypothesis. We mitigate this three ways: the classification rule was fixed
+before labelling; ties were resolved toward \emph{safe}, making the reachable rate a
+lower bound; and the sampling seeds, the sampled sites, the labels and the one-line
+reason recorded for each are all published, so any disagreement is checkable rather than
+a matter of trust. Two independently drawn samples gave statistically indistinguishable
+rates (Fisher's exact $p=0.43$).
+
+\textbf{A decision rule that inferred the contract from the bug.} Our aggregator
+originally accepted a constraint only on majority caller support. For an obligation that
+is right, but for a \emph{possibility} it is backwards: only about a third of callers
+check \code{re.match} for \code{None}, so a majority rule concludes the function never
+returns \code{None} --- deriving the contract from the very defect we set out to measure.
+We separate universal obligations from existential possibilities
+(Section~\ref{sec:aggregation}) and report the uniform-majority rule as an ablation so
+the choice is visible rather than tuned away.
+
+\subsection{External Validity}
+
+\textbf{Project-idiom concentration --- the dominant threat.} Two of the 160 projects
+contribute 68.2\% of all flagged sites, and those sites are overwhelmingly safe by
+construction: an extractor framework has already matched the pattern before
+\code{\_real\_extract} re-matches it. Pooling across the corpus without stratifying
+would have reported an ecosystem property that is really one project's architecture.
+We stratify, and we regard this as a finding rather than only a caveat
+(Section~\ref{sec:concentration}): API-misuse rates aggregated over multi-project corpora
+should be reported per project or per stratum, which prior misuse-mining work rarely does.
+
+\textbf{Standard-library targets.} Our targets are standard-library functions, chosen
+because they admit a stable, executable oracle. They are also exactly what a large
+language model has memorised, which inflates the LLM baseline relative to the internal,
+undocumented APIs where contract recovery is most needed. We test this directly rather
+than asserting it, with an arm that gives the model the same signature and docstring with
+only the API's identity removed (Section~\ref{sec:llmblind}).
+
+\textbf{One language.} All results are Python. The mechanism --- that callers encode
+obligations in guards, handlers and usage shape --- is not Python-specific, but the
+feature extractor is, and we make no claim about languages with different idioms for
+optionality.
+
+\subsection{Conclusion Validity}
+
+Every proportion is reported with a Wilson 95\% interval, which is appropriate for the
+small and highly skewed cells in the triage. Comparisons use Fisher's exact test rather
+than a $\chi^2$ approximation, and because we test many (target, constraint) pairs we
+control the false discovery rate across the whole family with the Benjamini--Hochberg
+procedure. Effect sizes are reported as risk differences and Cohen's $h$, since a
+difference of a few percentage points means something quite different near $0.5$ than
+near $0.95$. Our test implementation is validated against \code{scipy.stats} to
+$10^{-9}$.

@@ -1,0 +1,1 @@
+Do Type Annotations Change Behaviour, or Merely Reveal It? A Stratified Study of Contract-Respecting Code in Open-Source Python

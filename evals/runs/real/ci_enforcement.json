@@ -1,0 +1,58 @@
+{
+  "checker runs in CI": {
+    "or": 5.882646348665377,
+    "ci": [
+      2.7841797851368857,
+      12.42934391241717
+    ],
+    "p": 2.697494668024807e-07,
+    "input_n": 735,
+    "mh_n": 373,
+    "projects_with_sites": 64,
+    "n_strata": 18,
+    "annotated_rate": 0.9267822736030829,
+    "unannotated_rate": 0.7129629629629629
+  },
+  "no checker in CI": {
+    "or": 2.0877660951506614,
+    "ci": [
+      1.1462956722635083,
+      3.802480785305325
+    ],
+    "p": 0.01180077572763639,
+    "input_n": 1826,
+    "mh_n": 593,
+    "projects_with_sites": 51,
+    "n_strata": 14,
+    "annotated_rate": 0.9202127659574468,
+    "unannotated_rate": 0.6806896551724138
+  },
+  "strict mode configured": {
+    "or": 7.964630512252747,
+    "ci": [
+      3.7176819912744254,
+      17.063142933040847
+    ],
+    "p": 1.924557039544192e-10,
+    "input_n": 733,
+    "mh_n": 364,
+    "projects_with_sites": 60,
+    "n_strata": 13,
+    "annotated_rate": 0.9339622641509434,
+    "unannotated_rate": 0.6699507389162561
+  },
+  "no strict mode": {
+    "or": 1.5332022989933052,
+    "ci": [
+      0.8199248234971397,
+      2.866981486927206
+    ],
+    "p": 0.21218952105402517,
+    "input_n": 1828,
+    "mh_n": 602,
+    "projects_with_sites": 55,
+    "n_strata": 19,
+    "annotated_rate": 0.9095890410958904,
+    "unannotated_rate": 0.6869446343130554
+  }
+}

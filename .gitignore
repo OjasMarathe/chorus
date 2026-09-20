@@ -1,3 +1,4 @@
+# --- Python ---
 __pycache__/
 *.pyc
 *.pyo
@@ -6,20 +7,37 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
-.env
-.env.local
 .pytest_cache/
 .hypothesis/
 .mypy_cache/
 .ruff_cache/
 
-# Run artifacts
-evals/runs/
-reports/raw/
-*.log
-.llm_cache/
+# --- Secrets: never commit ---
+.env
+.env.local
+*.key
 
-# OS / editor
+# --- Large / regenerable ---
+# 160 shallow-cloned repositories (4.8 GB). Regenerate:
+#   python3 scripts/mine_github_corpus.py
+corpus/github_cache/
+# Cached LLM responses (regenerable; only used for the RQ4 baseline)
+.llm_cache/
+*.log
+
+# --- Paper build products ---
+# The .tex sources ARE tracked; only build output is ignored.
+reports/paper/*.pdf
+reports/paper/*.aux
+reports/paper/*.out
+reports/paper/*.bbl
+reports/paper/*.blg
+reports/paper/*.synctex.gz
+reports/paper/main_4page_backup.tex
+reports/figures/*.pdf
+reports/raw/
+
+# --- OS / editor ---
 .DS_Store
 .idea/
 .vscode/

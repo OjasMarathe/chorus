@@ -28,7 +28,8 @@ _DOC_PATTERNS: list[tuple[str, str, str]] = [
     ("may_raise_KeyError", r"raises?\s+KeyError|\bKeyError\b", "docstring lists KeyError"),
     ("may_raise_StopIteration", r"raises?\s+StopIteration|\bStopIteration\b", "docstring lists StopIteration"),
     ("arg1_callable", r"\bkey\s*(?:function|callable|arg(?:ument)?)\b", "docstring mentions key callable"),
-    ("return_may_be_none", r"\breturns?\s+None\b|\b(?:may|can)\s+return\s+None\b", "docstring says return may be None"),
+    ("return_may_be_none", r"\breturns?\s+None\b|\b(?:may|can)\s+return\s+None\b|\bor\s+None\b|\bNone\s+if\b", "docstring says return may be None"),
+    ("may_raise_OSError", r"raises?\s+(?:an?\s+)?OSError|\bOSError\b|\bFileExistsError\b", "docstring lists OSError/FileExistsError"),
     ("arg0_non_none", r"\b(?:must (?:not )?be|cannot be|may not be|non[\- ]?None)\b", "docstring asserts non-None"),
 ]
 

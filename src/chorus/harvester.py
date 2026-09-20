@@ -18,6 +18,7 @@ buffers the statements leading up to each call.
 from __future__ import annotations
 
 import ast
+from dataclasses import dataclass
 from pathlib import Path
 
 from .types import CallSiteFeatures
@@ -27,22 +28,76 @@ from .types import CallSiteFeatures
 _MUTATING_METHODS = {"append", "extend", "pop", "remove", "clear", "update", "sort", "reverse", "insert", "add", "discard"}
 
 
-def _is_target_call(node: ast.Call, target_name: str) -> bool:
-    """True iff this call node invokes the named function.
+@dataclass(frozen=True)
+class TargetSpec:
+    """A (possibly module-qualified) function to harvest call sites for.
 
-    Handles three forms:
-      - bare name: ``groupby(...)``
-      - attribute on a module: ``itertools.groupby(...)``
-      - attribute deeper: ``itertools.groupby.__wrapped__(...)`` (rare; skipped)
+    - ``TargetSpec("groupby", "itertools")`` → import-aware matching: only ``groupby(...)``
+      in files that ``from itertools import groupby`` (honoring ``as`` aliases), or
+      ``it.groupby(...)`` where ``import itertools as it``. This avoids false positives
+      like ``pandas`` ``df.groupby(...)``.
+    - ``TargetSpec("groupby", None)`` → name-only mode (legacy): bare ``groupby(...)`` plus
+      ANY attribute call ``x.groupby(...)``. Kept for backward compatibility and synthetic
+      corpora where imports are trivial.
     """
+    name: str
+    module: str | None = None
+
+    @classmethod
+    def parse(cls, spec: str | "TargetSpec") -> "TargetSpec":
+        if isinstance(spec, TargetSpec):
+            return spec
+        if "." in spec:
+            mod, _, nm = spec.rpartition(".")
+            return cls(name=nm, module=mod)
+        return cls(name=spec, module=None)
+
+    @property
+    def qualified(self) -> str:
+        return f"{self.module}.{self.name}" if self.module else self.name
+
+
+def _resolve_target_aliases(tree: ast.AST, target: TargetSpec) -> tuple[set[str], set[str] | None]:
+    """Resolve, for a single parsed file, how the target can be referred to.
+
+    Returns ``(bare_names, module_aliases)``:
+      - ``bare_names``: identifiers that, called as ``f(...)``, mean the target.
+      - ``module_aliases``: identifiers ``M`` such that ``M.name(...)`` means the target.
+        A value of ``None`` is the name-only sentinel: match ANY attribute whose final
+        component equals ``target.name`` (legacy behavior).
+    """
+    if target.module is None:
+        # Name-only mode: bare name + any attribute with this name.
+        return {target.name}, None
+
+    bare: set[str] = set()
+    module_aliases: set[str] = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.ImportFrom):
+            # from itertools import groupby [as gb]
+            if node.module == target.module:
+                for alias in node.names:
+                    if alias.name == target.name:
+                        bare.add(alias.asname or alias.name)
+        elif isinstance(node, ast.Import):
+            # import itertools [as it]
+            for alias in node.names:
+                if alias.name == target.module:
+                    module_aliases.add(alias.asname or alias.name)
+    return bare, module_aliases
+
+
+def _call_matches(node: ast.Call, bare_names: set[str], module_aliases: set[str] | None, target_name: str) -> bool:
+    """True iff this call node invokes the target, given resolved aliases for the file."""
     fn = node.func
     if isinstance(fn, ast.Name):
-        return fn.id == target_name
+        return fn.id in bare_names
     if isinstance(fn, ast.Attribute):
-        # We accept any attribute access whose final attr matches the target name.
-        # The caller may have done `from itertools import groupby` (handled by ast.Name above)
-        # OR `import itertools; itertools.groupby(...)` (handled here).
-        return fn.attr == target_name
+        if module_aliases is None:
+            # Name-only/legacy: any attribute whose final component matches.
+            return fn.attr == target_name
+        # Module-qualified: M.name(...) where M is a resolved module alias (single-level).
+        return fn.attr == target_name and isinstance(fn.value, ast.Name) and fn.value.id in module_aliases
     return False
 
 
@@ -54,6 +109,26 @@ def _stringify(node: ast.AST) -> str:
         return f"<{type(node).__name__}>"
 
 
+# Guard idioms expressed as calls rather than as syntactic tests. `bool(m)` appears in
+# short-circuits like `bool(m) and m.group(1)`; the unittest assertions appear in test
+# code, where they abort the test before the dereference is reached. Both were found by
+# manually triaging flagged sites -- see Section V-C.
+_TRUTHINESS_CALLS = {"bool"}
+_ASSERTION_METHODS = {"assertIsNotNone", "assertTrue", "assertIsNot", "assert_is_not_none"}
+
+
+def _is_truthiness_call(call: ast.Call, node: ast.AST) -> bool:
+    """True when `call` checks `node` for truthiness/non-None-ness."""
+    if node not in call.args:
+        return False
+    fn = call.func
+    if isinstance(fn, ast.Name) and fn.id in _TRUTHINESS_CALLS:
+        return True
+    if isinstance(fn, ast.Attribute) and fn.attr in _ASSERTION_METHODS:
+        return True
+    return False
+
+
 class _PerFunctionCollector(ast.NodeVisitor):
     """Walks one function body and collects calls to the target + their context.
 
@@ -63,11 +138,16 @@ class _PerFunctionCollector(ast.NodeVisitor):
       - a running list of *preceding* statements at each scope level (for guards)
     """
 
-    def __init__(self, target_name: str, file_path: str, enclosing_function: str | None):
+    def __init__(self, target_name: str, file_path: str, enclosing_function: str | None,
+                 bare_names: set[str], module_aliases: set[str] | None,
+                 scope_node: ast.AST | None = None):
         super().__init__()
         self.target_name = target_name
+        self.bare_names = bare_names
+        self.module_aliases = module_aliases
         self.file_path = file_path
         self.enclosing_function = enclosing_function
+        self.scope_node = scope_node  # enclosing FunctionDef/Module — for variable-usage scan
         self.sites: list[CallSiteFeatures] = []
 
         # Context stacks.
@@ -189,6 +269,75 @@ class _PerFunctionCollector(ast.NodeVisitor):
                 return True
         return False
 
+    @staticmethod
+    def _assigned_var_name(immediate_parent: ast.AST | None) -> str | None:
+        """If the call is the RHS of ``x = <call>`` (or ``x: T = <call>``), return ``x``."""
+        if isinstance(immediate_parent, ast.Assign):
+            if len(immediate_parent.targets) == 1 and isinstance(immediate_parent.targets[0], ast.Name):
+                return immediate_parent.targets[0].id
+        if isinstance(immediate_parent, ast.AnnAssign) and isinstance(immediate_parent.target, ast.Name):
+            return immediate_parent.target.id
+        return None
+
+    def _scan_variable_usage(self, var_name: str, after_lineno: int) -> dict:
+        """Bounded intra-scope analysis: how is ``var_name`` used after the call?
+
+        This is NOT full dataflow. We scan the enclosing scope for Load occurrences of the
+        exact name appearing on a later line, and classify the immediate parent. It captures
+        the overwhelmingly common pattern ``m = re.match(...); if m: ... m.group()`` that
+        direct-chain detection misses. We stop at a re-assignment of the same name (the
+        variable no longer refers to our call's result).
+        """
+        usage = {
+            "compared_to_none": False,
+            "attribute_accessed": [],
+            "subscripted": False,
+            "truthiness_checked": False,
+        }
+        if self.scope_node is None:
+            return usage
+
+        # Find the line of the first re-binding of var_name after the call (scope end otherwise).
+        rebind_line = float("inf")
+        for n in ast.walk(self.scope_node):
+            if isinstance(n, ast.Assign):
+                for t in n.targets:
+                    if isinstance(t, ast.Name) and t.id == var_name and getattr(n, "lineno", 0) > after_lineno:
+                        rebind_line = min(rebind_line, n.lineno)
+
+        def visit(node: ast.AST, parent: ast.AST | None) -> None:
+            if isinstance(node, ast.Name) and node.id == var_name and isinstance(node.ctx, ast.Load):
+                ln = getattr(node, "lineno", 0)
+                if after_lineno < ln < rebind_line:
+                    if isinstance(parent, ast.Attribute):
+                        usage["attribute_accessed"].append(f".{parent.attr}")
+                    elif isinstance(parent, ast.Subscript):
+                        usage["subscripted"] = True
+                    elif isinstance(parent, ast.Compare):
+                        for cmp in parent.comparators:
+                            if isinstance(cmp, ast.Constant) and cmp.value is None:
+                                usage["compared_to_none"] = True
+                    elif isinstance(parent, ast.Call) and _is_truthiness_call(parent, node):
+                        # Two guard idioms the triage in evals/runs/real/labeling/
+                        # surfaced, both of which were being scored as "unguarded":
+                        #   bool(m) and m.group(1)          -- short-circuit via bool()
+                        #   self.assertIsNotNone(m)         -- unittest assertion
+                        usage["truthiness_checked"] = True
+                    elif (isinstance(parent, (ast.If, ast.While, ast.IfExp, ast.Assert))
+                          and getattr(parent, "test", None) is node):
+                        # ast.Assert belongs here: `m = re.match(...); assert m; m.group()`
+                        # is a real None-guard, and omitting it made Chorus report guarded
+                        # sites as unguarded. Found by the manual triage in
+                        # evals/runs/real/labeling/ -- see Section V-C.
+                        usage["truthiness_checked"] = True
+                    elif isinstance(parent, ast.BoolOp) or isinstance(parent, ast.UnaryOp):
+                        usage["truthiness_checked"] = True
+            for child in ast.iter_child_nodes(node):
+                visit(child, node)
+
+        visit(self.scope_node, None)
+        return usage
+
     # --- main visitor ---------------------------------------------------
 
     def _walk_block(self, stmts: list[ast.stmt]) -> None:
@@ -260,16 +409,32 @@ class _PerFunctionCollector(ast.NodeVisitor):
         statement type appears in the parent chain for return-usage classification.
         """
         def walk(node: ast.AST, parents: list[ast.AST]) -> None:
-            if isinstance(node, ast.Call) and _is_target_call(node, self.target_name):
+            if isinstance(node, ast.Call) and _call_matches(node, self.bare_names, self.module_aliases, self.target_name):
                 self._record(node, parents)
             for child in ast.iter_child_nodes(node):
                 walk(child, parents + [node])
         walk(root, list(initial_parents) if initial_parents else [])
 
     def _record(self, call: ast.Call, parents: list[ast.AST]) -> None:
-        # Return-usage classification uses the immediate parent.
+        # Return-usage classification uses the immediate parent (direct-chain usage).
         immediate_parent = parents[-1] if parents else None
         usage = self._classify_return_usage(immediate_parent)
+
+        # If the result is assigned to a variable, scan how that variable is used later in
+        # the enclosing scope (the common `m = re.match(...); if m: m.group()` pattern that
+        # direct-chain detection misses). Merge those flags in.
+        var_name = self._assigned_var_name(immediate_parent)
+        if var_name is not None:
+            vu = self._scan_variable_usage(var_name, getattr(call, "lineno", 0))
+            if vu["compared_to_none"] or vu["truthiness_checked"]:
+                usage["compared_to_none"] = True
+            if vu["attribute_accessed"]:
+                usage["attribute_accessed"] = list(usage["attribute_accessed"]) + vu["attribute_accessed"]
+            if vu["subscripted"]:
+                usage["subscripted"] = True
+            # An assigned result that is later used is not "unused".
+            if vu["attribute_accessed"] or vu["subscripted"] or vu["compared_to_none"] or vu["truthiness_checked"]:
+                usage["unused"] = False
 
         types, is_literal = self._arg_features(call.args)
 
@@ -321,42 +486,64 @@ class _PerFunctionCollector(ast.NodeVisitor):
                 self._walk_block(node.body)
 
 
-def harvest_file(file_path: Path, target_name: str) -> list[CallSiteFeatures]:
-    """Parse one file and return all call sites of ``target_name`` within it.
+def harvest_file(file_path: Path, target: str | TargetSpec) -> list[CallSiteFeatures]:
+    """Parse one file and return all call sites of ``target`` within it.
+
+    ``target`` may be a plain name (legacy name-only matching) or a ``TargetSpec`` /
+    dotted string like ``"itertools.groupby"`` (import-aware matching).
 
     Strategy: walk the module body at module scope (skipping nested defs); separately
     walk each function/method/class definition with its own visitor. This guarantees
     every call is recorded exactly once with the correct enclosing_function.
     """
+    import warnings
+
+    spec = TargetSpec.parse(target)
     try:
         source = file_path.read_text(encoding="utf-8", errors="replace")
-        tree = ast.parse(source)
+        with warnings.catch_warnings():
+            # Real-world source often contains invalid escape sequences etc. that make
+            # ast.parse emit SyntaxWarning. We're only reading structure, so silence it.
+            warnings.simplefilter("ignore")
+            tree = ast.parse(source)
     except (SyntaxError, ValueError):
+        return []
+
+    bare_names, module_aliases = _resolve_target_aliases(tree, spec)
+    # Import-aware short-circuit: if the file never imports the target, there is nothing
+    # to match (in module-qualified mode). This is both a correctness guard and a speedup.
+    if spec.module is not None and not bare_names and not module_aliases:
         return []
 
     out: list[CallSiteFeatures] = []
 
     # Module-scope walk (skips nested defs via _visit_stmt's first branch).
-    module_visitor = _PerFunctionCollector(target_name, str(file_path), enclosing_function=None)
+    module_visitor = _PerFunctionCollector(
+        spec.name, str(file_path), enclosing_function=None,
+        bare_names=bare_names, module_aliases=module_aliases, scope_node=tree,
+    )
     module_visitor.visit(tree)
     out.extend(module_visitor.sites)
 
     # Walk every function/method definition separately.
     for node in ast.walk(tree):
         if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
-            fn_visitor = _PerFunctionCollector(target_name, str(file_path), enclosing_function=node.name)
+            fn_visitor = _PerFunctionCollector(
+                spec.name, str(file_path), enclosing_function=node.name,
+                bare_names=bare_names, module_aliases=module_aliases, scope_node=node,
+            )
             fn_visitor.visit(node)
             out.extend(fn_visitor.sites)
 
     return out
 
 
-def harvest_corpus(corpus_root: Path, target_name: str) -> list[CallSiteFeatures]:
+def harvest_corpus(corpus_root: Path, target: str | TargetSpec) -> list[CallSiteFeatures]:
     """Walk every .py file under ``corpus_root`` and collect call sites of the target."""
     sites: list[CallSiteFeatures] = []
     for path in corpus_root.rglob("*.py"):
         # Skip cache and venv directories.
-        if any(p in path.parts for p in ("__pycache__", ".venv", "venv", ".git")):
+        if any(p in path.parts for p in ("__pycache__", ".venv", "venv", ".git", "site-packages", "node_modules")):
             continue
-        sites.extend(harvest_file(path, target_name))
+        sites.extend(harvest_file(path, target))
     return sites

@@ -1,0 +1,30 @@
+{
+  "n": 56,
+  "p_o": 1.0,
+  "p_e": 0.6434948979591837,
+  "kappa": 1.0,
+  "interpretation": "almost perfect",
+  "binary": {
+    "agreement": 1.0,
+    "kappa": 1.0
+  },
+  "rater2_model": "groq:openai/gpt-oss-120b",
+  "sample": "risk_sample_seed7717.jsonl",
+  "confusion": {
+    "reachable": {
+      "reachable": 13,
+      "safe": 0,
+      "guarded": 0
+    },
+    "safe": {
+      "reachable": 0,
+      "safe": 43,
+      "guarded": 0
+    },
+    "guarded": {
+      "reachable": 0,
+      "safe": 0,
+      "guarded": 0
+    }
+  }
+}

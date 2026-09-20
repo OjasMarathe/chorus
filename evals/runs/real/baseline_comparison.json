@@ -1,0 +1,1200 @@
+{
+  "n_judgements": 132,
+  "scores": {
+    "DOCSTRING": {
+      "precision": 0.875,
+      "recall": 0.14583333333333334,
+      "f1": 0.25000000000000006,
+      "accuracy": 0.6818181818181818,
+      "tp": 7,
+      "fp": 1,
+      "fn": 41,
+      "tn": 83
+    },
+    "LLM_DIRECT": {
+      "precision": 0.8947368421052632,
+      "recall": 0.7083333333333334,
+      "f1": 0.7906976744186046,
+      "accuracy": 0.8636363636363636,
+      "tp": 34,
+      "fp": 4,
+      "fn": 14,
+      "tn": 80
+    },
+    "LLM_BLIND": {
+      "precision": 0.7727272727272727,
+      "recall": 0.7083333333333334,
+      "f1": 0.7391304347826088,
+      "accuracy": 0.8181818181818182,
+      "tp": 34,
+      "fp": 10,
+      "fn": 14,
+      "tn": 74
+    },
+    "CONSENSUS_U": {
+      "precision": 0.6875,
+      "recall": 0.22916666666666666,
+      "f1": 0.34375,
+      "accuracy": 0.6818181818181818,
+      "tp": 11,
+      "fp": 5,
+      "fn": 37,
+      "tn": 79
+    },
+    "CHORUS": {
+      "precision": 0.6470588235294118,
+      "recall": 0.22916666666666666,
+      "f1": 0.3384615384615385,
+      "accuracy": 0.6742424242424242,
+      "tp": 11,
+      "fp": 6,
+      "fn": 37,
+      "tn": 78
+    }
+  },
+  "significance": {
+    "CHORUS vs LLM_DIRECT": {
+      "p": 0.0004016534509411523,
+      "q": 0.0016066138037646091,
+      "significant": true,
+      "delta_accuracy": -0.18939393939393945,
+      "cohens_h": 0.45838580683768826
+    },
+    "CHORUS vs LLM_BLIND": {
+      "p": 0.01059013837518554,
+      "q": 0.02118027675037108,
+      "significant": true,
+      "delta_accuracy": -0.14393939393939403,
+      "cohens_h": 0.33382086549666234
+    },
+    "CHORUS vs DOCSTRING": {
+      "p": 1.0,
+      "q": 1.0,
+      "significant": false,
+      "delta_accuracy": -0.007575757575757569,
+      "cohens_h": 0.01621439867148866
+    },
+    "CHORUS vs CONSENSUS_U": {
+      "p": 1.0,
+      "q": 1.0,
+      "significant": false,
+      "delta_accuracy": -0.007575757575757569,
+      "cohens_h": 0.01621439867148866
+    }
+  },
+  "abstained_targets": [],
+  "per_target": {
+    "re.match": {
+      "universe": {
+        "return_may_be_none": true,
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": false,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "re.search": {
+      "universe": {
+        "return_may_be_none": true,
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": false,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "re.fullmatch": {
+      "universe": {
+        "return_may_be_none": true,
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": false,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "shutil.which": {
+      "universe": {
+        "return_may_be_none": true,
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": true,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": true,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "inspect.getmodule": {
+      "universe": {
+        "return_may_be_none": true,
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": false,
+        "return_subscriptable": false,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": true,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": true,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": true,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_may_be_none": true,
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": true,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": true,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "json.loads": {
+      "universe": {
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": true,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "ast.literal_eval": {
+      "universe": {
+        "may_raise_TypeError": false,
+        "may_raise_ValueError": true,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "subprocess.check_output": {
+      "universe": {
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": true,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": true,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": true,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "struct.unpack": {
+      "universe": {
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "random.sample": {
+      "universe": {
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": true,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "may_raise_TypeError": false,
+          "may_raise_ValueError": false,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "itertools.groupby": {
+      "universe": {
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false,
+        "arg0_sorted_before_call": true
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false,
+          "arg0_sorted_before_call": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": true,
+          "return_subscriptable": false,
+          "used_in_with_block": false,
+          "arg0_sorted_before_call": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": true,
+          "return_subscriptable": false,
+          "used_in_with_block": false,
+          "arg0_sorted_before_call": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false,
+          "arg0_sorted_before_call": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false,
+          "arg0_sorted_before_call": false
+        }
+      }
+    },
+    "bisect.bisect_left": {
+      "universe": {
+        "return_iterable": false,
+        "return_subscriptable": false,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "tempfile.NamedTemporaryFile": {
+      "universe": {
+        "return_iterable": true,
+        "return_subscriptable": false,
+        "used_in_with_block": true
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": true,
+          "return_subscriptable": false,
+          "used_in_with_block": true
+        },
+        "LLM_BLIND": {
+          "return_iterable": true,
+          "return_subscriptable": false,
+          "used_in_with_block": true
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "tempfile.mkdtemp": {
+      "universe": {
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "socket.socket": {
+      "universe": {
+        "return_iterable": false,
+        "return_subscriptable": false,
+        "used_in_with_block": true
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": true
+        },
+        "LLM_BLIND": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": true
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "os.makedirs": {
+      "universe": {
+        "return_iterable": false,
+        "return_subscriptable": false,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "subprocess.run": {
+      "universe": {
+        "return_iterable": false,
+        "return_subscriptable": false,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "json.dumps": {
+      "universe": {
+        "may_raise_TypeError": true,
+        "may_raise_ValueError": false,
+        "may_raise_KeyError": false,
+        "may_raise_OSError": false,
+        "may_raise_AttributeError": false,
+        "may_raise_IndexError": false,
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": true,
+          "return_subscriptable": true,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "may_raise_TypeError": true,
+          "may_raise_ValueError": true,
+          "may_raise_KeyError": false,
+          "may_raise_OSError": false,
+          "may_raise_AttributeError": false,
+          "may_raise_IndexError": false,
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "copy.deepcopy": {
+      "universe": {
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    },
+    "copy.copy": {
+      "universe": {
+        "return_iterable": true,
+        "return_subscriptable": true,
+        "used_in_with_block": false
+      },
+      "predictions": {
+        "DOCSTRING": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_DIRECT": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "LLM_BLIND": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CONSENSUS_U": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        },
+        "CHORUS": {
+          "return_iterable": false,
+          "return_subscriptable": false,
+          "used_in_with_block": false
+        }
+      }
+    }
+  }
+}

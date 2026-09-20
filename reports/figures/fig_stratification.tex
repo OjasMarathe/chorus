@@ -1,0 +1,44 @@
+% Project-idiom concentration: a pooled misuse rate can be an artifact of one project.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{pgfplots}
+\usepackage{amsmath}
+\pgfplotsset{compat=1.18}
+\definecolor{ytcol}{HTML}{C0504D}
+\definecolor{othcol}{HTML}{4472A8}
+\definecolor{gridgrey}{HTML}{DCE0E6}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily]
+\begin{axis}[
+  width=6.2cm, height=4.0cm,
+  xbar,
+  bar width=20pt,
+  xmin=0, xmax=0.86,
+  xtick={0,0.2,0.4,0.6,0.8},
+  xticklabels={0\%,20\%,40\%,60\%,80\%},
+  ytick={1,2},
+  yticklabels={{46 other projects\\\scriptsize 186 flagged sites},
+               {youtube-dl + yt-dlp\\\scriptsize 399 flagged sites}},
+  yticklabel style={align=right, font=\footnotesize},
+  ymin=0.4, ymax=2.6,
+  xlabel={flagged sites that are genuine, reachable crashes},
+  xlabel style={font=\footnotesize, yshift=2pt},
+  tick label style={font=\footnotesize},
+  xmajorgrids, grid style={gridgrey, very thin},
+  axis x line*=bottom, axis y line*=left,
+  y axis line style={draw=none},
+  ytick style={draw=none},
+  clip=false,
+  error bars/x dir=both, error bars/x explicit,
+]
+\addplot[fill=othcol, draw=othcol!55!black] coordinates {(0.667,1) +- (0.106,0)};
+\addplot[fill=ytcol,  draw=ytcol!55!black]  coordinates {(0.125,2) +- (0.093,0)};
+
+\node[anchor=west, font=\footnotesize\bfseries, text=othcol!72!black]
+  at (axis cs:0.79,1) {66.7\%};
+\node[anchor=west, font=\footnotesize\bfseries, text=ytcol!72!black]
+  at (axis cs:0.23,2) {12.5\%};
+\end{axis}
+
+\end{tikzpicture}
+\end{document}

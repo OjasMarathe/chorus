@@ -1,0 +1,21 @@
+{
+  "n": 60,
+  "counts": {
+    "reachable": 16,
+    "safe": 44
+  },
+  "detector_accuracy": 1.0,
+  "unguarded_rate": 0.2599571734475375,
+  "reachable_fraction": 0.26666666666666666,
+  "reachable_ci": [
+    0.17132640003280553,
+    0.39008713096683645
+  ],
+  "latent_crash_rate": 0.06932191291934334,
+  "consistency_p_vs_prefix": 0.429359030772235,
+  "excl_ytdl": {
+    "n": 16,
+    "reachable": 14,
+    "rate": 0.875
+  }
+}

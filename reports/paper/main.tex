@@ -1,0 +1,1025 @@
+%=======================================================================
+% Do Type Annotations Make Callers More Careful?
+% SANER 2027 Research Track. IEEEtran, 10pt, DOUBLE-ANONYMOUS.
+%=======================================================================
+\documentclass[10pt,conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+\definecolor{codebg}{HTML}{F5F6F8}
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  backgroundcolor=\color{codebg},
+  breaklines=true, frame=none, columns=fullflexible,
+  xleftmargin=4pt, aboveskip=4pt, belowskip=4pt,
+}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\OR}{\textit{OR}}
+
+\begin{document}
+
+\title{Do Type Annotations Change Behaviour,\\ or Merely Reveal It?\\[2pt]
+\large A Stratified Study of Contract-Respecting Code in Open-Source Python}
+
+% DOUBLE-ANONYMOUS: SANER reviews blind. No name, e-mail, affiliation or
+% identifying repository URL may appear anywhere in this PDF. Restore the real
+% author block only in the camera-ready.
+\author{\IEEEauthorblockN{}\IEEEauthorblockA{}}
+
+\maketitle
+
+\begin{abstract}
+Type annotations are usually justified by what a checker can prove. We ask a different,
+directly empirical question: do annotated callers \emph{behave} differently? Python's
+annotations are unenforced at runtime, so any behavioural difference is a property of the
+developers who write them, and is measurable in code that already exists.
+
+We mine 31,719 call sites of 26 standard-library functions from 160 popular Python
+projects and record, for each site, whether the caller discharges the obligation its
+callee actually imposes, established not by hand-labelling but by probing the real
+function with differential, boundary and malformed-input tests.
+
+Annotated call sites guard a nullable result far more often. The association survives
+stratification by project (Mantel--Haenszel $\OR=3.17$, 95\% CI $[1.99, 5.02]$), by
+project \emph{and} callee, and removal of the two projects that dominate the corpus; it is
+monotone in annotation density and appears in a second contract facet. Our central finding,
+however, is that annotation is best read not as a cause but as one observable marker of a
+broader diligence: it survives holding docstring coverage fixed, yet documentation carries
+independent and sometimes stronger signal of its own, and neither is reducible to the
+other. Enforcement tells a mixed story: the effect persists where no checker runs in CI
+($\OR=2.09$), but is not demonstrable among projects without strict-mode configuration
+($\OR=1.53$, $[0.82, 2.87]$). Combining guard rates with a hand triage of 180 flagged
+sites, whose labels we were unable to validate with an independent rater, unannotated
+callers carry roughly $3.8\times$ the latent-crash density.
+
+We also show why such rates must be stratified: two of the 160 projects (one a fork of the
+other, a lineage that shallow cloning hides) contribute 68\% of all flagged sites, and
+test-code membership \emph{reverses sign} between the pooled and within-project analyses.
+Our claims concern return-value and exception contracts; two of six candidate facets
+yielded degenerate observables and are excluded.
+\end{abstract}
+
+\begin{IEEEkeywords}
+type annotations, API misuse, empirical software engineering, mining software
+repositories, software maintenance, defensive programming
+\end{IEEEkeywords}
+
+%=======================================================================
+\section{Introduction}
+%=======================================================================
+
+Gradual type annotations have been adopted widely in Python since PEP~484, and the case
+for them is normally made in terms of static guarantees: a checker catches a class of
+errors before the program runs. That argument is about tools. It says nothing about
+whether the \emph{people} who annotate their code also write it differently.
+
+The distinction matters because Python's annotations are not enforced at runtime: an
+annotated function and an unannotated one behave identically when executed. If annotated
+code nevertheless contains measurably fewer latent defects, that cannot be attributed to
+the runtime semantics of annotations. And unlike a controlled experiment on student
+programmers, it can be measured at scale in code professional developers have already
+shipped.
+
+We study one narrow, crisply observable behaviour: whether a caller discharges an
+obligation that its callee imposes. Python's \code{re.match} returns \code{None} when the
+pattern does not match, so a caller that dereferences the result without checking will
+raise \code{AttributeError} on some input. Whether a given call site performs that check
+is a syntactic fact, recoverable by static analysis, and it is a direct proxy for
+defensive care at the point where a contract is actually consumed.
+
+The obvious way to study this (compute the guard rate for annotated and unannotated
+callers across a large corpus and compare) is, as we show, wrong. Two of our 160 projects
+contribute 68\% of all unguarded sites, and both are unannotated and, because of an
+architectural idiom, almost never actually at risk. A pooled comparison then reports an
+association that exists between projects and is inflated relative to the association
+inside any of them. We stratify throughout, and report the gap between the pooled and
+stratified estimates as a result in its own right.
+
+\medskip\noindent\textbf{Contributions.}
+\begin{itemize}
+  \item An empirical study of contract-respecting behaviour at 31,719 call sites in 160
+        projects, with ground truth established \emph{mechanically} by probing the callee
+        rather than by hand-labelling (Section~\ref{sec:oracle}).
+  \item Evidence that annotation is associated with defensive behaviour at the call site
+     (robust to stratification by project and callee, monotone in annotation
+    density, present in a second facet, and surviving controls for checker
+    enforcement and documentation), and is best read as one marker of a broader
+    diligence rather than as a cause (Sections~\ref{sec:rq1} and~\ref{sec:ci}).
+  \item A quantified consequence: unannotated callers carry $3.8\times$ the latent-crash
+        density (Section~\ref{sec:rq2}).
+  \item A methodological result for repository mining: pooled API-misuse rates can be
+        dominated by one project's idiom, and one of our signals reverses sign under
+        stratification: a Simpson's paradox in real software data
+        (Section~\ref{sec:rq3}). The two dominant projects are related by \emph{ancestry}
+    rather than coincidence, and shallow cloning (standard practice for corpora at
+    this scale) removes the history that would have revealed it, so corpus
+    independence cannot be assumed from a project list alone.
+  \item A replication package containing the corpus manifest with commit SHAs, the
+        probing oracle, and all 180 triaged sites with their labels and the reason
+        recorded for each.
+\end{itemize}
+
+%=======================================================================
+\section{A Motivating Example}
+\label{sec:motivating}
+%=======================================================================
+
+Consider three call sites from a single project in our corpus, a media-extraction tool.
+All three call \code{re.match} or \code{re.search} and immediately dereference the result
+without checking it for \code{None}. Syntactically they are near-identical, and any
+intra-procedural analyser flags all three.
+
+\begin{lstlisting}[language=Python]
+# (a) extractor/box.py:33   SAFE
+def _real_extract(self, url):
+    name, fid = re.match(self._VALID_URL,
+                         url).groups()
+
+# (b) extractor/safari.py:142   REACHABLE
+mobj = re.match(self._VALID_URL, urlh.geturl())
+reference_id = mobj.group('reference_id')
+
+# (c) utils.py:6016   REACHABLE
+def decode_packed_codes(code):
+    mobj = re.search(PACKED_CODES_RE, code)
+    code, base, n, syms = mobj.groups()
+\end{lstlisting}
+
+Site~(a) cannot fail: the framework dispatches to an extractor only after
+\code{suitable(url)} has matched that extractor's \code{\_VALID\_URL} against that exact
+URL. The invariant lives in another class, in another file, established by a calling
+convention: nothing local to the call site records it. Site~(b) looks identical but
+re-matches against \code{urlh.geturl()}, the URL \emph{after} redirection, which the
+dispatch invariant does not cover. Site~(c) is a public utility applied to arbitrary page
+content, with no invariant behind it at all.
+
+Two observations shape the rest of this paper. A flagged site is not a defect: whether
+these calls can fail depends on context far outside the enclosing function, so a raw flag
+rate measures the analyser's reach rather than the project's risk. And this one project
+contributes 399 of the 585 flagged sites in our corpus, almost all of the safe kind, so
+any statistic pooled without regard to project would report its architecture as though it
+were a property of Python.
+
+%=======================================================================
+\section{Background and Related Work}
+%=======================================================================
+
+\subsection{Specification mining and API misuse}
+Daikon~\cite{daikon} infers likely invariants from execution traces, and a long line of
+work mines API usage patterns from code to detect misuse: MAPO~\cite{mapo} clusters usage
+sequences, GrouMiner~\cite{grouminer} mines graph-based patterns, and later systems refine
+the pattern language and the ranking of deviations. Amann et al.~\cite{mubench}
+benchmarked such detectors and found precision to be the dominant practical problem. Our
+work differs in aim: we do not propose a detector, we use a deliberately simple and
+auditable one as an \emph{instrument} to measure a developer-behaviour hypothesis. The
+methodological finding in Section~\ref{sec:rq3} nevertheless bears directly on this
+literature, since misuse rates aggregated over multi-project corpora are common in it and
+stratification is not.
+
+\subsection{Empirical studies of type systems}
+Controlled experiments on static typing report mixed effects on development
+time and defect rates~\cite{hanenberg,stuchlik}, typically with student participants and
+small tasks. Repository studies of gradual typing in Python and JavaScript examine
+adoption dynamics and the defects a checker would have caught~\cite{gao,khan}. Our
+question is complementary and, to our knowledge, not previously asked at this scale: not
+what a checker \emph{would} catch, but whether annotated code already behaves more
+defensively at points the checker does not reach. Python's \code{Optional} is instructive
+here: a checker can flag an unguarded \code{Optional} dereference only when the callee is
+itself annotated, which for much of the standard library and for untyped dependencies it
+is not.
+
+
+\subsection{Why the standard library}
+Our targets are standard-library functions: a deliberate trade. It buys an executable,
+uncontroversial ground truth, since we can probe \code{re.match} and observe that it
+returns \code{None} without appeal to anyone's judgement. It costs external validity in
+one direction that we test rather than assume (Section~\ref{sec:negative}): a language
+model has seen these functions many times, flattering baselines that rely on prior API
+knowledge. It does \emph{not} bias the RQ1 comparison, which is between two groups of
+callers of the \emph{same} function.
+
+\subsection{Null-safety and defensive programming}
+Languages that encode optionality in the type system (Kotlin's nullable types, Swift's
+optionals, Rust's \code{Option}) make the obligation we measure unrepresentable rather
+than merely undocumented, and studies of migrations to them report reductions in
+null-dereference defects. Python occupies an intermediate position that makes it a useful
+natural experiment: \code{Optional} exists and is widely written, but is unenforced at
+runtime and, critically, is absent from much of the standard library and from untyped
+dependencies. A checker therefore cannot discharge the obligation at most of the call
+sites we study, which is precisely why a behavioural difference at those sites is
+informative about the developers rather than about the tooling.
+
+\subsection{Confounding in repository mining}
+Simpson's paradox has been noted in software-engineering data before, and its treatment is
+standard in epidemiology, where the Mantel--Haenszel estimator~\cite{mh} was developed
+precisely to pool within-stratum associations. Its use is not yet routine in mining
+studies. We adopt it here and show, in our own data, an association that reverses
+direction when the stratum is respected.
+
+%=======================================================================
+\section{Study Design}
+%=======================================================================
+
+\subsection{Research questions}
+\begin{itemize}
+  \item[\textbf{RQ1}] Do type-annotated callers discharge callee obligations more often
+        than unannotated callers, within the same project and the same callee?
+  \item[\textbf{RQ2}] Does any such difference translate into a difference in genuine,
+        reachable defects?
+  \item[\textbf{RQ3}] How much of an ecosystem-level misuse rate is attributable to
+        individual projects rather than to the ecosystem?
+\end{itemize}
+
+\subsection{Corpus}
+We selected 160 Python repositories by popularity and activity, spanning web frameworks,
+scientific computing, developer tooling, cloud infrastructure, parsers and CLIs. Criteria
+were fixed \emph{before} any result was computed and are in the replication package: the
+project must be actively maintained, use the standard library heavily, and not be a
+tutorial repository (whose code is written to be read, not run) or exceed 200\,MB.
+Repositories were shallow-cloned at a pinned commit; the manifest records every SHA. The
+corpus holds 56,572 Python files.
+
+We study 26 target functions grouped into six \emph{contract facets} (nullable return,
+exception on bad input, ordering precondition, resource lifecycle, flag semantics and
+aliasing), so that conclusions are about contracts rather than about one function. Across
+all targets we harvest 31,719 call sites.
+
+Two facets did not survive contact with the data, and we state the cost here rather than
+in a footnote because it is large. Our proxy for \emph{flag semantics} fires for no site,
+because the analyser records positional arity but not keyword names; our proxy for
+\emph{aliasing} fires for essentially every site. Together they account for 16,630 sites,
+52\% of the corpus. These are defects in our instrument, not findings about the ecosystem,
+and are excluded from every analysis that follows; \emph{resource lifecycle} survives but
+is reported descriptively only. The stratified claims therefore rest on nullable return
+and exception handling, covering 13,543 sites.
+
+\begin{table}[!tb]
+\centering
+\caption{The six contract facets, the obligation each places on a caller, and the mined
+call sites. Two facets yielded degenerate observables and are excluded from the analysis
+(Section~\ref{sec:rq1}).}
+\label{tab:corpus}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Facet & Caller obligation & Targ. & Sites \\
+\midrule
+nullable return       & check result before use  & 5 & 4,766 \\
+raises on bad input   & handle the exception     & 7 & 8,777 \\
+ordering precondition & sort the sequence first  & 5 & 291 \\
+resource lifecycle    & scope with \code{with}   & 3 & 1,255 \\
+flag semantics$^{\dagger}$ & pass the keyword    & 4 & 14,346 \\
+aliasing$^{\dagger}$  & copy before mutating     & 2 & 2,284 \\
+\midrule
+\multicolumn{2}{@{}l}{total} & 26 & 31,719 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\footnotesize $^{\dagger}$ excluded: our observable proxy is degenerate, not null.
+\end{table}
+
+\subsection{Call-site features}
+A purely syntactic analyser records, per call site: the guards that precede it, whether it
+is inside \code{try} or \code{with}, how the return value is consumed (attribute access,
+subscript, iteration, comparison against \code{None}, unused), argument shape, and the
+enclosing function. Matching is import-aware (\code{TargetSpec(name, module)} prevents
+\code{pandas}'s \code{groupby} from being counted as \code{itertools.groupby}) and a
+bounded intra-procedural scan resolves the common
+\code{m = re.match(...); if m: m.group()} shape that direct-chain detection misses,
+stopping at any rebinding of the name.
+
+The analyser's completeness is itself a threat, so we measured it rather than assumed it;
+Section~\ref{sec:triage} reports the four guard idioms manual triage found missing and
+the effect of fixing each.
+
+\subsection{The measurement instrument}
+\label{sec:instrument}
+The analysis is staged so each stage can be validated independently
+(Figure~\ref{fig:arch}): syntactic call-site features, then per-caller properties
+(annotation, documentation, test membership, checker enforcement), then aggregation with
+weighted Wilson intervals, then comparison against the contract the oracle establishes.
+
+Two design choices matter for what follows. No language model participates in producing
+any number we report: every constraint and classification is computed by deterministic
+analysis or by executing the callee; the model appears only as a baseline to be measured
+against (Section~\ref{sec:negative}). And the analyser is deliberately intra-procedural: a
+more ambitious analysis would resolve some framework invariants of
+Section~\ref{sec:motivating} but be far harder to audit, and auditing it is exactly what
+Section~\ref{sec:triage} does. We prefer an instrument whose failure modes we can
+enumerate.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_pipeline.pdf}
+\caption{The measurement pipeline. The two sides are deliberately independent: what a
+caller does is read from its source, while what its callee requires is established by
+executing the callee. Nothing on the right is derived from the callers being measured, so
+neither side can contaminate the other.}
+\label{fig:arch}
+\end{figure}
+
+The implementation is 2,000 lines of Python with a 45-case test suite, including negative
+controls asserting that genuinely unguarded sites are still reported as unguarded after
+each detector fix.
+
+\subsection{Contract ground truth by probing}
+\label{sec:oracle}
+A study of whether callers respect obligations needs to know what the obligations
+\emph{are}. Hand-written specifications would encode our own beliefs about the contracts
+we then claim to measure. We instead determine each contract by executing the callee:
+
+\begin{itemize}
+  \item \textbf{Nullable return}: call with a semantically failing input; observe
+        \code{None}.
+  \item \textbf{Exception contract}: call with several malformed inputs and take the
+        union of the exception types observed, testing membership in each raised
+        exception's MRO. Several inputs are necessary: \code{json.loads("\{bad")} raises
+        \code{ValueError} while \code{json.loads(123)} raises \code{TypeError}, so a
+        single probe yields a false negative.
+  \item \textbf{Ordering precondition}: a differential test comparing $f(\mathrm{sorted}(xs))$
+        against $f(\pi(xs))$ over five permutations of the same multiset; a difference
+        means the result depends on input order.
+  \item \textbf{Resource lifecycle, iterability, subscriptability}: protocol inspection of
+        the result of a valid call.
+\end{itemize}
+
+Probes run in a temporary directory and never touch the network. This yields 71
+mechanically proven constraints over 26 targets. Seven constraints, where probing would
+require network access or destructive operations, are marked \emph{undetermined} and
+excluded rather than guessed.
+
+\subsection{Statistical methods}
+\label{sec:stats}
+Proportions carry Wilson 95\% intervals, appropriate for the small and skewed cells in the
+triage. Comparisons use Fisher's exact test rather than a $\chi^2$ approximation.
+Stratified associations use the Mantel--Haenszel odds ratio with a
+Robins--Breslow--Greenland interval; the trend across ordered density bins uses the
+Cochran--Armitage test. Because we test one hypothesis per (facet, signal) pair, the whole
+family is FDR-controlled with Benjamini--Hochberg. Effect sizes are reported as risk
+differences and Cohen's $h$, since a given percentage-point gap means something different
+near $0.5$ than near $0.95$. The test implementations are pure Python and are validated
+against \code{scipy.stats} to $10^{-9}$.
+
+%=======================================================================
+\section{RQ1: Do Annotated Callers Behave Differently?}
+\label{sec:rq1}
+%=======================================================================
+
+\subsection{The pooled comparison, and why it is not the answer}
+Across the nullable-return facet, callers in annotated files guard the result 92.4\% of
+the time ($n=895$) against 68.5\% for unannotated files ($n=1{,}666$), a pooled odds ratio
+of 5.60. We do not report this as our result. The corpus is dominated by a small number of
+large projects, and project membership is associated with both annotation practice and
+guarding practice, so a pooled table cannot separate a within-project association from
+variation between projects.
+
+\subsection{Stratified analysis}
+Stratifying by project and pooling the within-project association gives
+$\OR=3.17$ (95\% CI $[1.99, 5.02]$, $p=5.8\times10^{-8}$; 32 informative strata,
+$n=966$). Stratifying by project \emph{and} callee, so that the comparison is between
+callers of the same function inside the same project, gives $\OR=3.25$
+($[1.90, 5.57]$). Removing the two projects that dominate the corpus entirely gives
+$\OR=3.59$ ($[2.19, 5.87]$): the effect is not carried by them.
+
+Figure~\ref{fig:forest} shows all five estimates: the pooled value is visibly inflated
+relative to every controlled one, which cluster between 3.2 and 3.6 with intervals far
+from~1.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_forest.pdf}
+\caption{Mantel--Haenszel odds ratios with 95\% confidence intervals, under progressively
+stricter controls. The pooled estimate (square) is inflated by between-project variation;
+every within-project estimate remains far above~1. The directory stratum agrees in
+direction but is underpowered: only 14 directories contain both kinds of caller.}
+\label{fig:forest}
+\end{figure}
+
+We attempted a tighter control still, comparing annotated against unannotated
+\emph{enclosing functions inside the same file}, which would hold author, module and review
+process fixed. It is not feasible: of the 434 files containing two or more relevant call
+sites, only 8 contain both an annotated and an unannotated enclosing function. Annotation
+in practice is adopted file-wise, not function-wise. Stratifying by directory, the finest
+level that retains variance, gives $\OR=2.12$ ($[0.80, 5.61]$, $n=263$): consistent in
+direction and magnitude but, with only 14 informative directories, underpowered. We report
+it as such rather than as a null, and name it as the specific target for replication: a
+corpus large enough to put several hundred informative directories behind this estimate
+would settle whether the effect survives the tightest control that variance permits.
+
+\subsection{It is not simply that good projects are good}
+A natural alternative explanation is that well-run projects do everything well: they
+annotate, they also guard, and our estimator picks up a general quality factor correlated
+with both. The project-level data argues against it.
+
+
+Across the 30 projects with at least 15 relevant sites, the correlation between a
+project's mean annotation density and its guard rate is only $r=0.35$, with conspicuous
+exceptions: \code{sqlmap} contributes 400 sites with essentially no annotations and a 95\%
+guard rate. Were the effect a project-quality factor, the between-project relationship
+should be at least as strong as the within-project one; it is substantially weaker.
+
+One asymmetry is worth stating precisely. No project above 62\% annotation density guards
+less than 86\% of the time, while projects below it range from 42\% to 100\%. High
+annotation density is sufficient for a high guard rate in our corpus but plainly not
+necessary, consistent with annotation being one of several practices that produce careful
+call sites, which is exactly what Section~\ref{sec:docconf} then finds.
+
+\subsection{Dose--response}
+An association can be produced by an unmeasured third factor. A \emph{gradient} is harder
+to produce that way: there is no particular reason for a confounder to track the
+\emph{degree} of annotation. We graded each calling file by the fraction of its function
+definitions carrying any annotation and binned sites by that density
+(Figure~\ref{fig:dose}).
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_dose_response.pdf}
+\caption{Guard rate rises monotonically with the annotation density of the calling file
+(Cochran--Armitage trend $p=6.5\times10^{-48}$). The same gradient appears \emph{within}
+individual projects: pooled across the 14 projects with sites in more than one density
+bin, $z=6.06$ ($p=1.4\times10^{-9}$). Bars are 95\% Wilson intervals.}
+\label{fig:dose}
+\end{figure}
+
+The guard rate rises monotonically: 68.5\%, 79.0\%, 89.8\%, 96.8\%
+(Cochran--Armitage $\chi^2=211.5$, $p=6.5\times10^{-48}$). Critically, the gradient is not
+an artefact of comparing typed projects against untyped ones: computed \emph{within}
+projects and pooled across the 14 projects that contain enough sites in more than one
+density bin, the trend remains ($z=6.06$, $p=1.4\times10^{-9}$), and several projects
+exhibit it individually.
+
+\subsection{Per-target detail}
+\label{sec:pertarget}
+The aggregate hides real variation, and Table~\ref{tab:pertarget} shows it: the gap is
+large for \code{re.match} (95\% versus 43\%), essentially absent for \code{re.search}
+(87\% versus 86\%), and \code{shutil.which} is guarded by everyone. The association is not
+a uniform property of every call site, which is precisely why the stratified estimate
+rather than the raw gap is our result: the within-project, within-callee comparison holds
+the target fixed, so a target-level imbalance cannot produce it.
+
+\begin{table}[!tb]
+\centering
+\caption{Guard rate by target, and by annotation status of the calling file. Targets with
+fewer than 25 relevant sites are omitted. ``Relevant'' means the facet's obligation is
+observable at that site.}
+\label{tab:pertarget}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Target & Sites & Overall & Annot. & Unannot. \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{nullable return: caller checks before use}}\\
+\code{re.match}          & 1,071 & 61.0\% & 95\% & 43\% \\
+\code{re.search}         & 1,189 & 86.4\% & 87\% & 86\% \\
+\code{re.fullmatch}      & 77    & 93.5\% & 97\% & 79\% \\
+\code{shutil.which}      & 107   & 100.0\% & 100\% & 100\% \\
+\code{inspect.getmodule} & 32    & 75.0\% & 70\% & 89\% \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{raises on bad input: caller handles the exception}}\\
+\code{json.loads}        & 7,165 & 7.5\%  & 8\%  & 6\% \\
+\code{json.load}         & 562   & 17.8\% & 20\% & 15\% \\
+\code{ast.literal\_eval} & 124   & 29.0\% & 42\% & 16\% \\
+\code{subprocess.check\_out.} & 395 & 28.6\% & 30\% & 24\% \\
+\code{struct.unpack}     & 413   & 10.2\% & 13\% & 9\% \\
+\code{random.sample}     & 94    & 2.1\%  & 0\%  & 3\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The resource-lifecycle facet is omitted from this table and from the stratified analysis.
+Observance is low everywhere and annotation does not help; for \code{tempfile.mkdtemp} it
+cannot, since that function returns a path string rather than a context manager, so
+\code{with} is not the idiom and our observable is a poor proxy for care.
+
+Table~\ref{tab:pertarget} also raises an objection: if annotation predicts care, why is
+the raw gap 52 percentage points for \code{re.match} and one point for \code{re.search}?
+The same concentration effect explains it. Of the 699 unannotated \code{re.match} sites,
+446 (64\%) belong to the two extractor projects, whose \code{\_VALID\_URL} idiom is
+unguarded by construction; for \code{re.search} the share is 40\%. Removing those
+projects, the unannotated rates converge, \code{re.match} rises from 43\% to 85\%,
+\code{re.search} moves only from 86\% to 82\%. The two targets do not behave differently;
+\code{re.match} simply attracted more of one project's idiom. Had we studied it alone (a
+natural choice, and the most-called target in the corpus), we would have reported an effect
+roughly twice its true size and attributed all of it to annotation.
+
+\subsection{Does it generalise beyond nullability?}
+Repeating the stratified test for every facet with a well-defined observable behaviour
+(Table~\ref{tab:facets}), annotation also predicts wrapping a call in \code{try} for the
+exception facet ($\OR=2.66$, $[2.07, 3.41]$, $q=1.8\times10^{-15}$).
+
+Two facets yielded degenerate measures and we exclude them rather than report them as
+null: our \emph{flag semantics} proxy fires for no site, because the analyser records
+positional arity but not keyword names, and our \emph{aliasing} proxy fires for
+essentially every site. These are defects in our instrument, not findings about the
+ecosystem.
+
+\begin{table}[!tb]
+\centering
+\caption{Caller properties versus contract-respecting behaviour, stratified by project.
+Odds ratios are Mantel--Haenszel; $q$ is Benjamini--Hochberg corrected across the family.
+\textbf{Note the direction changes between blocks}: $\OR>1$ means the property predicts
+\emph{more} careful callers, so the test-code rows ($\OR=0.30$, $0.10$) say test callers
+are substantially \emph{less} careful than production callers in the same project.}
+\label{tab:facets}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Facet & Signal & \OR\ within proj. & $q$ \\
+\midrule
+nullable ret.   & annotations & 3.17 [1.99, 5.02] & $2.0\times10^{-7}$ \\
+raises          & annotations & 2.66 [2.07, 3.41] & $1.8\times10^{-15}$ \\
+\midrule
+nullable ret.   & test code & 0.30 [0.20, 0.43] & $1.2\times10^{-11}$ \\
+raises          & test code & 0.10 [0.08, 0.12] & $2.2\times10^{-154}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Is it the checker, or the developer?}
+\label{sec:ci}
+One could argue that a type checker cannot be the mechanism at most of our call sites
+because it is usually not run on them. That argument can be replaced with a measurement,
+because the relevant configuration sits in the repositories themselves. We classify each
+project by whether a checker actually runs in CI, meaning a failing check blocks a merge,
+by mining \code{.github/workflows}, \code{.pre-commit-config.yaml} and \code{tox.ini}; and
+separately whether a checker is merely configured (\code{mypy.ini},
+\code{pyproject.toml}, \code{pyrightconfig.json}) or configured in strict mode. Of 160
+projects, 108 configure a checker, 89 run one in CI, and 79 enable strict settings.
+
+This matters because a checker reaches less code than is often assumed. It can flag an
+unguarded dereference only if it knows the callee returns an optional value (requiring
+the callee to be annotated or stubbed) \emph{and} if the calling module is itself
+checked. In our corpus 65\% of relevant sites sit in files with no annotations at all, and
+71 of 160 projects run no checker in CI.
+
+A coercion explanation nonetheless makes a sharp prediction: the effect should be
+concentrated where a checker is enforced and absent where nothing enforces anything.
+Table~\ref{tab:ci} tests it, and the answer is genuinely mixed.
+
+A note on multiplicity. The Benjamini--Hochberg correction of Section~\ref{sec:stats}
+covers the family of (facet, signal) hypotheses in Table~\ref{tab:facets}. The estimates
+in Tables~\ref{tab:ci} and~\ref{tab:docconf} are not members of that family: they are
+subgroup re-estimates of a single already-established effect, used to ask whether it
+survives a control, not to discover new associations. We therefore report them with
+intervals rather than corrected $q$-values, and we read them accordingly: an interval
+overlapping~1, as in the no-strict-mode row, is evidence that the effect is not
+demonstrable in that subgroup, not a separate negative finding.
+
+\begin{table}[!tb]
+\centering
+\caption{The annotation effect split by whether the project enforces a type checker.
+Estimates are Mantel--Haenszel, stratified by project within each half. ``Proj.'' counts
+projects contributing nullable-return sites; the two splits each total 115 because 45 of
+the 160 projects contribute none. ``Strata'' counts the projects that are \emph{informative}
+for the estimator (containing both annotated and unannotated callers and both
+outcomes), and MH~$n$ is the site count inside those strata, which is what the intervals
+are computed from.}
+\label{tab:ci}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Project stratum & Proj. & Strata & MH $n$ & \OR\ within project \\
+\midrule
+checker runs in CI    & 64 & 18 & 373 & 5.88 [2.78, 12.43] \\
+\textbf{no checker in CI} & 51 & 14 & 593 & \textbf{2.09 [1.15, 3.80]} \\
+\midrule
+strict mode configured & 60 & 13 & 364 & 7.96 [3.72, 17.06] \\
+no strict mode         & 55 & 19 & 602 & 1.53 [0.82, 2.87] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The effect is present where nothing enforces it: among the 51 projects running no checker
+in CI, annotated callers still guard substantially more often ($\OR=2.09$,
+$[1.15, 3.80]$, interval excluding~1), so the association is not purely an artifact of
+tooling. But enforcement roughly triples it ($\OR=5.88$), and under no strict
+configuration the effect is no longer distinguishable from~1 ($\OR=1.53$, $[0.82, 2.87]$).
+Our headline estimate is therefore a \emph{mixture}: part developer practice, which
+persists unenforced, and part tooling, which amplifies it considerably. We would have
+reported a cleaner and less accurate result had we not mined the configuration.
+
+One quantity is stable where everything else moves: the guard rate among annotated callers
+barely varies across these strata (92.7\%, 92.0\%, 93.4\%, 91.0\%) while the unannotated
+rate sits near 68--71\% throughout. Enforcement changes the within-project contrast, not
+the behaviour of annotated code, which is already near-uniformly careful.
+
+\subsection{Is annotation just a proxy for documentation?}
+\label{sec:docconf}
+Section~\ref{sec:negative} shows that docstrings carry most of an API's contract. That
+suggests a competing explanation our project and callee controls do not address: writing
+annotations and writing documentation are both markers of a diligent developer, and
+documentation (not annotation) may be what accompanies careful call sites.
+
+We test it by holding documentation fixed. Each calling file is graded by docstring
+coverage, the fraction of its function definitions carrying a docstring, and split at the
+median. We then re-estimate the annotation effect within each documentation stratum, and
+the reverse.
+
+\begin{table}[!tb]
+\centering
+\caption{Annotation and documentation as competing explanations. Each row holds one
+constant and estimates the other, stratified by project. All rows draw from the
+nullable-return facet restricted to the 2,554 sites whose calling file has computable
+docstring coverage; the baseline row therefore gives $\OR=3.09$ on 30 informative strata
+(MH $n=960$) rather than the $\OR=3.17$ on 32 strata (MH $n=966$) of
+Section~\ref{sec:rq1}, which uses all 2,561 sites. The 7-site difference is files we could
+not parse for coverage.}
+\label{tab:docconf}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Effect of & Holding fixed & Sites & \OR\ within project \\
+\midrule
+annotation & project only            & 2,554 & 3.09 [1.93, 4.92] \\
+annotation & + well-documented files & 1,279 & 2.04 [1.02, 4.07] \\
+annotation & + poorly documented     & 1,275 & 2.95 [1.38, 6.32] \\
+\midrule
+documentation & + annotated files    & 895   & 2.84 [1.28, 6.29] \\
+documentation & + unannotated files  & 1,659 & 4.70 [3.20, 6.90] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Annotation survives the control: within both documentation strata the odds ratio remains
+above~1 with intervals excluding it ($2.04$ and $2.95$). Annotation is therefore not
+merely a proxy for documentation.
+
+The reverse is equally true, and we think more interesting than our original hypothesis.
+Documentation independently predicts guarding with annotation held fixed, and in
+unannotated files it does so more strongly than annotation does anywhere
+($\OR=4.70$, $[3.20, 6.90]$). Neither signal is reducible to the other, and the annotation
+effect attenuates from $3.09$ to $2.04$ once documentation is held fixed in the
+well-documented half, so the two do share a component.
+
+The defensible conclusion is therefore broader than the one we set out to test: we are
+measuring a general diligence factor with at least two cheaply observable
+markers (annotation density and docstring coverage), each carrying signal the other does
+not, and both computable without executing anything. One caveat: median docstring coverage
+here is 0.10, so the ``well-documented'' half clears only a low bar.
+
+%=======================================================================
+\section{RQ2: Does It Translate Into Defects?}
+\label{sec:rq2}
+%=======================================================================
+
+\subsection{Flagged sites are not defects}
+Across the \code{re.match}/\code{re.search}/\code{re.fullmatch} family, 24.2\% of sites
+that dereference the result carry no guard ($585$ of $2{,}417$; 95\% CI
+$[0.740, 0.775]$), an upper bound on risk rather than a defect rate: a pattern may provably
+match, or an enclosing framework may already have matched it.
+
+\subsection{Manual triage}
+\label{sec:triage}
+We drew three random samples of flagged sites (60 each, seeds published) and classified
+each against its surrounding source as \emph{reachable} (a realistic input makes the
+dereference raise), \emph{safe} (the pattern provably matches given the surrounding
+control flow), or \emph{guarded} (a real guard our analyser failed to model). Ties were
+resolved toward \emph{safe}, so the reachable rate is a lower bound.
+
+The triage served two purposes. First, it validated the analyser and improved it: round
+one found \code{assert m} unmodelled, and round three found \code{bool(m) and m.group()},
+\code{unittest} assertions, and enclosing \code{try} blocks. Fixing them moved the
+reported rate monotonically down (Table~\ref{tab:progression}). We report the progression
+rather than only the endpoint because it bounds the result by the instrument's
+completeness instead of asserting the instrument is complete. The \code{assert} fix alone reclassified 62 of 669 flagged sites (9.3\%),
+against the 8.3\% the sample had predicted: an agreement that calibrates the protocol. On
+the post-fix sample the analyser missed no guard ($60/60$).
+
+Second, it converted the flag rate into a defect rate. Excluding the two dominant projects
+(Section~\ref{sec:rq3}), 66.7\% of flagged sites are genuinely reachable
+($[0.541, 0.773]$).
+
+We attempted to validate the labels with an independent second rater, and the attempt
+failed instructively. Given the rule \emph{including} its worked criteria, a rater shown
+only the source agreed on every site ($\kappa=1.00$, $n=56$), but the rule names the
+deciding criterion for the dominant class, so that measures our rubric's reproducibility,
+not independent judgement. Given only abstract definitions, the same rater labelled all 50
+sites \emph{reachable} ($\kappa=0.00$). Neither validates the triage, and the reason is
+Section~\ref{sec:motivating}: safe-by-construction depends on an invariant established
+outside the code shown, so a context-limited rater cannot judge it: precisely the
+information deficit that makes an intra-procedural detector flag these sites at all. We
+treat the labels as author-assigned throughout.
+
+\begin{table*}[!tb]
+\centering
+\caption{Representative sites classified \emph{reachable} in the manual triage, each
+dereferencing a possibly-\code{None} result on a path a realistic input can take. All 180
+triaged sites are in the replication package with their classification rationale.}
+\label{tab:examples}
+\small
+\begin{tabular}{@{}llp{9.4cm}@{}}
+\toprule
+Project & Location & Why the guard is missing matters \\
+\midrule
+yt-dlp & \code{yt\_dlp/\_\_init\_\_.py:289} &
+Parses the user-supplied \code{-{}-retry-sleep} value with \code{re.fullmatch}. A
+malformed command line raises \code{AttributeError} from inside the parser instead of
+producing a diagnostic. \\
+astropy & \code{units/quantity.py:346} &
+A public parsing helper whose docstring states that it ``raises if not possible''. A
+non-numeric string raises \code{AttributeError}, not the documented failure, the
+implementation and the documented contract disagree about \emph{how} it fails. \\
+localstack & \code{apigateway/legacy/helpers.py:696} &
+A public helper returning \code{match.group(1)} with no check; any hostname not matching
+the expected form crashes it. \\
+biopython & \code{Bio/SearchIO/FastaIO.py:360} &
+Parses a record line and calls \code{.group()} three times. The enclosing branch tests a
+different property of the line than the regex requires. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\begin{table}[!tb]
+\centering
+\caption{The reported flag rate as manual triage exposed guard idioms the analyser did not
+model. The endpoint is bounded by the instrument's completeness, not asserted to be
+complete.}
+\label{tab:progression}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Analyser state & $n$ & Flagged \\
+\midrule
+pilot corpus, 30 projects & 186 & 21.0\% \\
+160 projects, before triage & 2,334 & 28.7\% \\
+\quad + \code{assert m} & 2,335 & 26.0\% \\
+\quad + \code{bool(m)}, \code{unittest} asserts, \code{try} & 2,417 & \textbf{24.2\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Latent-crash density}
+Combining the two measured quantities (how often a caller guards, and how often an
+unguarded site is genuinely reachable) gives latent crashes per 100 relevant call sites.
+We propagate uncertainty by Monte Carlo over Beta posteriors rather than multiplying point
+estimates (Table~\ref{tab:density}).
+
+\begin{table}[!tb]
+\centering
+\caption{Latent crashes per 100 relevant call sites, and the ratio between the two arms.
+Intervals are 95\% credible intervals from 200,000 joint draws.}
+\label{tab:density}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Caller & Guard rate & Reachable & Crashes / 100 \\
+\midrule
+annotated   & 92.4\% & 76.2\% & \textbf{5.7} \, [3.9, 7.7] \\
+unannotated & 68.5\% & 69.1\% & \textbf{21.7} \, [17.5, 25.6] \\
+\midrule
+ratio & & & $3.79\times$ \, [2.63, 5.75] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Note where the difference comes from. Conditional on a site being flagged, annotation
+status does \emph{not} predict whether it is genuinely reachable (76.2\% vs 69.1\%,
+$p=0.78$). Annotation is associated with the decision to guard, not with whether an
+unguarded failure happens to be triggerable: which is a property of the surrounding
+logic, not of the author's care. The practical effect is therefore one of volume:
+unannotated code produces roughly three times as many unguarded sites, and those sites are
+just as dangerous.
+
+%=======================================================================
+\section{RQ3: Why Pooled Rates Mislead}
+\label{sec:rq3}
+%=======================================================================
+
+\subsection{Two projects, two thirds of the findings}
+Of the 585 flagged sites, 399 (68.2\%) come from two projects out of 160. Their
+\code{\_real\_extract} methods re-match \code{self.\_VALID\_URL} against a URL that the
+extractor-dispatch framework has \emph{already} matched before dispatching, safe by
+construction, and invisible to any intra-procedural analysis, which sees only an unguarded
+dereference.
+
+These two are not independent observations: one is a fork of the other and inherited the
+dispatch architecture that produces the idiom, so calling our corpus ``160 projects''
+overstates its independence exactly where concentration matters most. This strengthens
+rather than weakens the methodological point: the idiom did not arise twice, it
+\emph{propagated by ancestry}, and a corpus assembled by popularity will contain such
+lineages without announcing them.
+
+Triaging each stratum separately (Figure~\ref{fig:strat}), 12.5\% of the flagged sites in
+those projects are reachable against 66.7\% elsewhere (Fisher's exact
+$p=2.0\times10^{-5}$, Cohen's $h=0.83$). An ecosystem-level misuse rate computed over this
+corpus without stratifying would largely be a statement about one project's architecture.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_stratification.pdf}
+\caption{Flagged sites concentrate in two projects, and almost none of those are genuine:
+their \code{\_real\_extract} methods re-match a \code{\_VALID\_URL} the framework has
+already matched. Fisher's exact $p=2.0\times10^{-5}$, Cohen's $h=0.83$; bars are 95\%
+Wilson intervals over 60 triaged sites per stratum. Pooling across the corpus would report
+one project's idiom as an ecosystem property.}
+\label{fig:strat}
+\end{figure}
+
+\subsection{A signal that reverses sign}
+Test-code membership makes the point sharply. Pooled, test callers appear \emph{more}
+careful than production callers (79\% versus 75\%); stratified by project, the same data
+say they are substantially \emph{less} careful ($\OR=0.30$, $[0.20, 0.43]$,
+$q=1.2\times10^{-11}$), and the exception facet agrees strongly ($\OR=0.10$). The pooled
+comparison is dominated by between-project variation: projects with more test code are
+more careful overall, masking the fact that inside a project, test code is where guards
+are omitted. This is a textbook Simpson's paradox in real repository data, on a signal a
+study of this kind would plausibly report.
+
+%=======================================================================
+\section{RQ4: Why the Oracle Was Necessary}
+\label{sec:negative}
+Section~\ref{sec:oracle} grounds contracts by executing the callee. The cheaper
+alternatives are to read the documentation or to infer the contract from the callers
+themselves, and we built the latter first. Both fail, and how they fail is what justifies
+the oracle.
+
+Against the oracle over 132 (target, constraint) judgements
+(Table~\ref{tab:baselines}), aggregated caller consensus recovers 22.9\% of proven
+constraints. A language model given only the signature and docstring recovers 70.8\%, and
+the difference survives correction ($q=1.6\times10^{-3}$).\footnote{\code{gpt-oss-120b}
+via a hosted API, temperature $0$, one request per target, asked to return a JSON object
+mapping each candidate constraint to a boolean. Prompts, raw responses and the response
+cache are in the replication package.} At 31,719 call sites this is not a power problem:
+aggregate caller behaviour does not encode most of a contract in a form static analysis
+can read. Caller consensus is a poor instrument for \emph{recovering} contracts, which is
+why this paper uses it only to measure whether callers \emph{respect} contracts
+established independently.
+
+\begin{table}[!tb]
+\centering
+\caption{Contract recovery against the probing oracle; 132 judgements over 20 targets.
+None of these methods produces any other result in this paper.}
+\label{tab:baselines}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method & P & R & F1 & Acc \\
+\midrule
+Docstring parsing (regex)        & 0.875 & 0.146 & 0.250 & 0.682 \\
+LLM, signature + doc             & 0.895 & 0.708 & \textbf{0.791} & 0.864 \\
+LLM, identity scrubbed           & 0.773 & 0.708 & 0.739 & 0.818 \\
+Caller consensus, unweighted     & 0.688 & 0.229 & 0.344 & 0.682 \\
+Caller consensus, weighted       & 0.647 & 0.229 & 0.338 & 0.674 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three further negatives follow from the same table, and each cost us a belief.
+
+\textbf{Weighting callers by trust does not help.} A weight combining internality,
+annotation, test membership and popularity performs no better than uniform weighting
+($0.674$ vs $0.682$, $q=1.0$). A recency term in it was inert for a mundane reason: the
+corpus is shallow-cloned, so every file in a repository carries one commit timestamp, 30
+files in each of three repositories yielded exactly one distinct value.
+
+\textbf{Our motivating premise was wrong, and a prediction failed.} We had called
+documentation ``nearly silent'' on the strength of a regex parser reaching $R=0.146$; the
+blinded arm reads $R=0.708$ from the \emph{same docstrings} with only the API's identity
+scrubbed. The contract is in the documentation (our parser could not read it), which is
+also what motivates Section~\ref{sec:docconf}: docstring coverage is then a candidate
+confound and must be controlled rather than assumed away. We had further expected the
+model's advantage to be memorised standard-library knowledge that would collapse under
+blinding, and it did not move at all (34 true positives in both arms; 10 of 132
+predictions differed, all additional false positives). The model is reading, not
+reciting.
+
+%=======================================================================
+\section{Discussion}
+\label{sec:discussion}
+%=======================================================================
+
+\subsection{What the association does and does not license}
+We measure an association, not a causal effect. Adding annotations may make developers
+more conscious of optionality; equally, careful teams may be the teams that adopt them.
+The dose--response gradient, its persistence within projects, its survival where no
+checker is enforced (Section~\ref{sec:ci}) and its survival with documentation held fixed
+(Section~\ref{sec:docconf}) narrow the space of confounders considerably, but do not close
+it.
+
+The result is actionable without resolving causality, because it is useful as a \emph{risk
+indicator}: annotation density is cheap, needs no execution, and identifies regions
+carrying roughly three times the density of unguarded obligations. That annotation is
+adopted file-wise sharpens it: the unit of the effect is the module, which is the unit at
+which audits are scoped.
+
+\subsection{Implications for mining studies}
+Our corpus produced a pooled odds ratio of 5.60 where the within-project value is 3.17,
+and a pooled test-code effect pointing opposite to the stratified one. Both arise from the
+same cause: projects differ in ways correlated with both the exposure and the outcome.
+We suggest that mining studies reporting an aggregate rate publish the per-project
+distribution alongside it, and accompany any claimed association with a stratified
+estimate. Neither is expensive: Mantel--Haenszel is a few lines, and the per-project
+breakdown is usually already computed.
+
+\subsection{Implications for detector evaluation}
+Our flag rate fell from 28.7\% to 24.2\% purely through fixing four guard idioms that
+manual inspection revealed; every one was found by reading sampled sites, and none would
+have been found by more data. A misuse rate reported without a manual validation sample is
+a quantity whose relationship to defects is unknown, in our case the raw rate overstated
+reachable defects by roughly a factor of eight in one stratum and 1.5 in the other.
+
+\subsection{Using annotation density in practice}
+The quantity a maintainer can act on is Table~\ref{tab:density}: unannotated modules carry
+about $3.8\times$ the density of latent contract violations. Three properties make it
+usable. It needs no execution, no test suite and no history, so it applies to code that
+cannot be run: which is exactly the code where contract violations accumulate. It is
+computed per file, which matches how annotation is actually adopted
+(Section~\ref{sec:rq1}) and how review is actually scoped. And it is monotone, so it
+ranks rather than merely classifies: a module at 20\% annotation density is a better
+audit candidate than one at 60\%, not merely ``untyped''.
+
+What it does not license is a claim that adding annotations will reduce a module's defect
+density. That is causal, and this is an observational study; Section~\ref{sec:ci} in fact
+shows a substantial part of the association travels with checker enforcement rather than
+with annotation alone.
+
+\subsection{Future work}
+The most direct test of direction is longitudinal: track modules across the commit that
+introduces annotations and ask whether the guard rate changes afterwards, and whether
+guards appear in the same commits as the annotations or later. Our corpus cannot answer
+this (we shallow-cloned for size, which discards history), but the analysis is unchanged
+and the data is obtainable. Three further directions follow from this study's own limits. First, a joint rather than
+pairwise control: we hold enforcement fixed without adjusting for documentation and
+documentation fixed without adjusting for enforcement, and since the two are plausibly
+correlated, a three-way stratification (or a logistic model carrying annotation,
+docstring coverage and checker enforcement together, clustered by project) would test the
+``two independent markers'' reading more completely than we can here. Second, recognising
+the framework-dispatch pattern of Section~\ref{sec:motivating}, which accounts for most of
+our false positives and for which our 180 labelled sites are a benchmark. Third,
+replication in TypeScript, where \code{strictNullChecks} adoption gives the same
+unenforced-annotation structure.
+
+%=======================================================================
+\section{Threats to Validity}
+%=======================================================================
+\input{sec_threats_body}
+
+%=======================================================================
+\section{Conclusion}
+%=======================================================================
+
+Type annotations change nothing at runtime, yet callers who write them behave measurably
+differently: across 31,719 call sites in 160 projects, annotated callers discharge a
+nullable-return obligation roughly three times more often than unannotated ones in the
+same project, calling the same function. The relationship is monotone in annotation density, appears in a second facet, and
+persists where no checker runs, though enforcement triples it and documentation carries
+independent signal of its own. Annotation is best read not as a cause but as one
+observable marker of a broader diligence.
+
+Getting there required treating our own measurements as suspect: triage found four guard
+idioms the analyser missed, the pooled statistics we began with were inflated and one
+reversed sign once stratified, and the premise that motivated the work was an artefact of
+our own parser. A mining result is only as trustworthy as its instrument.
+
+%=======================================================================
+\section*{Data Availability}
+Implementation, corpus manifest with commit SHAs, the probing oracle and its ground truth,
+all analysis output, and the 180 triaged sites with labels, reasons and seeds:
+\url{https://doi.org/10.5281/zenodo.XXXXXXX}\footnote{Anonymised for review.}
+
+% ANONYMISED: the Acknowledgment section identifies the authors and must stay
+% removed until the camera-ready. Restore it there.
+
+%=======================================================================
+\begin{thebibliography}{99}
+\bibitem{daikon} M.~D. Ernst \emph{et al.}, ``The Daikon system for dynamic detection of
+likely invariants,'' \emph{Sci. Comput. Program.}, vol.~69, no.~1--3, pp.~35--45, 2007.
+\bibitem{mapo} H.~Zhong, T.~Xie, L.~Zhang, J.~Pei, and H.~Mei, ``MAPO: Mining and
+recommending API usage patterns,'' in \emph{ECOOP}, 2009, pp.~318--343.
+\bibitem{grouminer} T.~T. Nguyen \emph{et al.}, ``Graph-based mining of multiple object
+usage patterns,'' in \emph{ESEC/FSE}, 2009, pp.~383--392.
+\bibitem{mubench} S.~Amann, H.~A. Nguyen, S.~Nadi, T.~N. Nguyen, and M.~Mezini, ``A
+systematic evaluation of static API-misuse detectors,'' \emph{IEEE Trans. Softw. Eng.},
+vol.~45, no.~12, pp.~1170--1188, 2019.
+\bibitem{hanenberg} S.~Hanenberg, ``An experiment about static and dynamic type systems,''
+in \emph{OOPSLA}, 2010, pp.~22--35.
+\bibitem{stuchlik} A.~Stuchlik and S.~Hanenberg, ``Static vs.\ dynamic type systems: An
+empirical study about the relationship between type casts and development time,'' in
+\emph{DLS}, 2011, pp.~97--106.
+\bibitem{gao} Z.~Gao, C.~Bird, and E.~T. Barr, ``To type or not to type: Quantifying
+detectable bugs in JavaScript,'' in \emph{ICSE}, 2017, pp.~758--769.
+\bibitem{khan} F.~Khan, B.~Chen, D.~Varro, and S.~McIntosh, ``An empirical study of type
+annotations in Python,'' in \emph{MSR}, 2022.
+\bibitem{mh} N.~Mantel and W.~Haenszel, ``Statistical aspects of the analysis of data from
+retrospective studies of disease,'' \emph{J. Natl. Cancer Inst.}, vol.~22, no.~4,
+pp.~719--748, 1959.
+\end{thebibliography}
+
+\end{document}

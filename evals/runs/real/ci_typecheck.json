@@ -1,0 +1,1271 @@
+{
+  "pallets/flask": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "pallets/click": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "pallets/jinja": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "pallets/werkzeug": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "pallets/itsdangerous": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "pallets/markupsafe": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "encode/starlette": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "encode/httpx": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "encode/uvicorn": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "encode/django-rest-framework": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "tiangolo/fastapi": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "tiangolo/typer": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "tiangolo/sqlmodel": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "bottlepy/bottle": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "falconry/falcon": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "Pylons/pyramid": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "cherrypy/cherrypy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "workflow:ci-cd.yml"
+    ]
+  },
+  "tornadoweb/tornado": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]",
+      "tox.ini"
+    ]
+  },
+  "aio-libs/aiohttp": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      ".mypy.ini",
+      "workflow:ci-cd.yml"
+    ]
+  },
+  "sanic-org/sanic": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "benoitc/gunicorn": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "wagtail/wagtail": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "django-cms/django-cms": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "psf/requests": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:typecheck.yml"
+    ]
+  },
+  "urllib3/urllib3": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "httpie/cli": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "kennethreitz/records": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "requests/toolbelt": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "paramiko/paramiko": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "fabric/fabric": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "scikit-learn/scikit-learn": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "statsmodels/statsmodels": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "networkx/networkx": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:mypy.yml"
+    ]
+  },
+  "mwaskom/seaborn": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "dask/dask": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "optuna/optuna": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:checks-optional.yaml"
+    ]
+  },
+  "mlflow/mlflow": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:lint.yml"
+    ]
+  },
+  "wandb/wandb": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "gradio-app/gradio": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "streamlit/streamlit": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "bokeh/bokeh": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:bokeh-ci.yml"
+    ]
+  },
+  "altair-viz/altair": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:code-checks.yml"
+    ]
+  },
+  "pydata/xarray": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:ci-additional.yaml"
+    ]
+  },
+  "sympy/sympy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:runtests.yml"
+    ]
+  },
+  "huggingface/datasets": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "huggingface/tokenizers": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "keras-team/keras": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "pytorch/vision": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "mypy.ini",
+      "workflow:lint.yml"
+    ]
+  },
+  "scrapinghub/dateparser": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "psf/black": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "PyCQA/flake8": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "PyCQA/isort": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "PyCQA/pylint": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:primer_run_pr.yaml"
+    ]
+  },
+  "PyCQA/bandit": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      ".pre-commit"
+    ]
+  },
+  "PyCQA/pycodestyle": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "PyCQA/pydocstyle": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "python/mypy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      ".pre-commit",
+      "workflow:test.yml"
+    ]
+  },
+  "google/yapf": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "asottile/pyupgrade": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "pre-commit/pre-commit": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "nedbat/coveragepy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:quality.yml"
+    ]
+  },
+  "pytest-dev/pytest": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "pytest-dev/pytest-cov": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "pytest-dev/pytest-mock": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "mypy.ini",
+      ".pre-commit"
+    ]
+  },
+  "tox-dev/tox": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "pypa/virtualenv": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "pypa/pip": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "pypa/setuptools": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "mypy.ini",
+      "pyrightconfig.json",
+      "workflow:pyright.yml"
+    ]
+  },
+  "pypa/build": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "pypa/wheel": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "pypa/pipenv": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "python-poetry/poetry": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yaml"
+    ]
+  },
+  "pdm-project/pdm": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "jazzband/pip-tools": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:release.yml"
+    ]
+  },
+  "sphinx-doc/sphinx": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:lint.yml"
+    ]
+  },
+  "mkdocs/mkdocs": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:ci.yml"
+    ]
+  },
+  "squidfunk/mkdocs-material": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "sqlalchemy/sqlalchemy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:run-on-pr.yaml"
+    ]
+  },
+  "sqlalchemy/alembic": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "MagicStack/asyncpg": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "psycopg/psycopg2": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "mongodb/mongo-python-driver": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "redis/redis-py": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      ".mypy.ini"
+    ]
+  },
+  "coleifer/peewee": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "workflow:tests.yaml"
+    ]
+  },
+  "python-trio/trio": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:ci.yml"
+    ]
+  },
+  "agronholm/anyio": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:test.yml"
+    ]
+  },
+  "celery/celery": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "celery/kombu": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]",
+      ".pre-commit",
+      "workflow:linter.yml"
+    ]
+  },
+  "rq/rq": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:workflow.yml"
+    ]
+  },
+  "Bogdanp/dramatiq": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:push.yml"
+    ]
+  },
+  "agronholm/apscheduler": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "dbader/schedule": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "setup.cfg:[tool]",
+      "tox.ini"
+    ]
+  },
+  "boto/boto3": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "boto/botocore": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "docker/docker-py": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "kubernetes-client/python": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "localstack/localstack": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      ".pre-commit"
+    ]
+  },
+  "pyinfra-dev/pyinfra": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:test.yml"
+    ]
+  },
+  "open-telemetry/opentelemetry-python": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "scrapy/scrapy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:checks.yml"
+    ]
+  },
+  "scrapy/parsel": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "codelucas/newspaper": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "ytdl-org/youtube-dl": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "yt-dlp/yt-dlp": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "html5lib/html5lib-python": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "pyparsing/pyparsing": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "workflow:ci.yml"
+    ]
+  },
+  "kurtmckee/feedparser": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "chardet/chardet": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "mitmproxy/mitmproxy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:main.yml"
+    ]
+  },
+  "sqlmapproject/sqlmap": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "pyca/cryptography": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "jpadilla/pyjwt": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "Textualize/rich": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:pythonpackage.yml"
+    ]
+  },
+  "Textualize/textual": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": [
+      "mypy.ini"
+    ]
+  },
+  "tqdm/tqdm": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "google/python-fire": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "urwid/urwid": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:pythonpackage.yml"
+    ]
+  },
+  "prompt-toolkit/python-prompt-toolkit": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:test.yaml"
+    ]
+  },
+  "tartley/colorama": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "workflow:lint_python.yml"
+    ]
+  },
+  "pydantic/pydantic": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:ci.yml"
+    ]
+  },
+  "marshmallow-code/marshmallow": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:build-release.yml"
+    ]
+  },
+  "python-attrs/attrs": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:ci.yml"
+    ]
+  },
+  "python-attrs/cattrs": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "python-jsonschema/jsonschema": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "lidatong/dataclasses-json": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "workflow:code-quality.yaml"
+    ]
+  },
+  "more-itertools/more-itertools": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]"
+    ]
+  },
+  "mahmoud/boltons": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "pytoolz/toolz": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "Suor/funcy": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "jd/tenacity": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:ci.yaml"
+    ]
+  },
+  "dateutil/dateutil": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": []
+  },
+  "arrow-py/arrow": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "sdispater/pendulum": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yml"
+    ]
+  },
+  "Delgan/loguru": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "python-pillow/Pillow": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:lint.yml"
+    ]
+  },
+  "giampaolo/psutil": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "jmespath/jmespath.py": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "tkem/cachetools": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "tox.ini"
+    ]
+  },
+  "Legrandin/pycryptodome": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:integration.yml"
+    ]
+  },
+  "samuelcolvin/watchfiles": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "HypothesisWorks/hypothesis": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]"
+    ]
+  },
+  "getmoto/moto": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": true,
+    "evidence": [
+      "setup.cfg:[tool]"
+    ]
+  },
+  "spulec/freezegun": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:ci.yaml"
+    ]
+  },
+  "kevin1024/vcrpy": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "robotframework/robotframework": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "locustio/locust": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:tests.yml"
+    ]
+  },
+  "astropy/astropy": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "tox.ini"
+    ]
+  },
+  "biopython/biopython": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      ".mypy.ini",
+      ".pre-commit"
+    ]
+  },
+  "ipython/ipython": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:mypy.yml"
+    ]
+  },
+  "jupyter/notebook": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "jupyterlab/jupyterlab": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "jupyter/nbconvert": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "spyder-ide/spyder": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "jupyter/nbformat": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit"
+    ]
+  },
+  "searxng/searxng": {
+    "configured": true,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": [
+      "pyrightconfig.json"
+    ]
+  },
+  "python-telegram-bot/python-telegram-bot": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      ".pre-commit",
+      "workflow:type_completeness_monthly.yml"
+    ]
+  },
+  "Rapptz/discord.py": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": false,
+    "evidence": [
+      "pyproject.toml:[tool]",
+      "workflow:lint.yml"
+    ]
+  },
+  "sherlock-project/sherlock": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  },
+  "matrix-org/synapse": {
+    "configured": true,
+    "ci_enforced": true,
+    "strict": true,
+    "evidence": [
+      "mypy.ini",
+      "workflow:latest_deps.yml"
+    ]
+  },
+  "kovidgoyal/kitty": {
+    "configured": false,
+    "ci_enforced": false,
+    "strict": false,
+    "evidence": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "n": 60,
+  "counts": {
+    "guarded_alt": 7,
+    "reachable": 40,
+    "safe": 13
+  },
+  "pool": 208,
+  "reachable_rate": 0.6666666666666666,
+  "ci": [
+    0.5405686645211968,
+    0.7727073847647731
+  ],
+  "vs_pooled_fisher_p": 2.0342190548057543e-05,
+  "cohens_h": 0.8253550317497134,
+  "stratified_reachable": 0.31061230093355296,
+  "stratified_latent_crash": 0.08075919824272378
+}

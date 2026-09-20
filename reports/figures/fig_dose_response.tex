@@ -1,0 +1,41 @@
+% Dose-response. Sized to IEEE column width (252pt) so it is NOT scaled down.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{pgfplots}\usepackage{amsmath}
+\pgfplotsset{compat=1.18}
+\definecolor{c1}{HTML}{BFD3E6}\definecolor{c2}{HTML}{8C96C6}
+\definecolor{c3}{HTML}{8856A7}\definecolor{c4}{HTML}{6E0B72}
+\definecolor{gridgrey}{HTML}{DCE0E6}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily]
+\begin{axis}[
+  width=7.0cm, height=5.0cm,
+  ybar, bar width=22pt,
+  ymin=0.55, ymax=1.075,
+  ytick={0.6,0.7,0.8,0.9,1.0}, yticklabels={60,70,80,90,100},
+  xtick={1,2,3,4},
+  xticklabels={{none\\$n{=}1658$},{1--33\%\\$n{=}176$},
+               {34--66\%\\$n{=}118$},{67--100\%\\$n{=}602$}},
+  xticklabel style={align=center, font=\footnotesize},
+  xmin=0.45, xmax=4.55,
+  ylabel={guard rate (\%)}, ylabel style={font=\footnotesize},
+  xlabel={annotation density of the calling file},
+  xlabel style={font=\footnotesize},
+  tick label style={font=\footnotesize},
+  ymajorgrids, grid style={gridgrey, very thin},
+  axis x line*=bottom, axis y line*=left, clip=false,
+  error bars/y dir=both, error bars/y explicit,
+]
+\addplot[fill=c1,draw=c1!55!black,bar shift=0pt] coordinates {(1,0.6852) +- (0,0.0224)};
+\addplot[fill=c2,draw=c2!55!black,bar shift=0pt] coordinates {(2,0.7898) +- (0,0.0618)};
+\addplot[fill=c3,draw=c3!55!black,bar shift=0pt] coordinates {(3,0.8983) +- (0,0.0564)};
+\addplot[fill=c4,draw=c4!55!black,bar shift=0pt] coordinates {(4,0.9684) +- (0,0.0145)};
+% Each label is anchored to the TOP OF ITS OWN ERROR BAR (value + half-width) and
+% lifted by a fixed 3pt, so the visual gap is identical for all four regardless of how
+% wide each interval is. Hard-coding y-positions made the gaps uneven.
+\node[font=\footnotesize\bfseries,anchor=south,yshift=3pt] at (axis cs:1,0.7076) {68.5};
+\node[font=\footnotesize\bfseries,anchor=south,yshift=3pt] at (axis cs:2,0.8516) {79.0};
+\node[font=\footnotesize\bfseries,anchor=south,yshift=3pt] at (axis cs:3,0.9547) {89.8};
+\node[font=\footnotesize\bfseries,anchor=south,yshift=3pt] at (axis cs:4,0.9829) {96.8};
+\end{axis}
+\end{tikzpicture}
+\end{document}

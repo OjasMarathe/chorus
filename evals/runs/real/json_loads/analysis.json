@@ -1,0 +1,1126 @@
+{
+  "target": "json.loads",
+  "n_sites": 384,
+  "n_repos": 23,
+  "spec_intent": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 597.2999999999981,
+        "support": 1.0,
+        "ci_low": 0.9898984866735887,
+        "ci_high": 1.0,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 19.9,
+        "n_supporting": 9.1,
+        "support": 0.45728643216080406,
+        "ci_low": 0.26271008027671083,
+        "ci_high": 0.66583047767649,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/settings/__init__.py",
+            301
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/commands/parse.py",
+            383
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/commands/parse.py",
+            394
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "intent",
+        "n_observable": 19.9,
+        "n_supporting": 6.7,
+        "support": 0.33668341708542715,
+        "ci_low": 0.17044062157867074,
+        "ci_high": 0.5563321000070969,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/bandit/core/manager.py",
+            99
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/release/release.py",
+            31
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/mitmproxy/proxy/mode_servers.py",
+            365
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "intent",
+        "n_observable": 596.2999999999981,
+        "n_supporting": 160.10000000000014,
+        "support": 0.2684890155961775,
+        "ci_low": 0.2261790400750908,
+        "ci_high": 0.31548685376277924,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__werkzeug/tests/test_test.py",
+            196
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/__init__.py",
+            1196
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/output.py",
+            45
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 34.69999999999999,
+        "support": 0.05809475975221848,
+        "ci_low": 0.03862796147867874,
+        "ci_high": 0.08648938137250607,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi/tests/test_ws_dependencies.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi/tests/test_ws_dependencies.py",
+            64
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi/tests/test_ws_dependencies.py",
+            71
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 16.8,
+        "support": 0.02812656956303374,
+        "ci_low": 0.015605915560204506,
+        "ci_high": 0.05018049505773978,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/pydantic-core/tests/test_json.py",
+            179
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/pydantic-core/tests/serializers/test_model.py",
+            66
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/tests/test_imports.py",
+            75
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "intent",
+        "n_observable": 596.2999999999981,
+        "n_supporting": 6.800000000000001,
+        "support": 0.01140365587791384,
+        "ci_low": 0.004577156691861244,
+        "ci_high": 0.028123735518662676,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/lib/__init__.py",
+            768
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/lib/__init__.py",
+            775
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/functional/test_list.py",
+            374
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 1.7000000000000002,
+        "support": 0.002846140967687938,
+        "ci_low": 0.0005272310750882268,
+        "ci_high": 0.015209063524871003,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__werkzeug/tests/test_test.py",
+            196
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.010101513326411241,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.010101513326411241,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.010101513326411241,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.010101513326411241,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "intent",
+        "n_observable": 597.2999999999981,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.010101513326411241,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "intent",
+        "n_observable": 596.2999999999981,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.01012449292111785,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 19.9,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16350417839335013,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 19.9,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16350417839335013,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "intent",
+        "n_observable": 19.9,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16350417839335013,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "intent",
+        "n_observable": 19.9,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16350417839335013,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_defacto": {
+    "accepted": [
+      {
+        "constraint_id": "arg0_present",
+        "description": "the call passes at least 1 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 537.2126729663689,
+        "support": 1.0,
+        "ci_low": 0.9898967989153161,
+        "ci_high": 0.9999999999999999,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ],
+        "contradicting_sites": []
+      }
+    ],
+    "ambiguous": [
+      {
+        "constraint_id": "may_raise_ValueError",
+        "description": "the function may raise ValueError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 35.386656571597165,
+        "n_supporting": 16.178147455953518,
+        "support": 0.45718214217894737,
+        "ci_low": 0.2632536739544633,
+        "ci_high": 0.6650189599774057,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/settings/__init__.py",
+            301
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/commands/parse.py",
+            383
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/commands/parse.py",
+            394
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_Exception",
+        "description": "the function may raise Exception (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 35.386656571597165,
+        "n_supporting": 12.535095258905297,
+        "support": 0.3542322579569865,
+        "ci_low": 0.1837091569751755,
+        "ci_high": 0.5721044982025165,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/PyCQA__bandit/bandit/core/manager.py",
+            99
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/release/release.py",
+            31
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/mitmproxy/proxy/mode_servers.py",
+            365
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "constraint_id": "return_subscriptable",
+        "description": "the return value is subscripted (e.g. result[0])",
+        "voice": "defacto",
+        "n_observable": 535.3706659226101,
+        "n_supporting": 144.26546844934262,
+        "support": 0.2694683844897037,
+        "ci_low": 0.22709162310320458,
+        "ci_high": 0.31651459998343706,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__werkzeug/tests/test_test.py",
+            196
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/__init__.py",
+            1196
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/psf__black/src/black/output.py",
+            45
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "used_in_with_block",
+        "description": "the call is inside a context manager (resource scope)",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 28.70672404353979,
+        "support": 0.053436423763102314,
+        "ci_low": 0.034896347895117245,
+        "ci_high": 0.08099994284672116,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi/tests/test_ws_dependencies.py",
+            57
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi/tests/test_ws_dependencies.py",
+            64
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/tiangolo__fastapi/tests/test_ws_dependencies.py",
+            71
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_non_none",
+        "description": "argument 0 is non-None at the call site",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 15.899999999999999,
+        "support": 0.029597216894016544,
+        "ci_low": 0.016664677389135428,
+        "ci_high": 0.05203490421592693,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/pydantic-core/tests/test_json.py",
+            179
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/pydantic-core/tests/serializers/test_model.py",
+            66
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__click/tests/test_imports.py",
+            75
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_iterable",
+        "description": "the return value is consumed as an iterable",
+        "voice": "defacto",
+        "n_observable": 535.3706659226101,
+        "n_supporting": 5.199999999999999,
+        "support": 0.009712896747973262,
+        "ci_low": 0.003629874900651961,
+        "ci_high": 0.025726760935233246,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/lib/__init__.py",
+            768
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/lib/__init__.py",
+            775
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pypa__pip/tests/functional/test_list.py",
+            374
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_callable",
+        "description": "argument 0 is a callable (e.g. a key function)",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 1.2999999999999998,
+        "support": 0.002419898236617705,
+        "ci_low": 0.0003999364287537964,
+        "ci_high": 0.01449416369218735,
+        "supporting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__werkzeug/tests/test_test.py",
+            196
+          ]
+        ],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_iterable",
+        "description": "argument 0 is iterable",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 8.673617379884035e-19,
+        "ci_high": 0.010103201084683777,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg0_sorted_before_call",
+        "description": "argument 0 appears to be sorted before the call",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 8.673617379884035e-19,
+        "ci_high": 0.010103201084683777,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg1_present",
+        "description": "the call passes at least 2 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 8.673617379884035e-19,
+        "ci_high": 0.010103201084683777,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg2_present",
+        "description": "the call passes at least 3 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 8.673617379884035e-19,
+        "ci_high": 0.010103201084683777,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "arg3_present",
+        "description": "the call passes at least 4 positional argument(s)",
+        "voice": "defacto",
+        "n_observable": 537.2126729663689,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 8.673617379884035e-19,
+        "ci_high": 0.010103201084683777,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "return_may_be_none",
+        "description": "callers check the return value for None",
+        "voice": "defacto",
+        "n_observable": 535.3706659226101,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.010127578590246787,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/provider.py",
+            187
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/__init__.py",
+            105
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/pallets__flask/src/flask/json/tag.py",
+            327
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_TypeError",
+        "description": "the function may raise TypeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 35.386656571597165,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16241295433439268,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_KeyError",
+        "description": "the function may raise KeyError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 35.386656571597165,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16241295433439268,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_AttributeError",
+        "description": "the function may raise AttributeError (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 35.386656571597165,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16241295433439268,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      },
+      {
+        "constraint_id": "may_raise_StopIteration",
+        "description": "the function may raise StopIteration (callers catch it)",
+        "voice": "defacto",
+        "n_observable": 35.386656571597165,
+        "n_supporting": 0.0,
+        "support": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.16241295433439268,
+        "supporting_sites": [],
+        "contradicting_sites": [
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__httpx/httpx/_main.py",
+            282
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/endpoints.py",
+            111
+          ],
+          [
+            "/Users/ojas/chorus/corpus/github_cache/encode__starlette/starlette/middleware/sessions.py",
+            51
+          ]
+        ]
+      }
+    ]
+  },
+  "spec_docs": [
+    {
+      "constraint_id": "arg0_iterable",
+      "description": "docstring describes input as iterable",
+      "voice": "docs",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<docstring>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "spec_runtime": [
+    {
+      "constraint_id": "may_raise_ValueError",
+      "description": "json.loads raises ValueError on malformed input",
+      "voice": "runtime",
+      "n_observable": 1.0,
+      "n_supporting": 1.0,
+      "support": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "supporting_sites": [
+        [
+          "<runtime-probe>",
+          0
+        ]
+      ],
+      "contradicting_sites": []
+    }
+  ],
+  "drift_findings": []
+}

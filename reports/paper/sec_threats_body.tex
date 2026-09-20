@@ -1,0 +1,64 @@
+\subsection{Construct Validity}
+
+\textbf{Does the analyser measure what we claim?} Three random samples of flagged sites
+were inspected against their source (Section~\ref{sec:triage}); the first found
+\code{assert m} unmodelled, the third found three more idioms. Fixing them moved the rate
+monotonically from 28.7\% to 24.2\% (Table~\ref{tab:progression}), and on the final sample
+the analyser missed no guard ($60/60$). The rate is bounded by analyser completeness, and
+we report the progression so that bound is visible.
+
+\textbf{Is the ground truth actually ground truth?} Hand-written specifications would
+encode our own beliefs about the contracts we then claim to measure, so the oracle decides
+each constraint by executing the callee (Section~\ref{sec:oracle}). A probe witnesses only
+behaviour it triggers: an early version used one malformed input and concluded
+\code{json.loads} cannot raise \code{TypeError}. We now probe several and take the union,
+and mark seven constraints \emph{undetermined} rather than guess them.
+
+\textbf{Low base rates and \code{-O}.} Several targets in Table~\ref{tab:pertarget} sit
+near zero observance on a few hundred sites; those rows are descriptive only. Python
+strips \code{assert} under \code{-O}, yet we count assert-guarded sites as guarded,
+understating the crash rate in optimised deployments. Every ambiguous decision here is
+resolved against our own claim.
+
+\subsection{Internal Validity}
+
+\textbf{Rater bias.} The 180 triage labels were assigned by one author who was not blind
+to the hypothesis. Mitigations: the rule was fixed before labelling; ties resolved toward
+\emph{safe}, making the reachable rate a lower bound; two independent samples gave
+indistinguishable rates (Fisher's exact $p=0.43$); and seeds, sites, labels and per-site
+reasons are published. An independent second rating failed for a reason we report rather
+than suppress (Section~\ref{sec:triage}). We do not claim the labels have been externally
+validated; a blinded human expert with repository access is the single most valuable
+addition to this work.
+
+\textbf{Competing explanations.} Checker coercion (Section~\ref{sec:ci}) and documentation
+diligence (Section~\ref{sec:docconf}) are tested rather than argued away. Both leave the
+association standing, though the first accounts for a substantial share of it and the
+second reveals an independent signal. They are tested pairwise, not jointly; a three-way
+control is the first item of future work.
+
+\subsection{External Validity}
+
+\textbf{Concentration and lineage.} Two of 160 projects contribute 68.2\% of flagged
+sites, and one is a fork of the other, so the corpus is less independent than a project
+count suggests. We stratify throughout and treat this as a finding
+(Section~\ref{sec:rq3}).
+
+\textbf{Scope.} The stratified claims rest on nullable return and exception handling
+(13,543 of 31,719 sites); our flag-semantics and aliasing proxies are degenerate and
+excluded, and resource lifecycle is descriptive only. Targets are standard-library
+functions, chosen because they admit an executable oracle, which flatters baselines
+relying on prior API knowledge (tested in Section~\ref{sec:negative}) but cannot bias a
+comparison between two groups of callers of the \emph{same} function. All results are
+Python; the mechanism is not Python-specific, the extractor is.
+
+\textbf{The tightest control is underpowered.} Directory-level stratification agrees in
+direction ($\OR=2.12$) but crosses~1 at 14 informative strata, and the file level is
+infeasible because annotation is adopted file-wise. This is where the causal story is
+weakest, and it is the specific target we name for replication.
+
+\subsection{Conclusion Validity}
+The statistical choices are set out in Section~\ref{sec:stats}: exact rather than
+asymptotic tests, stratified rather than pooled estimators, FDR control across the family
+of (facet, signal) tests, and effect sizes beside every $p$-value. Implementations are
+pure Python, validated against \code{scipy.stats} to $10^{-9}$.

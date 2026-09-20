@@ -1,0 +1,1423 @@
+[
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/falconry__falcon/falcon/inspect.py",
+    "line_number": 818,
+    "enclosing_function": "_is_internal",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "falconry/falcon",
+    "rel_path": "falcon/inspect.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Pylons__pyramid/src/pyramid/util.py",
+    "line_number": 383,
+    "enclosing_function": "object_description",
+    "pre_call_guards": [
+      "if isinstance(object, str)",
+      "if isinstance(object, int)",
+      "if isinstance(object, (bool, float, type(None)))",
+      "if isinstance(object, set)",
+      "if isinstance(object, tuple)",
+      "if isinstance(object, list)",
+      "if isinstance(object, dict)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Pylons/pyramid",
+    "rel_path": "src/pyramid/util.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/Pylons__pyramid/tests/test_config/test_init.py",
+    "line_number": 946,
+    "enclosing_function": "getmodule",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "Pylons/pyramid",
+    "rel_path": "tests/test_config/test_init.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sanic-org__sanic/sanic/touchup/service.py",
+    "line_number": 21,
+    "enclosing_function": "run",
+    "pre_call_guards": [
+      "method = getattr(target, method_name)",
+      "if app.test_mode"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sanic-org/sanic",
+    "rel_path": "sanic/touchup/service.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sanic-org__sanic/guide/webapp/display/page/docobject.py",
+    "line_number": 151,
+    "enclosing_function": "_extract_docobjects",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sanic-org/sanic",
+    "rel_path": "guide/webapp/display/page/docobject.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scikit-learn__scikit-learn/sklearn/utils/_testing.py",
+    "line_number": 474,
+    "enclosing_function": "_get_func_name",
+    "pre_call_guards": [
+      "parts = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scikit-learn/scikit-learn",
+    "rel_path": "sklearn/utils/_testing.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/dask__dask/dask/array/fft.py",
+    "line_number": 227,
+    "enclosing_function": "fft_wrap",
+    "pre_call_guards": [
+      "if scipy is not None",
+      "if kind is None",
+      "if kind.endswith('fft')"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "dask/dask",
+    "rel_path": "dask/array/fft.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mlflow__mlflow/mlflow/llama_index/serialize_objects.py",
+    "line_number": 19,
+    "enclosing_function": "_get_object_import_path",
+    "pre_call_guards": [
+      "if not inspect.isclass(o)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mlflow/mlflow",
+    "rel_path": "mlflow/llama_index/serialize_objects.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wandb__wandb/wandb/sdk/wandb_helper.py",
+    "line_number": 28,
+    "enclosing_function": "_to_dict",
+    "pre_call_guards": [
+      "if isinstance(params, dict)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__",
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wandb/wandb",
+    "rel_path": "wandb/sdk/wandb_helper.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/wandb__wandb/wandb/sdk/wandb_helper.py",
+    "line_number": 36,
+    "enclosing_function": "_to_dict",
+    "pre_call_guards": [
+      "params = params.FLAGS"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "wandb/wandb",
+    "rel_path": "wandb/sdk/wandb_helper.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/gradio-app__gradio/client/python/gradio_client/documentation.py",
+    "line_number": 100,
+    "enclosing_function": "inner_doc",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "gradio-app/gradio",
+    "rel_path": "client/python/gradio_client/documentation.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/streamlit__streamlit/lib/streamlit/runtime/metrics_util.py",
+    "line_number": 407,
+    "enclosing_function": "_get_top_level_module",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__",
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "streamlit/streamlit",
+    "rel_path": "lib/streamlit/runtime/metrics_util.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/streamlit__streamlit/lib/streamlit/components/v1/component_registry.py",
+    "line_number": 36,
+    "enclosing_function": "_get_module_name",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "streamlit/streamlit",
+    "rel_path": "lib/streamlit/components/v1/component_registry.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/altair-viz__altair/altair/datasets/_readimpl.py",
+    "line_number": 263,
+    "enclosing_function": "_root_package_name",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__package__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "altair-viz/altair",
+    "rel_path": "altair/datasets/_readimpl.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/bin/coverage_doctest.py",
+    "line_number": 462,
+    "enclosing_function": "coverage",
+    "pre_call_guards": [
+      "if member in skip_members",
+      "obj = getattr(m, member)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "bin/coverage_doctest.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/sympy__sympy/bin/coverage_doctest.py",
+    "line_number": 504,
+    "enclosing_function": "coverage",
+    "pre_call_guards": [
+      "if f_name in skip_members or f_name.startswith('_')",
+      "if not 'def ' + f_name in ' '.join(source)",
+      "f_obj = getattr(obj, f_name)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "sympy/sympy",
+    "rel_path": "bin/coverage_doctest.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/huggingface__datasets/src/datasets/builder.py",
+    "line_number": 697,
+    "enclosing_function": "get_imported_module_dir",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "huggingface/datasets",
+    "rel_path": "src/datasets/builder.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/huggingface__datasets/src/datasets/load.py",
+    "line_number": 165,
+    "enclosing_function": "import_main_class",
+    "pre_call_guards": [
+      "if inspect.isabstract(obj)",
+      "module_main_cls = obj"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "huggingface/datasets",
+    "rel_path": "src/datasets/load.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pytorch__vision/test/datasets_utils.py",
+    "line_number": 506,
+    "enclosing_function": "_patch_download_extract",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pytorch/vision",
+    "rel_path": "test/datasets_utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pytorch__vision/test/datasets_utils.py",
+    "line_number": 510,
+    "enclosing_function": "_patch_checks",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pytorch/vision",
+    "rel_path": "test/datasets_utils.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pylint/doc/exts/pylint_messages.py",
+    "line_number": 441,
+    "enclosing_function": "_get_all_messages",
+    "pre_call_guards": [
+      "example_code = _get_example_code(_get_message_data_path(message))"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__file__",
+      ".__name__",
+      ".__file__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pylint",
+    "rel_path": "doc/exts/pylint_messages.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/PyCQA__pylint/doc/exts/pylint_options.py",
+    "line_number": 89,
+    "enclosing_function": "_get_all_options",
+    "pre_call_guards": [
+      "changes_to_do = DYNAMICALLY_DEFINED_OPTIONS.get(option_name, {})",
+      "if changes_to_do"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "PyCQA/pylint",
+    "rel_path": "doc/exts/pylint_options.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/tox-dev__tox/src/tox/pytest.py",
+    "line_number": 537,
+    "enclosing_function": "register_inline_plugin",
+    "pre_call_guards": [
+      "frame_info = inspect.stack()[1]"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__",
+      ".__file__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "tox-dev/tox",
+    "rel_path": "src/tox/pytest.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/patch.py",
+    "line_number": 18,
+    "enclosing_function": "get_defining_object",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "AttributeError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/patch.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/utils/patch.py",
+    "line_number": 26,
+    "enclosing_function": "get_defining_object",
+    "pre_call_guards": [
+      "if inspect.ismethod(method)",
+      "if inspect.isfunction(method)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/utils/patch.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/localstack__localstack/localstack-core/localstack/packages/api.py",
+    "line_number": 404,
+    "enclosing_function": "wrapper",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "localstack/localstack",
+    "rel_path": "localstack-core/localstack/packages/api.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/scrapy__scrapy/scrapy/utils/deprecate.py",
+    "line_number": 125,
+    "enclosing_function": "create_deprecated_class",
+    "pre_call_guards": [
+      "frm = inspect.stack()[1]"
+    ],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "Exception"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "scrapy/scrapy",
+    "rel_path": "scrapy/utils/deprecate.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/docs/scripts/api-events.py",
+    "line_number": 37,
+    "enclosing_function": "category",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "AttributeError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mitmproxy/mitmproxy",
+    "rel_path": "docs/scripts/api-events.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/mitmproxy__mitmproxy/docs/scripts/api-events.py",
+    "line_number": 39,
+    "enclosing_function": "category",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "AttributeError"
+    ],
+    "raises_in_except": true,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "mitmproxy/mitmproxy",
+    "rel_path": "docs/scripts/api-events.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/pydantic/_internal/_docs_extraction.py",
+    "line_number": 56,
+    "enclosing_function": "_extract_source_from_frame",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pydantic/pydantic",
+    "rel_path": "pydantic/_internal/_docs_extraction.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/pydantic__pydantic/pydantic/_internal/_docs_extraction.py",
+    "line_number": 56,
+    "enclosing_function": "_extract_source_from_frame",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "pydantic/pydantic",
+    "rel_path": "pydantic/_internal/_docs_extraction.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/logger.py",
+    "line_number": 295,
+    "enclosing_function": "_excepthook",
+    "pre_call_guards": [
+      "tb = traceback"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/logger.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/utils/introspection.py",
+    "line_number": 274,
+    "enclosing_function": "_get_module_from_frame",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/utils/introspection.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/extern/ply/yacc.py",
+    "line_number": 2996,
+    "enclosing_function": "validate_error_func",
+    "pre_call_guards": [
+      "if isinstance(self.error_func, types.FunctionType)",
+      "eline = self.error_func.__code__.co_firstlineno",
+      "efile = self.error_func.__code__.co_filename"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/extern/ply/yacc.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/extern/ply/yacc.py",
+    "line_number": 3081,
+    "enclosing_function": "get_pfunctions",
+    "pre_call_guards": [
+      "line = getattr(item, 'co_firstlineno', item.__code__.co_firstlineno)"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/extern/ply/yacc.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/extern/ply/lex.py",
+    "line_number": 735,
+    "enclosing_function": "validate_rules",
+    "pre_call_guards": [
+      "line = f.__code__.co_firstlineno",
+      "file = f.__code__.co_filename"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/extern/ply/lex.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/astropy__astropy/astropy/extern/ply/lex.py",
+    "line_number": 804,
+    "enclosing_function": "validate_rules",
+    "pre_call_guards": [
+      "f = efunc",
+      "line = f.__code__.co_firstlineno",
+      "file = f.__code__.co_filename"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "astropy/astropy",
+    "rel_path": "astropy/extern/ply/lex.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/core/guarded_eval.py",
+    "line_number": 172,
+    "enclosing_function": "_has_original_dunder_external",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(AttributeError, KeyError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__",
+      ".__name__",
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/core/guarded_eval.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/core/guarded_eval.py",
+    "line_number": 192,
+    "enclosing_function": "_has_original_dunder_external",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "(AttributeError, KeyError)"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__",
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/core/guarded_eval.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/core/doctb.py",
+    "line_number": 373,
+    "enclosing_function": "get_records",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/core/doctb.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/core/ultratb.py",
+    "line_number": 903,
+    "enclosing_function": "get_records",
+    "pre_call_guards": [],
+    "in_try_block": true,
+    "caught_exceptions": [
+      "OSError"
+    ],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/core/ultratb.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/ipython__ipython/IPython/extensions/storemagic.py",
+    "line_number": 218,
+    "enclosing_function": "store",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "ipython/ipython",
+    "rel_path": "IPython/extensions/storemagic.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/utils/debug.py",
+    "line_number": 66,
+    "enclosing_function": "caller_name",
+    "pre_call_guards": [
+      "stack = inspect.stack()",
+      "start = 0 + skip",
+      "if len(stack) < start + 1",
+      "parentframe = stack[start][0]",
+      "name = []"
+    ],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": true,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/utils/debug.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/plugins/onlinehelp/pydoc_patch.py",
+    "line_number": 290,
+    "enclosing_function": "docmodule",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/plugins/onlinehelp/pydoc_patch.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/spyder-ide__spyder/spyder/plugins/onlinehelp/pydoc_patch.py",
+    "line_number": 310,
+    "enclosing_function": "docmodule",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "spyder-ide/spyder",
+    "rel_path": "spyder/plugins/onlinehelp/pydoc_patch.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/searxng__searxng/searx/plugins/_core.py",
+    "line_number": 112,
+    "enclosing_function": "__init__",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__package__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "searxng/searxng",
+    "rel_path": "searx/plugins/_core.py"
+  },
+  {
+    "file_path": "/Users/ojas/chorus/corpus/github_cache/python-telegram-bot__python-telegram-bot/docs/auxil/admonition_inserter.py",
+    "line_number": 530,
+    "enclosing_function": "recurse_type",
+    "pre_call_guards": [],
+    "in_try_block": false,
+    "caught_exceptions": [],
+    "raises_in_except": false,
+    "return_used_as_iterable": false,
+    "return_subscripted": false,
+    "return_attribute_accessed": [
+      ".__name__"
+    ],
+    "return_coerced_to": [],
+    "return_compared_to_none": false,
+    "return_awaited": false,
+    "return_unused": false,
+    "arg_count": 1,
+    "arg_types_inferred": [
+      null
+    ],
+    "arg_is_literal": [
+      false
+    ],
+    "inside_with_block": false,
+    "caller_mutates_return": false,
+    "repo": "python-telegram-bot/python-telegram-bot",
+    "rel_path": "docs/auxil/admonition_inserter.py"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "n": 60,
+  "counts": {
+    "reachable": 21,
+    "safe": 34,
+    "guarded_alt": 5
+  },
+  "raw_unguarded_rate": 0.2866323907455013,
+  "reachable_fraction": 0.35,
+  "reachable_ci": [
+    0.24167774406017556,
+    0.47637381158245135
+  ],
+  "latent_crash_rate": 0.10032133676092544,
+  "safe_by_project": {
+    "ytdl-org/youtube-dl": 28,
+    "sqlmapproject/sqlmap": 2,
+    "yt-dlp/yt-dlp": 1,
+    "dask/dask": 1,
+    "biopython/biopython": 2
+  }
+}
